@@ -14,11 +14,11 @@ K registration fee, documentation, platform
 ? E/R What is the main factor that determines the LEED certification review fee?
 +Project size ~ The certification fee depends on gross floor area, while registration is flat. ~ رسوم الاعتماد حسب المساحة.
 -Number of credits attempted ~ The normal review fee is not based on the number of credits. ~ مش حسب عدد الـ credits.
--Certification level targeted ~ Gold does not cost more than Silver to review. ~ المستوى مابيغيّرش السعر.
+-Certification level targeted ~ Gold does not cost more than Silver to review. ~ مراجعة Gold مابتكلفش أكتر من Silver، فالمستوى مابيغيّرش الرسوم.
 -Number of LEED APs on the team ~ Team credentials do not change the fee. ~ عدد الـ APs مالوش علاقة.
 ? M/A A team member asks where to upload credit documents for a LEED v5 project. What is the correct answer?
 +@ARC ~ In v5, registration, documentation and submittal are made on Arc. ~ في v5 كله على Arc.
--The Prometric website ~ Prometric is used to schedule exams. ~ Prometric لحجز الامتحانات.
+-The Prometric website ~ Prometric is used to schedule exams. ~ موقع Prometric لحجز ميعاد الامتحان، مش لمستندات المشروع.
 -The LEED addenda database ~ It lets people read published addenda, not submit documents. ~ دي للقراية بس مش لرفع مستندات.
 -The LEED scorecard ~ The scorecard shows targets; it does not hold evidence. ~ الـ scorecard بيوضح الأهداف مش الإثباتات.
 ? M/N According to the diagram "How it fits together", what connects LEED at USGBC with certifications at GBCI?
@@ -29,8 +29,8 @@ K registration fee, documentation, platform
 ? M/A Which sequence shows the LEED certification process in the correct order?
 +Register, apply, review, certify ~ These are the four main steps in the official guide. ~ دي الأربع خطوات الرسمية.
 -Apply, register, certify, review ~ A team cannot apply before registering. ~ ماينفعش تقدّم قبل ما تسجّل.
--Review, register, apply, certify ~ Review happens only after an application is submitted. ~ المراجعة بعد التقديم.
--Certify, register, apply, review ~ Certification is the last step. ~ الشهادة آخر خطوة.
+-Review, register, apply, certify ~ Review happens only after an application is submitted. ~ المراجعة بتحصل بعد ما تقدّم الطلب، مش في الأول.
+-Certify, register, apply, review ~ Certification is the last step. ~ الشهادة هي آخر خطوة، مش أول خطوة.
 
 #score|Scorecard and documentation|23|GD|Certification process
 E The scorecard is a checklist that helps the team decide which credits and which level to pursue. It does not verify anything. Verification comes from the documentation, forms and templates that GBCI reviews.
@@ -41,10 +41,10 @@ M Scorecard = plan. Forms = proof. || scorecard خطة، والفورمز إثب
 X In the first meeting, the team marks each credit "yes", "maybe" or "no" on the scorecard. || في أول اجتماع الفريق بيحدد yes / maybe / no.
 K scorecard, verify, target
 ? E/R What is the main purpose of the LEED scorecard?
-+To help the team select credits and target a certification level ~ It is a planning and tracking checklist. ~ أداة تخطيط ومتابعة.
--To prove to GBCI that all prerequisites were met ~ Proof comes from submitted documentation. ~ الإثبات من المستندات.
++To help the team select credits and target a certification level ~ It is a planning and tracking checklist. ~ الـ scorecard أداة بنخطط بيها النقط ونتابعها.
+-To prove to GBCI that all prerequisites were met ~ Proof comes from submitted documentation. ~ الإثبات بيكون بالمستندات اللي بتتقدّم، مش بالـ scorecard.
 -To calculate the registration and review fees of the project ~ The registration fee is flat. ~ رسوم التسجيل رقم ثابت، مش بتتحسب من المساحة.
--To record exam results of team members ~ The scorecard is about the project. ~ الـ scorecard للمشروع.
+-To record exam results of team members ~ The scorecard is about the project. ~ الـ scorecard للمشروع، مش لنتايج امتحانات الفريق.
 ? M/A At the first project meeting the owner asks which level is realistic. Which tool should the team use?
 +@SCORE ~ The team can mark likely credits and estimate the total points. ~ الفريق يعلّم على الـ credits المتوقعة ويحسب الإجمالي.
 -@CIR
@@ -52,9 +52,9 @@ K scorecard, verify, target
 -@APPEAL
 ? M/N A manager says, "Our scorecard shows 64 points, so we are LEED Gold." What is the BEST correction?
 +Points count only after GBCI reviews the documentation ~ The scorecard shows targets until the credits are awarded. ~ النقط بتتحسب بعد مراجعة GBCI.
--Gold requires at least 70 points on the scorecard ~ Gold starts at 60 points. ~ Gold من 60.
--The scorecard must be signed by USGBC first ~ USGBC does not sign scorecards. ~ USGBC مابيوقّعش عليها.
--Only Platinum projects need a review ~ Every project needs a review. ~ كل المشاريع بتتراجع.
+-Gold requires at least 70 points on the scorecard ~ Gold starts at 60 points. ~ مستوى Gold بيبدأ من 60 نقطة، مش 70.
+-The scorecard must be signed by USGBC first ~ USGBC does not sign scorecards. ~ الـ USGBC مابتوقّعش على الـ scorecard.
+-Only Platinum projects need a review ~ Every project needs a review. ~ كل المشاريع لازم تتراجع، مش Platinum بس.
 ? D/A A project's design changes and removes a planned bicycle room. What should happen to the scorecard?
 +Update it, because the expected credits have changed ~ The scorecard is a living tool that follows project decisions. ~ لازم يتحدّث مع كل تغيير.
 -Leave it, because it is fixed at registration ~ It is not fixed. Teams revise it during the project. ~ مش ثابت من التسجيل.
@@ -77,11 +77,11 @@ K preliminary review, split review, appeal
 ? M/A In the preliminary review, a credit is marked as pending. What should the team do next?
 +Submit clarifications for the final review ~ The final review lets the team add the information the reviewer requested. ~ الفريق يرد بالمعلومات المطلوبة في الـ final review.
 -Pay for a supplemental (appeal) review immediately ~ An appeal comes after the final review. ~ الـ appeal بعد الـ final.
--Start a new project registration ~ The same project continues. ~ نفس المشروع بيكمّل.
--Ask Prometric to check the credit ~ Prometric has no role in project review. ~ Prometric مالهاش علاقة.
+-Start a new project registration ~ The same project continues. ~ نفس المشروع بيكمّل، والفريق بيرد على الـ credit الـ pending.
+-Ask Prometric to check the credit ~ Prometric has no role in project review. ~ الـ Prometric للامتحانات، ومالهاش دور في مراجعة المشروع.
 ? D/A After the final review, a credit is denied. The team has strong new evidence. Which option is available?
 +@APPEAL ~ The team may pay for another review and add information. ~ ممكن يدفع ويقدّم معلومات زيادة.
--Preliminary review ~ That phase is already finished. ~ المرحلة دي خلصت.
+-Preliminary review ~ That phase is already finished. ~ المرحلة دي خلصت قبل الـ final review.
 -@PRECERT
 -Certification challenge by USGBC ~ This is used to question an awarded certification, not to win a denied credit. ~ دي للتشكيك في شهادة، مش لاسترجاع credit.
 ? M/A A developer wants to attract tenants early by showing that the design is likely to earn LEED. Which option fits BEST?
@@ -148,24 +148,24 @@ M Place, Boundary, Size. || مكان، حدود، مساحة.
 X A floating restaurant boat that can sail cannot be LEED certified. || مطعم على مركب بيتحرك ماينفعش LEED.
 K permanent, reasonable boundary, gross floor area
 ? E/R Which of the following is a LEED Minimum Program Requirement?
-+The project must use reasonable LEED boundaries ~ This is one of the three MPRs. ~ واحد من التلاتة.
++The project must use reasonable LEED boundaries ~ This is one of the three MPRs. ~ الحدود المنطقية للمشروع واحدة من التلات MPRs.
 -The project must earn at least 40 points ~ This is needed for certification but it is not an MPR. ~ مطلوب للشهادة بس مش MPR.
--The project must include renewable energy ~ Renewable energy is not an eligibility rule. ~ مش شرط أهلية.
+-The project must include renewable energy ~ Renewable energy is not an eligibility rule. ~ الطاقة المتجددة مش من شروط الأهلية.
 -The project must have a LEED AP on the team ~ A LEED AP can earn a point but is optional. ~ وجود LEED AP اختياري، وممكن يكسّب المشروع نقطة بس مش شرط.
 ? E/A Which project is NOT eligible for LEED certification?
 +A mobile home designed to be moved ~ Projects designed to move at any time cannot pursue LEED. ~ أي حاجة مصممة تتحرك مرفوضة.
--A 5,000 square foot community clinic ~ It is permanent and larger than 1,000 square feet. ~ ثابت ومساحته كفاية.
+-A 5,000 square foot community clinic ~ It is permanent and larger than 1,000 square feet. ~ المبنى ثابت ومساحته أكبر من 1,000 قدم مربع، فهو مؤهل.
 -A renovated factory on its original site ~ Renovations on existing land are eligible. ~ تجديد مبنى قائم على أرضه مسموح ومؤهل لـ LEED.
 -A school on a former parking lot ~ It is a permanent project on existing land. ~ مشروع ثابت على أرض موجودة.
 ? M/R What is the minimum gross floor area for a LEED BD+C project?
 +1,000 square feet (93 square meters) ~ This is the size MPR for BD+C and O+M. ~ ده الحد لـ BD+C و O+M.
--250 square feet (22 square meters) ~ This is the ID+C minimum. ~ ده حد ID+C.
+-250 square feet (22 square meters) ~ This is the ID+C minimum. ~ الـ 250 قدم مربع هي الحد الأدنى لـ ID+C.
 -5,000 square feet (465 square meters) ~ This is far above the minimum. ~ أكبر من الحد بكتير.
--No minimum exists ~ LEED has a size requirement for every building project. ~ فيه حد أدنى.
+-No minimum exists ~ LEED has a size requirement for every building project. ~ كل مشاريع المباني ليها حد أدنى للمساحة.
 ? M/A A team draws the LEED boundary around the building but leaves out a parking lot built for the project, to improve its site score. Which problem does this create?
 +It breaks the reasonable boundary requirement ~ Land that supports the project cannot be excluded to gain an advantage. ~ ماينفعش نشيل جزء من المشروع عشان نستفيد.
 -It breaks the permanent location requirement ~ The building does not move. ~ المبنى ثابت، المشكلة مش هنا.
--It breaks the size requirement ~ The question gives no size problem. ~ مفيش مشكلة مساحة.
+-It breaks the size requirement ~ The question gives no size problem. ~ السؤال ماذكرش أي مشكلة في المساحة، المشكلة في الحدود.
 -No problem, because teams may choose any boundary ~ The boundary must be reasonable and include associated land. ~ الحدود لازم تكون منطقية.
 ? D/A A café fit-out has 400 square feet of gross floor area. Under which rating system could it meet the size requirement?
 +@IDC ~ ID+C needs only 250 square feet. ~ ID+C محتاج 250 بس.
@@ -175,7 +175,7 @@ K permanent, reasonable boundary, gross floor area
 ? D/N A resort plans villas on a new artificial island made from sand in the sea. Which MPR is the MAIN concern?
 +Permanent location on existing land ~ The intent says projects should avoid artificial land that disrupts ecosystems. ~ الشرط بيقول أرض موجودة، مش أرض صناعية.
 -Reasonable LEED boundaries ~ The boundary could still be drawn correctly. ~ الحدود ممكن تبقى مظبوطة.
--Project size requirement ~ The villas can easily pass the minimum size. ~ المساحة مش مشكلة.
+-Project size requirement ~ The villas can easily pass the minimum size. ~ الفلل مساحتها كفاية، المشكلة في الأرض الصناعية نفسها.
 -Sharing of energy and water data ~ This is not one of the three MPRs. ~ مش من الـ MPRs.
 ? M/R Which is NOT one of the Minimum Program Requirements?
 +A commitment to share whole-building energy and water data ~ The lecture practice question confirms this is not an MPR in v5. ~ سؤال المحاضرة نفسه بيأكد كده.
@@ -195,27 +195,27 @@ K mandatory, optional, points
 +They are mandatory and earn no points ~ This is the exact comparison in the lecture. ~ إجبارية ومن غير نقط.
 -They are optional and earn no points ~ They are required. ~ الـ prerequisites إجبارية، مش اختيارية.
 -They are mandatory and earn one point each ~ Only credits earn points. ~ النقط للـ credits بس.
--They are required only for Platinum ~ They are required for every level. ~ مطلوبة لكل المستويات.
+-They are required only for Platinum ~ They are required for every level. ~ الـ prerequisites مطلوبة لكل المستويات، مش Platinum بس.
 ? E/R What does the "c" mean in the code LTc3?
 +Credit ~ LTc3 is the third credit in Location and Transportation. ~ الـ credit التالت في LT.
--Category ~ The category is shown by the letters LT. ~ الفئة هي LT.
--Compliance ~ LEED codes do not use c for compliance. ~ مش معناها compliance.
+-Category ~ The category is shown by the letters LT. ~ الفئة مكتوبة في الحرفين LT، أما c فمعناها credit.
+-Compliance ~ LEED codes do not use c for compliance. ~ حرف c في أكواد LEED معناه credit، مش compliance.
 -Core and Shell ~ The code does not show the project type. ~ الكود مابيوضحش نوع المشروع.
 ? M/A A team does not want to prepare an erosion and sedimentation control plan because the site is small. The plan is part of SSp1. What is the result?
 +The project cannot be certified ~ SSp1 is a prerequisite, so it must be met whatever the site size. ~ SSp1 إجبارية مهما كان حجم الموقع.
--The project loses one point ~ Prerequisites have no points to lose. ~ مالهاش نقط أصلاً.
--The project can earn SSc1 instead ~ A credit cannot replace a prerequisite. ~ الـ credit مايعوضش.
--The project can reach only Certified level ~ No level is possible without all prerequisites. ~ ولا مستوى ينفع.
+-The project loses one point ~ Prerequisites have no points to lose. ~ الـ prerequisites مالهاش نقط أصلاً، فمفيش نقطة تضيع.
+-The project can earn SSc1 instead ~ A credit cannot replace a prerequisite. ~ الـ credit ماينفعش يعوّض prerequisite ناقص.
+-The project can reach only Certified level ~ No level is possible without all prerequisites. ~ من غير كل الـ prerequisites مفيش أي مستوى، ولا حتى Certified.
 ? M/N Which project can be certified?
 +A project with all prerequisites met and 41 points ~ Both conditions are met: every prerequisite and at least 40 points. ~ الشرطين متحققين: كل الـ prerequisites موجودة، والنقط 40 أو أكتر.
 -A project with all prerequisites met and 38 points ~ 38 is less than the 40-point minimum. ~ 38 أقل من 40.
--A project with one prerequisite missing and 90 points ~ The missing prerequisite blocks certification. ~ الناقصة بتمنع الشهادة.
+-A project with one prerequisite missing and 90 points ~ The missing prerequisite blocks certification. ~ الـ prerequisite الناقص بيمنع الشهادة حتى مع 90 نقطة.
 -A project with one prerequisite missing and 40 points ~ The missing prerequisite blocks certification. ~ ناقص prerequisite واحد، وده لوحده بيمنع الشهادة مهما كانت النقط.
 ? D/A What term refers to a mandatory project characteristic, measurement, quality, value or function identified within the LEED rating system?
 +@PREREQ ~ "Mandatory" and "within the rating system" both point to a prerequisite. ~ mandatory و within the rating system يبقى prerequisite.
 -@MPR ~ MPRs are mandatory too, but they define eligibility for LEED and are not part of a credit category. ~ إجبارية برضه بس دي شروط أهلية.
 -@CREDIT
--Certification requirement ~ This is not the official LEED term. ~ مش المصطلح الرسمي.
+-Certification requirement ~ This is not the official LEED term. ~ ده مش المصطلح الرسمي في LEED.
 
 #cirli|CIR versus LEED Interpretation|30|GD,FEE|Rulings and addenda
 E A project CIR gives technical guidance to one project. It costs a fee and does not set a precedent. A LEED Interpretation is published in the addenda database, is free to read, and sets a precedent for future projects. A CIR cannot change LEED or guarantee points.
@@ -226,8 +226,8 @@ M CIR = "C" for my Case only. || CIR لحالتي أنا بس.
 X Your site has an unusual shared shuttle. You send a CIR to ask if it can meet the transit option. || عندك shuttle غريب، تبعت CIR تسأل ينفع ولا لأ.
 K precedent, guidance, ruling
 ? E/R What is a project CIR MOST likely used for?
-+Technical guidance on a credit or prerequisite for one project ~ This is the lecture definition and practice answer. ~ ده تعريف المحاضرة.
--A second review of a credit that GBCI has already denied ~ Appeals use the supplemental review. ~ ده الـ appeal.
++Technical guidance on a credit or prerequisite for one project ~ This is the lecture definition and practice answer. ~ ده تعريف الـ CIR زي ما هو في المحاضرة.
+-A second review of a credit that GBCI has already denied ~ Appeals use the supplemental review. ~ الـ credit المرفوض بنعمله appeal، مش CIR.
 -Publishing a change to the text of the rating system ~ Changes are published as addenda. ~ التغييرات في نص النظام بتنزل في صورة addenda.
 -Changing the project administrator ~ This is a platform setting. ~ ده إعداد في المنصة.
 ? M/A A team sees a LEED Interpretation published before it registered its project. Can the team use the ruling?
@@ -239,20 +239,20 @@ K precedent, guidance, ruling
 +Submit its own CIR if it needs a ruling ~ A CIR can be used only by the project that submitted it. ~ كل مشروع يقدّم CIR لنفسه.
 -Use Project A's CIR as a precedent ~ CIRs do not set a precedent. ~ الـ CIR مش سابقة.
 -Use Project A's CIR because the architect is the same ~ The project matters, not the architect. ~ المهم المشروع مش المعماري.
--Ask Prometric to transfer the CIR ~ Prometric delivers exams only. ~ Prometric للامتحانات بس.
+-Ask Prometric to transfer the CIR ~ Prometric delivers exams only. ~ الـ Prometric بتقدّم الامتحانات بس، ومالهاش علاقة بالـ CIR.
 ? D/N A team wants an official answer that will also guide future projects around the world. Which type of ruling has that effect?
-+@LI ~ It is published and precedent-setting. ~ منشورة وبتعمل سابقة.
++@LI ~ It is published and precedent-setting. ~ الـ LEED Interpretation بتتنشر، وبتبقى مرجع للمشاريع اللي بعدها.
 -@CIR
 -@APPEAL
 -@SCORE
 ? D/A When should a team consider submitting a CIR?
 +When the rating system and published guidance do not clearly answer a project's question ~ Teams first check published guidance, then ask for a ruling. ~ الأول ندوّر في المنشور، ولو مفيش رد نقدّم CIR.
--When the team wants a guarantee that a difficult credit will be awarded to the project ~ A CIR gives guidance; compliance is still reviewed. ~ مابيضمنش الـ credit.
+-When the team wants a guarantee that a difficult credit will be awarded to the project ~ A CIR gives guidance; compliance is still reviewed. ~ الـ CIR بيدّي توضيح بس، ومابيضمنش إن الـ credit يتقبل.
 -When the team wants more time for documentation ~ A CIR does not extend deadlines. ~ الـ CIR بيوضّح متطلب فني، ومابيمدّش المواعيد.
 -When the project is below the minimum size ~ MPRs still apply. ~ شروط الأهلية لسه قايمة.
 ? M/R Which pair is matched correctly?
 +LEED Interpretation: administered by USGBC; CIR: reviewed by GBCI ~ The Interpretation is part of USGBC addenda, and GBCI reviewers answer CIRs. ~ Interpretation من USGBC و CIR من GBCI.
--LEED Interpretation: reviewed by Prometric; CIR: administered by EPA ~ Neither body has this role. ~ الاتنين مالهمش علاقة.
+-LEED Interpretation: reviewed by Prometric; CIR: administered by EPA ~ Neither body has this role. ~ لا Prometric ولا EPA ليهم الدور ده.
 -LEED Interpretation: one project; CIR: all projects ~ The two effects are reversed. ~ التأثير معكوس: الـ CIR لمشروع واحد، والـ Interpretation لكل المشاريع.
 -LEED Interpretation: not published; CIR: free of charge ~ Interpretations are published, and a CIR has a fee. ~ معكوسة: الـ Interpretation بتتنشر، والـ CIR ليه رسوم.
 
@@ -268,17 +268,17 @@ K addenda, consensus-based, voluntary
 +It may choose to follow the July addendum ~ Projects registered earlier may voluntarily use later addenda. ~ المشاريع اللي اتسجلت قبل كده ينفع تختار تستخدم addenda أحدث.
 -It must follow the July addendum ~ Later addenda are not mandatory for an earlier registration. ~ الـ addenda اللي نزلت بعد التسجيل مش إجبارية على المشروع.
 -It must register again to use the July addendum ~ No new registration is needed. ~ مش محتاج تسجيل جديد.
--It is not allowed to use the July addendum ~ Voluntary use is allowed. ~ مسموح لو عايز.
+-It is not allowed to use the July addendum ~ Voluntary use is allowed. ~ الفريق يقدر يستخدم الـ addendum الجديد لو حب، بس مش إجباري.
 ? E/R What are LEED addenda?
-+Published updates and corrections to LEED documents ~ They keep rating systems and guides correct between versions. ~ بيصلّحوا ويحدّثوا المستندات.
++Published updates and corrections to LEED documents ~ They keep rating systems and guides correct between versions. ~ الـ addenda بتصلّح وبتحدّث مستندات LEED بين الإصدارات.
 -Extra points for projects with innovative strategies ~ Bonus points come from credits. ~ النقط من الـ credits.
 -Private answers for one project ~ That is a CIR. ~ الإجابة الخاصة بمشروع واحد اسمها CIR.
--Application forms for certification ~ Forms are completed on the platform. ~ الفورمز على المنصة.
+-Application forms for certification ~ Forms are completed on the platform. ~ نماذج التقديم بتتملى على المنصة، ودي مش addenda.
 ? D/N Which statement BEST describes how USGBC develops a new LEED version?
 +Through a consensus process with volunteers, stakeholders and member vote ~ LEED is consensus-based, with committees, ballots and member approval. ~ لجان ومتطوعين وتصويت أعضاء.
 -Through a decision by the U.S. government and its energy agencies ~ LEED is not written by the government. ~ الحكومة مش هي اللي بتكتب LEED.
--Through requests sent by exam candidates ~ Candidates do not write the rating system. ~ الممتحنين مابيكتبوش النظام.
--Through a private decision by the GBCI reviewers and their managers ~ GBCI applies the system; it does not create it. ~ GBCI بتطبق بس.
+-Through requests sent by exam candidates ~ Candidates do not write the rating system. ~ اللي بيدخلوا الامتحان مابيكتبوش نظام LEED.
+-Through a private decision by the GBCI reviewers and their managers ~ GBCI applies the system; it does not create it. ~ الـ GBCI بتطبّق النظام بس، مش هي اللي بتكتبه.
 
 #benefits|Benefits of green building and LEED|3,18|V5,HB|Benefits
 E LEED projects can lower operating costs, raise property value, attract tenants, improve health and productivity, cut emissions and protect natural resources. Look at the whole life of the building, not only the first cost.
@@ -292,7 +292,7 @@ K operating cost, property value, life-cycle cost
 +Lower operating costs ~ Efficient buildings use less energy and water every year. ~ استهلاك أقل كل سنة.
 -No need for maintenance ~ Every building still needs maintenance. ~ أي مبنى محتاج صيانة.
 -Guaranteed tax refunds ~ Incentives depend on the location and are not guaranteed. ~ الحوافز حسب المكان ومش مضمونة.
--Free LEED registration for later projects ~ LEED does not offer this. ~ مفيش حاجة كده.
+-Free LEED registration for later projects ~ LEED does not offer this. ~ الـ LEED مابيقدّمش تسجيل مجاني للمشاريع اللي بعد كده.
 ? M/A An owner rejects efficient equipment because it costs more to buy. Which analysis would BEST help the owner decide?
 +Life-cycle cost analysis ~ It compares purchase, operation and maintenance over the building's life. ~ بيقارن الشراء والتشغيل والصيانة على عمر المبنى.
 -First cost comparison ~ This repeats the owner's mistake and ignores savings. ~ ده نفس غلطة المالك.
@@ -302,9 +302,9 @@ K operating cost, property value, life-cycle cost
 +Higher productivity and fewer sick days ~ Healthy indoor conditions improve work and reduce absence. ~ بيئة صحية = شغل أحسن وغياب أقل.
 -Lower embodied carbon in the structure ~ Indoor comfort does not change the structure's materials. ~ الراحة مابتغيرش كربون المواد.
 -Lower land price ~ Comfort does not reduce the land price. ~ مالوش علاقة بسعر الأرض.
--Faster local building permits ~ Permits do not depend on indoor comfort. ~ التصاريح مالهاش علاقة.
+-Faster local building permits ~ Permits do not depend on indoor comfort. ~ تصاريح البناء مالهاش علاقة براحة الناس جوه المبنى.
 ? D/N Which statement about LEED and cost is MOST accurate?
-+Early integrated decisions can control first cost and reduce later costs ~ Early planning finds synergies that save money over time. ~ القرارات المبكرة بتوفّر.
++Early integrated decisions can control first cost and reduce later costs ~ Early planning finds synergies that save money over time. ~ التخطيط بدري بيخلي الأنظمة تكمّل بعض وبيوفّر على المدى الطويل.
 -LEED projects always cost less to build than conventional projects ~ First cost depends on the project and its decisions. ~ تكلفة البناء بتختلف حسب المشروع وقراراته، فكلمة "دايماً" غلط.
--LEED projects always cost at least 25% more to build than other projects ~ There is no fixed cost increase. ~ مفيش زيادة ثابتة.
+-LEED projects always cost at least 25% more to build than other projects ~ There is no fixed cost increase. ~ مفيش نسبة زيادة ثابتة لتكلفة مشاريع LEED.
 -Cost is not considered in green building ~ Cost-effective results are part of the integrative process. ~ التكلفة جزء من العملية.

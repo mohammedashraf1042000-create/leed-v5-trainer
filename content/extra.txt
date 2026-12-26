@@ -1,8 +1,8 @@
 #@gbci
 ? D/N A project in Brazil is reviewed by GBCI, although the owner has no contact with USGBC staff. Which LEED principle does this show?
-+Third-party verification ~ An independent body checks the project against the requirements. ~ جهة مستقلة بتراجع.
++Third-party verification ~ An independent body checks the project against the requirements. ~ جهة مستقلة هي اللي بتراجع المشروع على المتطلبات.
 -Self-certification ~ The owner does not certify the project alone. ~ المالك مش بيعتمد نفسه.
--Product labeling ~ LEED reviews projects, not products. ~ مشاريع مش منتجات.
+-Product labeling ~ LEED reviews projects, not products. ~ الـ LEED بيراجع مشاريع، مش منتجات.
 -Government approval ~ GBCI is not a government agency. ~ الـ GBCI مش جهة حكومية، فدي مش موافقة حكومة.
 #@fellow
 ? M/N Which statement separates a LEED Fellow from a LEED AP?
@@ -13,12 +13,12 @@
 #@review
 ? D/N A split-review project has "anticipated" design credits after the design phase. What does this status mean?
 +They look achievable, but they are not final yet ~ Changes during construction can affect them. ~ مبدئي لحد نهاية المراجعة.
--They are permanently awarded to the project ~ Final results come later. ~ لسه مش نهائي.
+-They are permanently awarded to the project ~ Final results come later. ~ النتيجة النهائية لسه هتيجي بعد مراجعة التنفيذ.
 -They were denied and must be appealed ~ Anticipated is a positive result. ~ الـ anticipated نتيجة إيجابية، مش رفض.
--They already give the project a certification level ~ Certification follows the complete review. ~ لسه مفيش مستوى.
+-They already give the project a certification level ~ Certification follows the complete review. ~ مستوى الشهادة بيتحدد بعد ما المراجعة كلها تخلص.
 #@cats
 ? M/A Which category covers daylight, thermal comfort and acoustics?
-+@EQ ~ These affect people inside the building. ~ راحة الناس جوه.
++@EQ ~ These affect people inside the building. ~ الفئة دي بتهتم براحة وصحة الناس جوه المبنى.
 -@EA
 -@SS
 -@PR
@@ -30,16 +30,16 @@
 -Choose neither system ~ One system must be selected. ~ لازم الفريق يختار نظام واحد.
 #@impact
 ? D/N A client asks why LEED v5 added strong attention to resilience and equity, not only carbon. Which answer fits the v5 framework?
-+Quality of life and ecology stand beside decarbonization as impact areas ~ The framework has three impact areas. ~ التلاتة مع بعض.
--Carbon is no longer an important topic in the newest version ~ Decarbonization is a main focus. ~ الكربون مهم جداً.
++Quality of life and ecology stand beside decarbonization as impact areas ~ The framework has three impact areas. ~ الـ v5 مبني على التلات impact areas مع بعض.
+-Carbon is no longer an important topic in the newest version ~ Decarbonization is a main focus. ~ الكربون لسه تركيز أساسي في v5.
 -Resilience and equity credits replace all of the energy credits in v5 ~ Energy credits remain. ~ الـ energy credits لسه موجودة في v5.
--They are only marketing words with no credits ~ Several prerequisites and credits address them. ~ فيه متطلبات فعلية.
+-They are only marketing words with no credits ~ Several prerequisites and credits address them. ~ فيه prerequisites وcredits فعلية بتغطي المواضيع دي.
 #@mpr
 ? M/A An interior project has 300 square feet of gross floor area. Which statement is correct?
 +It meets the size requirement for ID+C, but not for BD+C ~ ID+C needs 250 and BD+C needs 1,000 square feet. ~ ID+C من 250 و BD+C من 1,000.
 -It meets the size requirement for BD+C, but not for ID+C ~ This is reversed. ~ معكوس: 300 قدم مربع تكفي لـ ID+C (الحد 250)، ومش كفاية لـ BD+C.
--It meets the size requirement for both ~ 300 is below 1,000. ~ أقل من 1,000.
--It meets neither size requirement ~ 300 is above 250. ~ أكبر من 250.
+-It meets the size requirement for both ~ 300 is below 1,000. ~ الـ 300 أقل من 1,000، فمش كفاية لـ BD+C.
+-It meets neither size requirement ~ 300 is above 250. ~ الـ 300 أكبر من 250، فهي كفاية لـ ID+C.
 #@ipkey
 ? D/A During early design, the team changes the building's direction and runs the energy analysis again. Which feature of the integrative process is this?
 +An iterative process ~ The team analyzes, learns and improves again. ~ الـ iterative معناه الفريق يحلل ويتعلم ويحسّن تاني.
@@ -48,9 +48,9 @@
 -A tenant agreement ~ This is related to leases. ~ ده موضوع عقود إيجار.
 ? M/A Which result shows that systems thinking was used?
 +Better insulation allowed a smaller heating system, which lowered cost ~ One system changed another. ~ نظام أثّر على نظام.
--Each engineer chose the largest equipment to be safe on a hot day ~ Systems were not studied together. ~ كل واحد لوحده.
+-Each engineer chose the largest equipment to be safe on a hot day ~ Systems were not studied together. ~ كل مهندس اشتغل لوحده، والأنظمة ماتدرستش مع بعض.
 -The roof color was chosen after opening day ~ The decision came too late. ~ القرار جه متأخر بعد الافتتاح.
--The energy study was finished after the equipment was ordered ~ The study came too late to change the system. ~ الدراسة جت متأخر.
+-The energy study was finished after the equipment was ordered ~ The study came too late to change the system. ~ الدراسة جت بعد طلب المعدات، فمش هتغيّر حاجة.
 #@ipp2
 ? M/N Which question belongs to the "occupant experience" part of the assessment?
 +Will people have daylight, fresh air and low noise? ~ It is about how people feel in the building. ~ إحساس الناس جوه المبنى.
@@ -59,13 +59,13 @@
 -Which hazards are expected in the next 50 years? ~ This belongs to the climate resilience assessment. ~ المخاطر المتوقعة تبع تقييم الـ climate resilience.
 #@ipp1
 ? M/R Which list contains ONLY natural hazards that a climate resilience assessment can study?
-+Flooding, drought, wildfire, extreme heat ~ All four are climate or natural hazards. ~ كلهم مخاطر طبيعية.
++Flooding, drought, wildfire, extreme heat ~ All four are climate or natural hazards. ~ الأربعة كلهم مخاطر طبيعية أو مناخية.
 -Glare, drought, high rent, noise ~ Only drought is a natural hazard. ~ الجفاف بس هو الخطر الطبيعي في القائمة دي.
 -Wildfire, late documents, hail, low SRI ~ Late documents and SRI are not hazards. ~ فيها حاجات مش مخاطر.
 -Traffic, uplight, flooding, high fees ~ Only flooding is a natural hazard. ~ الفيضان بس هو الخطر الطبيعي في القائمة دي.
 #@ipc2
 ? M/A A tenant agrees to give monthly electricity data to the owner. Why is this useful in a green lease?
-+Both sides can see the building's performance and improve it ~ Data sharing supports better operation. ~ نشوف الأداء ونحسّنه.
++Both sides can see the building's performance and improve it ~ Data sharing supports better operation. ~ البيانات بتخلي الطرفين يشوفوا الأداء ويحسّنوه.
 -The tenant no longer pays for electricity used at night ~ The bill is still paid. ~ الفاتورة لسه بتتدفع، حتى كهربا بالليل.
 -It gives the tenant a LEED credential ~ Credentials need exams. ~ الـ credential محتاجة امتحان، والعقد مابيدّيهاش.
 -The owner no longer needs commissioning or maintenance ~ These are different activities. ~ الـ commissioning والصيانة حاجات تانية ولسه مطلوبة.
@@ -73,20 +73,20 @@
 ? D/N A facility manager joins only after handover. What opportunity is lost?
 +Advice on maintenance and operation while the design could still change ~ Early advice can prevent long-term problems. ~ نصيحة التشغيل وقت التصميم.
 -The right to approve the final certification of the building ~ GBCI certifies projects. ~ الـ GBCI هي اللي بتوافق على شهادة المشروع.
--The chance to register the building under another rating system ~ Rating system selection depends on the project type. ~ حسب نوع المشروع.
+-The chance to register the building under another rating system ~ Rating system selection depends on the project type. ~ اختيار الـ rating system بيعتمد على نوع المشروع، مش مدير التشغيل.
 -The ability to add credits during the supplemental review ~ Adding credits in an appeal does not depend on the facility manager. ~ مالوش علاقة بالـ facility manager.
 #@ipc1
 ? M/A Which statement is a clear, measurable owner goal for the OPR?
 +"Restore 40% of the disturbed site with native plants" ~ It has a number and can be checked. ~ فيه رقم ونقدر نقيسه.
--"Make the site as green and natural as possible" ~ This cannot be measured. ~ مش قابل للقياس.
--"Make everyone happy" ~ This cannot be measured. ~ مش قابل للقياس.
+-"Make the site as green and natural as possible" ~ This cannot be measured. ~ كلمة "على قد ما نقدر" مش رقم نقدر نقيسه.
+-"Make everyone happy" ~ This cannot be measured. ~ رضا كل الناس هدف مانقدرش نقيسه.
 -"Use modern ideas" ~ This is not specific. ~ الجملة دي عامة ومش هدف محدد.
 #@lca
 ? M/A Which cost is part of life-cycle cost analysis but is often forgotten when a buyer compares prices?
-+Maintenance over many years ~ The full life of the product is included. ~ الصيانة على السنين.
++Maintenance over many years ~ The full life of the product is included. ~ التحليل ده بيحسب عمر المنتج كله، ومنه الصيانة.
 -The price on the first invoice ~ Buyers normally see this cost. ~ السعر الأولي المشتري بيشوفه عادي، فهو مش تكلفة مخفية.
 -The cost of the competitor's office ~ This is not relevant. ~ تكلفة مكتب المنافس مالهاش علاقة بالمشروع.
--The exam fee of the engineer ~ This is not a product cost. ~ مش تكلفة المنتج.
+-The exam fee of the engineer ~ This is not a product cost. ~ رسوم امتحان المهندس مش من تكلفة المنتج.
 #@ltc1
 ? M/N What is the difference between LTc1 and SSc1?
 +LTc1 avoids building on sensitive land; SSc1 preserves and restores habitat ~ One is about location, and the other is about site design. ~ LTc1 اختيار المكان، SSc1 تحسين الموقع.
@@ -102,8 +102,8 @@
 #@transit
 ? D/A An office has a streetcar stop at 380 m and a bus rapid transit station at 850 m. Which one meets the distance limit?
 +The streetcar stop only ~ 380 is below 400, but 850 is above 800. ~ 380 أقل من 400، و 850 أكبر من 800.
--The bus rapid transit station only ~ It is 50 meters too far. ~ زيادة 50 متر.
--Both ~ The BRT station is above its 800-meter limit. ~ الـ BRT بعيد.
+-The bus rapid transit station only ~ It is 50 meters too far. ~ محطة الـ BRT أبعد من الحد بـ 50 متر.
+-Both ~ The BRT station is above its 800-meter limit. ~ محطة الـ BRT على 850 متر، والحد 800.
 -Neither ~ The streetcar stop is close enough. ~ محطة الترام قريبة كفاية، فواحدة منهم محسوبة.
 #@bike
 ? D/A Under the official rule, where should long-term bicycle storage be located for an office?
@@ -113,7 +113,7 @@
 -Anywhere in the city ~ Storage must be close to the entry. ~ التخزين لازم يكون قريب من مدخل المبنى.
 #@parking
 ? M/N Why does charging for parking reduce car trips?
-+Drivers see the cost and may choose transit, cycling or sharing ~ Price changes behavior. ~ السعر بيغيّر السلوك.
++Drivers see the cost and may choose transit, cycling or sharing ~ Price changes behavior. ~ لما السواق يدفع، ممكن يختار المواصلات أو العجل.
 -Fees are used to build new roads around the project ~ This is not part of the option. ~ مش جزء من الـ option.
 -Fees make cars smaller ~ They do not change car size. ~ الرسوم مابتغيّرش حجم العربيات.
 -Fees allow the project to add more parking spaces later ~ More spaces would support more driving. ~ أماكن أكتر = سواقة أكتر.
@@ -125,7 +125,7 @@
 -A portable cable that drivers bring from home ~ A private cable is not electrical infrastructure of the space. ~ كابل السواق مش بنية تحتية.
 #@walk
 ? D/A A site has 7 qualifying uses. What is the MINIMUM number of new qualifying uses nearby for one more point?
-+1 ~ 8 uses reach the 2-point level. ~ 8 = نقطتين.
++1 ~ 8 uses reach the 2-point level. ~ 7 زائد 1 يساوي 8، وده مستوى النقطتين.
 -2 ~ This is more than needed. ~ الرقم ده أكتر من المطلوب.
 -3 ~ This is more than needed. ~ الرقم ده أكتر من المطلوب.
 -4 ~ 11 uses would reach the 3-point level. ~ 11 = 3 نقط.
@@ -137,7 +137,7 @@
 -SSp1 controls heat from roofs; SSc1 controls heat from parking areas ~ Neither is correct. ~ الحرارة تبع SSc5، مش تبع أي واحد من الاتنين.
 #@ssc4
 ? D/A A project's top hazards are flooding and high winds. Which pair of measures responds BEST?
-+Critical equipment above flood level, and FORTIFIED construction ~ Each measure matches one hazard. ~ كل حل لخطر.
++Critical equipment above flood level, and FORTIFIED construction ~ Each measure matches one hazard. ~ رفع المعدات للفيضان، والـ FORTIFIED للرياح القوية.
 -Drought-tolerant planting, and shade structures along the walkways ~ These respond to drought and heat. ~ الحلول دي للجفاف والحرارة.
 -A snow-removal plan, and vegetation management near the walls ~ These respond to winter storms and wildfire. ~ الحلول دي للعواصف الشتوية وحرايق الغابات.
 -More parking, and brighter signs ~ These respond to no hazard. ~ الاتنين دول مابيحلوش أي خطر طبيعي.
@@ -146,16 +146,16 @@
 +Uplight affects the night sky; light trespass affects neighboring areas ~ One goes up and the other goes across the boundary. ~ فوق للسما وجنب للجيران.
 -Uplight affects neighbors only; light trespass affects the sky only ~ This is reversed. ~ معكوس: الـ uplight بيأثر على السما، والـ light trespass بيأثر على الجيران.
 -Uplight is a sign's color; light trespass is a sign's size ~ These are not the meanings. ~ ده مش المعنى: uplight ضوء لفوق، وtrespass ضوء بره الموقع.
--Uplight saves energy; light trespass improves safety ~ Both are unwanted light. ~ الاتنين ضوء ضايع.
+-Uplight saves energy; light trespass improves safety ~ Both are unwanted light. ~ الاتنين ضوء مش مرغوب فيه، ومفيش منهم فايدة.
 #@siteassess
 ? M/A Why should invasive plants be shown on the site survey map?
-+So that the team can remove them and stop them from spreading during work ~ Machines and soil movement can spread seeds. ~ عشان نشيلها ومانشرهاش.
++So that the team can remove them and stop them from spreading during work ~ Machines and soil movement can spread seeds. ~ المعدات ونقل التربة ممكن ينشروا البذور، فلازم نعرف مكانهم ونشيلهم.
 -So that the team can move them to another part of the same site ~ This would spread them. ~ نقل النباتات دي لمكان تاني هينشرها أكتر.
--So that all of them can be protected during construction ~ This is for special-status plants. ~ دي للنباتات الخاصة.
--So that they can replace the ESC plan ~ The plan is still required. ~ الخطة لسه مطلوبة.
+-So that all of them can be protected during construction ~ This is for special-status plants. ~ الحماية دي للنباتات الخاصة، مش الـ invasive.
+-So that they can replace the ESC plan ~ The plan is still required. ~ خطة الـ ESC لسه مطلوبة، والخريطة مابتعوّضهاش.
 #@uhi
 ? M/R Which material property makes dark paving hot?
 +It absorbs much of the sun's energy ~ Dark surfaces reflect little sunlight. ~ السطح الغامق بيمتص أغلب طاقة الشمس.
 -It reflects most of the sun's energy ~ Light surfaces do this. ~ السطح الفاتح هو اللي بيعكس الشمس.
 -It lets rain pass quickly ~ This is permeability. ~ مرور المطر بسرعة اسمه permeability.
--It produces electricity ~ Paving does not do this. ~ الرصف مابيولّدش كهربا.
+-It produces electricity ~ Paving does not do this. ~ الرصف مابيولّدش كهربا، فده مش السبب.
