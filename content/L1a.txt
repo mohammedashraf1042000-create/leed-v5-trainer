@@ -42,7 +42,7 @@ X Mona is a LEED Green Associate; her office building is LEED Gold. || منى LE
 K accreditation, certification, credential
 ? E/R Which pair of terms is used correctly in LEED?
 +Accreditation for professionals; certification for projects ~ People earn accreditation and projects earn certification. ~ الناس accreditation والمشاريع certification.
--Certification for professionals; accreditation for projects ~ The two terms are reversed. ~ معكوسين.
+-Certification for professionals; accreditation for projects ~ The two terms are reversed. ~ الكلمتين معكوسين: certification للمشاريع، وaccreditation للأشخاص.
 -Accreditation for products; certification for professionals ~ Products are not accredited, and people are not certified. ~ المنتجات مش بتاخد accreditation.
 -Certification for both professionals and projects ~ LEED uses a separate term for people. ~ LEED بيستخدم كلمة تانية للأشخاص.
 ? M/A A résumé says, "I became LEED certified Silver in 2024." What is wrong with this statement?
@@ -57,7 +57,7 @@ K accreditation, certification, credential
 -An architecture company ~ A company can be a USGBC member, but it does not earn Gold itself. ~ الشركة ممكن تبقى عضو، لكن مش بتاخد Gold.
 ? M/N A team has two goals: show clients that its staff understand green building, and show that its new office is a green building. Which combination meets both goals?
 +Staff earn credentials and the office earns certification ~ Each goal needs a different recognition: people and project. ~ الموظفين credentials والمكتب certification.
--Staff earn certification and the office earns accreditation ~ The words are reversed. ~ الكلمتين معكوسين.
+-Staff earn certification and the office earns accreditation ~ The words are reversed. ~ العكس هو الصح: الموظف بياخد accreditation والمبنى بياخد certification.
 -The company joins USGBC and both goals are met ~ Membership proves neither staff knowledge nor building performance. ~ العضوية مش بتثبت أي هدف من الاتنين.
 -The office earns Platinum, which also accredits the staff ~ A building's level gives no credential to people. ~ مستوى المبنى مابيديش credential للناس.
 
@@ -91,7 +91,7 @@ K continuing education, maintain, credential
 -LEED Certified ~ This is a level for projects, not a credential for people. ~ ده مستوى للمشاريع مش للأشخاص.
 ? D/A A LEED Green Associate passes a LEED AP with specialty exam before the first credential expires. What happens to the maintenance requirement?
 +The person now follows the LEED AP requirement of 30 hours every two years ~ Passing the AP exam replaces the GA maintenance route with the AP requirement. ~ لما ينجح في الـ AP بيمشي على شرط الـ AP: 30 ساعة كل سنتين.
--The person must complete 45 hours, 15 plus 30, in every two-year period ~ The two requirements are not added together. ~ الشرطين مابيتجمعوش.
+-The person must complete 45 hours, 15 plus 30, in every two-year period ~ The two requirements are not added together. ~ الشرطين مابيتجمعوش على بعض، كل credential ليها عدد ساعاتها لوحدها.
 -The person needs no further continuing education ~ Every LEED professional must maintain the credential. ~ أي LEED professional لازم يحافظ على الـ credential.
 -The person keeps the 15-hour requirement for life ~ 15 hours belongs only to the Green Associate. ~ 15 ساعة للـ GA بس.
 
@@ -180,7 +180,7 @@ K passing score, schedule, register
 +Choose an answer, flag the question and return to it later ~ Candidates can change answers, skip and flag. Every question should be answered. ~ تقدر تغيّر وتسيب وتعمل flag، والمهم ماتسيبش سؤال فاضي.
 -Leave it blank, because unscored questions are marked ~ Candidates are not told which questions are unscored. ~ محدش بيقولك أنهي سؤال مش محسوب.
 -Ask the proctor to explain the wording ~ The proctor cannot help with exam content. ~ المراقب مايقدرش يشرح السؤال.
--Pause the timer to think ~ Testing time is not suspended. ~ الوقت مابيقفش.
+-Pause the timer to think ~ Testing time is not suspended. ~ وقت الامتحان مابيقفش، حتى لو وقفت تفكر.
 
 #levels|Certification levels|13|GD|Certification levels
 E The scorecard has 100 base points plus 10 bonus points, 110 in total. Certified 40-49, Silver 50-59, Gold 60-79, Platinum 80 and above.
@@ -201,7 +201,7 @@ K points, level, threshold
 -@GOLD
 -No certification ~ The minimum is 40 points, so 49 is enough. ~ الحد الأدنى 40، يعني 49 كفاية.
 ? M/A A team has 52 confirmed points and wants LEED Gold. What is the MINIMUM number of extra points needed?
-+8 ~ 60 minus 52 is 8. ~ 60-52=8.
++8 ~ 60 minus 52 is 8. ~ الحسبة: 60 ناقص 52 يساوي 8.
 -7 ~ 59 points is still Silver. ~ 59 لسه Silver.
 -18 ~ This reaches 70, which is more than needed. ~ ده يوصل 70 وده أكتر من المطلوب.
 -28 ~ This reaches 80, the Platinum minimum. ~ ده يوصل 80 وده Platinum.

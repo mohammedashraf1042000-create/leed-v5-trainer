@@ -3,12 +3,12 @@
 +Site 1, because it is previously developed and well connected ~ It saves land and reduces car use. ~ أرض مستخدمة ومتوصلة.
 -Site 2, because it needs no demolition and creates less waste ~ Avoiding demolition does not balance the loss of open land and longer trips. ~ خسارة أرض ومشاوير أطول.
 -Site 2, because an empty field is never a type of sensitive land ~ A field may be prime farmland or habitat. ~ ممكن تكون حساسة.
--Neither, because LEED forbids demolition ~ Demolition is not forbidden. ~ مش ممنوع.
+-Neither, because LEED forbids demolition ~ Demolition is not forbidden. ~ الهدم مش ممنوع في LEED.
 ? D/A Which change reduces vehicle miles traveled MOST directly?
-+Choosing a site where workers can arrive by train ~ Fewer people need to drive. ~ عربيات أقل.
--Painting parking lines in white ~ This has no effect on trips. ~ مفيش تأثير.
--Adding a second underground parking floor ~ More parking encourages driving. ~ بيشجّع السواقة.
--Replacing every fuel car space with an EV space ~ EVs lower emissions, but the miles stay the same. ~ نفس الأميال.
++Choosing a site where workers can arrive by train ~ Fewer people need to drive. ~ لما العمال ييجوا بالقطر، عدد اللي بيسوقوا بيقل.
+-Painting parking lines in white ~ This has no effect on trips. ~ لون خطوط الجراج مابيأثرش على عدد المشاوير.
+-Adding a second underground parking floor ~ More parking encourages driving. ~ زيادة الجراج بتشجّع الناس تسوق أكتر.
+-Replacing every fuel car space with an EV space ~ EVs lower emissions, but the miles stay the same. ~ العربية الكهربا بتقلل الانبعاثات، بس المسافة هي هي.
 #@bound
 ? M/R Which boundary includes hardscape, parking and landscaped areas changed by the project, but NOT untouched land?
 +@DFOOT ~ It is all land affected by development. ~ كل الأرض المتأثرة.
@@ -17,146 +17,146 @@
 -Setback line ~ A setback is a required distance from the property line. ~ مسافة مش مساحة.
 ? D/N A hotel shares its property with an old villa that is not part of the LEED project. How should the team treat this?
 +Exclude it if it is really separate, and describe the certified scope clearly ~ The boundary includes land that supports the project, and communication must be accurate. ~ نستبعدها لو منفصلة فعلاً ونوضّح.
--Include it only in advertising, so that the whole property looks certified ~ This would be false. ~ كلام غلط.
--Include only the hotel's roof ~ This is not a reasonable boundary. ~ مش منطقي.
--Demolish it, because LEED allows only one building on each property ~ There is no such rule. ~ مفيش كده.
+-Include it only in advertising, so that the whole property looks certified ~ This would be false. ~ كده الإعلان هيبقى كاذب، لأن مش كل المكان واخد شهادة.
+-Include only the hotel's roof ~ This is not a reasonable boundary. ~ السطح لوحده مش حدود منطقية للمشروع.
+-Demolish it, because LEED allows only one building on each property ~ There is no such rule. ~ مفيش قاعدة بتقول كده في LEED.
 ? V/A A site is 5,000 m². The building covers 1,000 m², paving 1,500 m² and new planting 500 m². What percentage of the site is the development footprint?
 +60% ~ 1,000 + 1,500 + 500 = 3,000, and 3,000 / 5,000 = 60%. ~ 3000 ÷ 5000.
--20% ~ This is only the building. ~ المبنى بس.
--50% ~ This leaves out the planting. ~ ناقص الزرع.
+-20% ~ This is only the building. ~ النسبة دي حسبت المبنى بس.
+-50% ~ This leaves out the planting. ~ النسبة دي سابت مساحة الزرع.
 -40% ~ This is the untouched part. ~ الجزء اللي ماتلمسش.
 #@landtype
 ? D/N An infill site and a greenfield site are both empty. What is the key difference?
 +The infill site is surrounded by existing development ~ Infill uses gaps inside the city. ~ infill وسط مباني.
--The infill site must be polluted ~ Pollution defines a brownfield. ~ ده brownfield.
+-The infill site must be polluted ~ Pollution defines a brownfield. ~ التلوث بيعرّف الـ brownfield، مش الـ infill.
 -The infill site is always larger ~ Size is not the definition. ~ الحجم مش تعريف.
--The greenfield site always has better transit ~ Greenfields usually have fewer services. ~ العكس غالباً.
+-The greenfield site always has better transit ~ Greenfields usually have fewer services. ~ العكس غالباً: الـ greenfield خدماته ومواصلاته أقل.
 ? M/A Tests find old chemicals in the soil under a closed dry-cleaning shop. Which two terms can describe this site?
 +Previously developed and brownfield ~ It had a building and it is contaminated. ~ مبني قبل كده وملوث.
--Greenfield and contaminated site ~ A site with a shop is not a greenfield. ~ مش greenfield.
+-Greenfield and contaminated site ~ A site with a shop is not a greenfield. ~ أرض عليها محل ماتبقاش greenfield.
 -Greenfield and infill ~ It was already developed. ~ اتبنى قبل كده.
--Wetland and prime farmland ~ Nothing supports these terms. ~ مفيش دليل.
+-Wetland and prime farmland ~ Nothing supports these terms. ~ مفيش في السؤال أي دليل على النوعين دول.
 #@ltc1
 ? V/A A previously undeveloped site has 1,000 m² with a slope of 20%. Using the official rule, what is the MINIMUM area of this slope to protect from development?
-+400 m² ~ 40% of slopes between 15% and 25% must be protected. ~ 40%.
++400 m² ~ 40% of slopes between 15% and 25% must be protected. ~ المنحدرات من 15% لـ 25% لازم نحمي 40% منها.
 -600 m² ~ 60% is for slopes above 25%. ~ 60% لفوق 25%.
 -200 m² ~ 20% is the slope, not the protected share. ~ 20 دي الميل.
--1,000 m² ~ The rule does not require 100% here. ~ مش الكل.
+-1,000 m² ~ The rule does not require 100% here. ~ القاعدة هنا مش طالبة حماية 100%.
 ? V/N A project on an old parking lot is 30 feet from a stream. Can it earn LTc1?
 +Yes, through Option 1, because the footprint is on previously developed land ~ The water buffer is part of Option 2 for undeveloped land. ~ Option 1 والـ buffer في Option 2.
 -No, because every project needs a 100-foot (30 m) buffer from water ~ The buffer applies to Option 2. ~ دي لـ Option 2.
 -No, because an old parking lot is always classified as a brownfield ~ A parking lot is not automatically contaminated. ~ مش شرط ملوث.
--Yes, but only if it builds a bridge ~ This is not a requirement. ~ مش مطلوب.
+-Yes, but only if it builds a bridge ~ This is not a requirement. ~ بناء كوبري مش شرط في الـ credit.
 #@sens
 ? M/A Which site is the BEST choice if all are previously undeveloped?
 +Flat, dry land with no special habitat, 200 feet from a lake ~ It avoids all six sensitive types. ~ بعيدة عن كل الأنواع.
--Flat, open land inside the 100-year floodplain of a small river ~ This is a floodplain. ~ floodplain.
+-Flat, open land inside the 100-year floodplain of a small river ~ This is a floodplain. ~ الأرض دي جوه منطقة فيضان 100 سنة، يعني floodplain.
 -Land with rich soil that is classified as prime farmland ~ This is sensitive land. ~ أرض زراعية مميزة.
--A hillside with a 30% slope ~ This is a steep slope. ~ steep slope.
+-A hillside with a 30% slope ~ This is a steep slope. ~ ميل 30% يعتبر steep slope.
 ? D/N Why are floodplains protected in LTc1?
 +They store flood water and support habitat, and building there is risky ~ Protection helps both nature and safety. ~ بتستوعب المية وفيها خطر على الناس.
--They usually contain historic buildings that the local government protects ~ This is not related. ~ مالوش علاقة.
--They cost more than other land, so LEED helps projects to save money ~ Price is not the reason. ~ مش السعر.
--They have the best Walk Score ~ This is not true. ~ غلط.
+-They usually contain historic buildings that the local government protects ~ This is not related. ~ الموضوع مالوش علاقة بالمباني التاريخية.
+-They cost more than other land, so LEED helps projects to save money ~ Price is not the reason. ~ سعر الأرض مش السبب، السبب حماية البيئة.
+-They have the best Walk Score ~ This is not true. ~ الأراضي الحساسة مش معروفة بـ Walk Score عالي.
 #@ltc2pri
 ? D/N A historic hotel stands alone in a modern suburb. The local government has not named a historic district there. Can the project use the historic location path?
 +No, because the path needs a historic district identified by the local government ~ A single old building is not a district. ~ لازم منطقة محددة.
 -Yes, because the hotel is old and its design is typical of its period ~ Age alone is not enough. ~ العمر مش كفاية.
--Yes, if the owner writes a letter that explains the history of the hotel ~ The local government must identify the district. ~ الحكومة المحلية.
--No, because hotels cannot use LTc2 ~ Hotels are not excluded. ~ مش مستبعدة.
+-Yes, if the owner writes a letter that explains the history of the hotel ~ The local government must identify the district. ~ الحكومة المحلية هي اللي بتحدد المنطقة التاريخية، مش المالك.
+-No, because hotels cannot use LTc2 ~ Hotels are not excluded. ~ الفنادق ينفع تستخدم LTc2 عادي.
 ? M/N Which two benefits come from brownfield remediation?
 +Less pollution, and less pressure to build on undeveloped land ~ It cleans land and reuses existing locations. ~ تنضيف وحماية أرض جديدة.
--More greenfield development, and longer trips to work ~ These are negative results. ~ نتايج سلبية.
--Higher threat factor, and more glare ~ These are unrelated. ~ مالهاش علاقة.
--Fewer prerequisites to document, and lower LEED fees ~ Neither is a benefit of cleanup. ~ لأ.
+-More greenfield development, and longer trips to work ~ These are negative results. ~ دي نتايج سلبية، مش فوايد.
+-Higher threat factor, and more glare ~ These are unrelated. ~ الاتنين مالهمش علاقة بتنضيف الأرض.
+-Fewer prerequisites to document, and lower LEED fees ~ Neither is a benefit of cleanup. ~ تنضيف الأرض مابيقللش الـ prerequisites ولا الرسوم.
 #@ltc2house
 ? D/A A project has 80 construction jobs and hires 10 local residents. How many more local residents are needed to reach the 15% requirement?
 +2 ~ 15% of 80 is 12, and 12 - 10 = 2. ~ 12 - 10.
--0 ~ 10 of 80 is only 12.5%. ~ 12.5% بس.
+-0 ~ 10 of 80 is only 12.5%. ~ الـ 10 من 80 تساوي 12.5% بس، أقل من المطلوب.
 -5 ~ This would be 15 people, not 15%. ~ 15 شخص مش 15%.
--12 ~ This is the total needed, not the extra number. ~ ده الإجمالي.
+-12 ~ This is the total needed, not the extra number. ~ الـ 12 هي الإجمالي المطلوب، مش العدد الزيادة.
 ? D/N A developer offers cheap apartments for 5 years and then plans to sell them at market price. Why does this fail the affordable housing path?
 +The units must stay affordable for at least 15 years ~ The commitment is too short. ~ لازم 15 سنة.
--The units must be sold only to the construction workers ~ The path is about household income, not about who built the project. ~ المعيار الدخل.
--Units must be free of charge ~ Affordable does not mean free. ~ مش مجاني.
--The path applies only to offices and mixed-use projects ~ Housing is needed for this path. ~ ده للسكن.
+-The units must be sold only to the construction workers ~ The path is about household income, not about who built the project. ~ المعيار هو دخل الأسرة، مش مين اللي بنى المشروع.
+-Units must be free of charge ~ Affordable does not mean free. ~ الـ affordable سعر مناسب للدخل، مش مجاني.
+-The path applies only to offices and mixed-use projects ~ Housing is needed for this path. ~ المسار ده محتاج وحدات سكنية في المشروع.
 #@density
 ? D/N Project A is a low building in a dense downtown. Project B is a tall building in an empty new city. Which project is MORE likely to earn surrounding density points?
 +Project A, because many buildings already exist around it ~ The option looks at existing density near the site. ~ المباني الموجودة حواليه.
 -Project B, because its height creates a higher density ~ Its own height is not counted. ~ ارتفاعه مش محسوب.
--Both, because all sites inside a city have high density ~ An empty new city has low density now. ~ لسه فاضية.
--Neither, because density is an SS topic ~ It is in LTc3. ~ ده LTc3.
+-Both, because all sites inside a city have high density ~ An empty new city has low density now. ~ المدينة الجديدة لسه فاضية، فكثافتها قليلة دلوقتي.
+-Neither, because density is an SS topic ~ It is in LTc3. ~ الـ density تبع LTc3، مش SS.
 ? M/A Existing buildings located 350 meters from the project boundary are included in the density study. Is this correct?
 +Yes, because they are within 400 meters ~ The radius is 0.25 miles or 400 meters. ~ أقل من 400.
--No, because the radius is 180 meters ~ 180 meters is for bicycle networks. ~ 180 للعجل.
+-No, because the radius is 180 meters ~ 180 meters is for bicycle networks. ~ الـ 180 متر دي لشبكات العجل.
 -No, because only buildings on the site are counted ~ The option studies the surroundings. ~ بندرس اللي حوالينا.
--Yes, because the radius is 1,600 meters ~ The answer is yes, but this radius is wrong. ~ المسافة غلط.
+-Yes, because the radius is 1,600 meters ~ The answer is yes, but this radius is wrong. ~ الإجابة "أيوه" صح، بس المسافة المكتوبة غلط.
 #@transit
 ? M/A A project has a ferry terminal 750 meters from its entrance by a safe walking path. Does it meet the distance limit?
 +Yes, because ferry terminals use the 800-meter limit ~ 750 is below 800. ~ 750 أقل من 800.
--No, because every service must be within 400 meters ~ 400 meters is for bus, streetcar and informal transit. ~ 400 للأتوبيس.
--No, because ferries are not transit ~ The slide lists ferry terminals. ~ مذكورة.
--Yes, because distance is not limited ~ There is a limit. ~ فيه حد.
+-No, because every service must be within 400 meters ~ 400 meters is for bus, streetcar and informal transit. ~ الـ 400 متر للأتوبيس والترام والمواصلات غير الرسمية بس.
+-No, because ferries are not transit ~ The slide lists ferry terminals. ~ السلايد ذكر محطات العبّارات ضمن الـ transit.
+-Yes, because distance is not limited ~ There is a limit. ~ فيه حد أقصى للمسافة في الـ credit.
 ? D/N A company plans to run its own shuttle for two years and then stop. What must change to use project-sponsored transit?
 +The service commitment must be at least three years ~ It must also run all year. ~ 3 سنين على الأقل.
 -The shuttle must be replaced by a public city bus ~ A shuttle is accepted. ~ الأتوبيس الخاص ينفع.
 -The shuttle must run only on weekdays at peak hours ~ The service must run all year at the required level. ~ لازم طول السنة.
--The shuttle must be free for tourists ~ This is not required. ~ مش مطلوب.
+-The shuttle must be free for tourists ~ This is not required. ~ مش شرط الأتوبيس يكون مجاني للسياح.
 #@walk
 ? D/N A site has 11 restaurants within 800 meters and no other uses. Why does it NOT earn 3 points?
 +No more than two uses of the same type can be counted ~ The option rewards diverse uses. ~ مسموح اتنين من نفس النوع.
--Restaurants are not on the list of allowed diverse uses ~ They can be counted, with a limit. ~ مسموح بحد.
--The distance should be 400 meters ~ Uses can be within 800 meters. ~ 800 صح.
+-Restaurants are not on the list of allowed diverse uses ~ They can be counted, with a limit. ~ المطاعم مسموحة، بس بعدد محدود.
+-The distance should be 400 meters ~ Uses can be within 800 meters. ~ الـ 800 متر هي المسافة الصح للخدمات المتنوعة.
 -A project needs at least 20 uses to earn 3 points ~ 11 uses are enough if they are diverse. ~ 11 كفاية لو متنوعة.
 ? M/N Walk Score is an alternative to counting diverse uses. What does a high Walk Score show?
 +Many daily needs can be reached on foot ~ It measures walkability of a location. ~ خدمات كتير بالمشي.
 -The building has long corridors ~ It is not about the inside of the building. ~ مش جوه المبنى.
--Employees walk faster than average ~ It does not measure people. ~ مش الناس.
+-Employees walk faster than average ~ It does not measure people. ~ الـ credit بيقيس المكان، مش سرعة مشي الموظفين.
 -The site has many parking spaces ~ Parking does not show walkability. ~ الـ parking مش مقياس.
 #@tdm
 ? D/N A team lowers parking by 40% but does not complete the demand assessment. What happens with LTc4?
-+No points, because the assessment is required with any option ~ Assessment AND option(s). ~ التقييم لازم.
++No points, because the assessment is required with any option ~ Assessment AND option(s). ~ التقييم مطلوب مع أي اختيار، ومن غيره مفيش نقط.
 -1 point, because a 40% reduction is above the 30% minimum ~ The option alone is not enough. ~ الاختيار لوحده لأ.
 -2 points, because parking and assessment are separate items ~ Without the assessment, the credit gives no points. ~ من غير التقييم مفيش نقط.
--The project loses certification ~ LTc4 is a credit, not a prerequisite. ~ credit بس.
+-The project loses certification ~ LTc4 is a credit, not a prerequisite. ~ الـ LTc4 credit اختياري، فالشهادة مش هتضيع.
 ? M/N What is the purpose of comparing a baseline case with a proposed case?
 +To show how much the project's strategies reduce driving and emissions ~ The difference shows the improvement. ~ الفرق هو التحسين.
 -To decide how many parking spaces the local code asks for ~ Local code is a separate matter from this comparison. ~ الكود المحلي موضوع تاني.
 -To compare the building with the average of nearby projects ~ The two cases are for the same project, with and without strategies. ~ الحالتين لنفس المشروع.
--To check that the project has enough public transit stops ~ Transit access is measured in LTc3. ~ ده LTc3.
+-To check that the project has enough public transit stops ~ Transit access is measured in LTc3. ~ الوصول للمواصلات العامة بيتقاس في LTc3.
 #@parking
 ? D/N A practice question says that a project should provide the MINIMUM parking required by local code. How does LEED v5 go further?
 +It rewards reductions from base ratios, or parking fees at market rate ~ Providing only the code minimum does not automatically earn the v5 option. ~ v5 بيقيس التقليل من base ratio.
--It asks projects to provide double the number required by the code ~ This increases driving. ~ العكس.
+-It asks projects to provide double the number required by the code ~ This increases driving. ~ زيادة الجراج بتشجّع السواقة، وده عكس الهدف.
 -It ignores parking completely ~ Parking is Option 1 of LTc4. ~ ده Option 1.
--It requires free parking for staff and paid parking for visitors ~ Free parking encourages driving. ~ بيشجّع السواقة.
+-It requires free parking for staff and paid parking for visitors ~ Free parking encourages driving. ~ الجراج المجاني للموظفين بيشجّعهم يسوقوا.
 ? D/A A base ratio gives 400 spaces. The team builds 300. Which statement is correct?
 +The reduction is 25%, so it does not reach the 30% minimum ~ 100 / 400 = 25%. ~ 25% أقل من 30.
 -The reduction is 33%, so it passes the minimum and earns 1 point ~ This divides by 300, not 400. ~ قسم على 300 غلط.
--The reduction is 75%, so it earns 2 points ~ 75% is the part that remains. ~ ده الباقي.
+-The reduction is 75%, so it earns 2 points ~ 75% is the part that remains. ~ الـ 75% دي الباقي، مش نسبة التقليل.
 -The reduction is 100%, so it earns 3 points ~ 100 is the number of spaces. ~ 100 مكان مش نسبة.
 #@bike
 ? M/A Visitors need a place to leave bicycles for one hour near the entrance. What should the project provide?
-+Short-term bicycle storage ~ It serves visitors for short stays. ~ للزوار.
--Long-term bicycle storage only ~ It mainly serves regular occupants. ~ للموظفين.
--A shower for every visitor ~ Showers support regular cyclists. ~ مش للزوار.
--An EV charger ~ Bicycles do not need one here. ~ مالوش علاقة.
++Short-term bicycle storage ~ It serves visitors for short stays. ~ ده النوع المناسب للزوار اللي بيقعدوا وقت قصير.
+-Long-term bicycle storage only ~ It mainly serves regular occupants. ~ النوع ده للموظفين والسكان اللي بيقعدوا ساعات طويلة.
+-A shower for every visitor ~ Showers support regular cyclists. ~ الدش للي بييجي بالعجل كل يوم، مش لكل زائر.
+-An EV charger ~ Bicycles do not need one here. ~ العجل هنا مش محتاج شاحن كهربا.
 ? D/N Why does LEED ask for showers in addition to bicycle storage as a separate path?
-+Many people cycle to work only if they can clean up and change clothes ~ Showers remove a barrier to active travel. ~ بتشيل عائق.
--Showers increase the building's water use, which is a goal ~ High water use is not a goal. ~ مش هدف.
--Showers can replace the bicycle network when no bicycle path is near ~ They are different paths. ~ مسارات مختلفة.
--Showers are required by the Minimum Program Requirements ~ They are not an MPR. ~ مش MPR.
++Many people cycle to work only if they can clean up and change clothes ~ Showers remove a barrier to active travel. ~ وجود دش وغرفة تغيير بيشجّع ناس أكتر تيجي بالعجل.
+-Showers increase the building's water use, which is a goal ~ High water use is not a goal. ~ زيادة استهلاك المية مش هدف في LEED.
+-Showers can replace the bicycle network when no bicycle path is near ~ They are different paths. ~ دول مسارين مختلفين، والدش مابيعوّضش شبكة العجل.
+-Showers are required by the Minimum Program Requirements ~ They are not an MPR. ~ الدش مش من الـ MPRs.
 #@ev
 ? V/A A mixed team must choose between 5% EVSE (1 point) and 10% EVSE (2 points) for a 160-space office lot. How many MORE chargers does the second point need?
 +8 ~ 10% is 16 spaces and 5% is 8, so the difference is 8. ~ 16 - 8.
 -2 ~ This uses the minimum numbers, not the percentages. ~ استخدم الحد الأدنى.
--16 ~ This is the total for 2 points. ~ ده الإجمالي.
+-16 ~ This is the total for 2 points. ~ الرقم ده إجمالي المطلوب لنقطتين.
 -5 ~ This is the difference in percent. ~ ده فرق النسبة.
 ? V/N A small apartment building has 25 spaces. How many EVSE spaces are needed for 1 point, and why?
 +5, because the minimum of 5 is greater than 10% ~ 10% of 25 is 2.5. ~ 2.5 أقل من 5.
 -3, because 10% is 2.5 and it is rounded up ~ The larger number is the minimum of 5. ~ الحد 5 أكبر.
--2, because this is the commercial minimum ~ The building is residential. ~ المبنى سكني.
--25, because every home needs one ~ Not all spaces need chargers. ~ مش الكل.
+-2, because this is the commercial minimum ~ The building is residential. ~ المبنى سكني، فماينفعش تستخدم حد المباني التجارية.
+-25, because every home needs one ~ Not all spaces need chargers. ~ مش مطلوب شاحن لكل بيت.
 #ltscen|Scenario: choosing between LT credits|7,16,21,27|RS|Site selection
 E These questions mix several LT credits. Find the key fact in the story, link it to the correct credit, then check the number.
 A الأسئلة دي بتخلط credits الـ LT. دوّر على المعلومة المهمة، اربطها بالـ credit، وبعدين راجع الرقم.
@@ -166,32 +166,32 @@ M Land, People, Place, Trips, Volts. || أرض، ناس، مكان، مشاوي�
 X A site near a metro (LTc3) with few parking spaces (LTc4) and four chargers (LTc5). || موقع جنب مترو وparking قليل و4 شواحن.
 K compare, credit, scenario
 ? M/A Which credit rewards having a supermarket, bank and school near the site?
-+@LTc3 ~ Diverse uses are part of the walkable location option. ~ خدمات متنوعة.
++@LTc3 ~ Diverse uses are part of the walkable location option. ~ الخدمات المتنوعة جزء من اختيار الـ walkable location هنا.
 -@LTc4
 -@LTc2
 -@LTc1
 ? V/N Match the facts: (1) contaminated site cleaned, (2) parking fee at market rate, (3) rail station at 600 m. Which credits do they support?
 +(1) LTc2, (2) LTc4, (3) LTc3 ~ Priority site, transportation demand, access to transit. ~ أولوية، طلب نقل، مواصلات.
--(1) LTc1, (2) LTc5, (3) LTc4 ~ Parking fees are not LTc5 and rail access is not LTc4. ~ ملخبطة.
--(1) LTc5, (2) LTc3, (3) LTc2 ~ None of these is correct. ~ كله غلط.
--(1) LTc3, (2) LTc2, (3) LTc1 ~ None of these is correct. ~ كله غلط.
+-(1) LTc1, (2) LTc5, (3) LTc4 ~ Parking fees are not LTc5 and rail access is not LTc4. ~ ملخبطة: رسوم الجراج LTc4، والقطر LTc3.
+-(1) LTc5, (2) LTc3, (3) LTc2 ~ None of these is correct. ~ التلات اختيارات كلهم متوصلين بـ credit غلط.
+-(1) LTc3, (2) LTc2, (3) LTc1 ~ None of these is correct. ~ التلات اختيارات كلهم متوصلين بـ credit غلط.
 ? V/N A project is in a dense downtown with a metro at 300 m. The owner wants 100 free parking spaces, which is the full base ratio. Which credit is HARDEST to earn with this decision?
 +@LTc4 ~ Free parking at the full base ratio does not support demand reduction. ~ parking مجاني ضد الهدف.
 -@LTc3 ~ Density and metro access still support this credit. ~ المترو والكثافة لسه موجودين.
--@LTc5 ~ Parking spaces can still have chargers. ~ ينفع شواحن.
+-@LTc5 ~ Parking spaces can still have chargers. ~ ينفع تركّب شواحن في أماكن الجراج عادي.
 -@LTc1 ~ A downtown site is probably previously developed. ~ غالباً مستخدمة قبل كده.
 ? V/N A new office removes ALL parking. What is the likely effect on LTc4 and LTc5?
 +It can help LTc4 parking, but LTc5 has no spaces for chargers ~ This shows a trade-off between two credits. ~ بيساعد LTc4 بس مفيش أماكن للشواحن.
--It earns every point in both credits, because nobody can drive ~ No points are automatic. ~ مفيش تلقائي.
--It loses LTc4, because the credit needs a minimum parking area ~ LTc4 rewards less parking. ~ العكس.
--It changes LTc5 into a prerequisite ~ A credit does not change its type. ~ مابيتغيرش.
+-It earns every point in both credits, because nobody can drive ~ No points are automatic. ~ مفيش نقط تلقائية، كل credit ليه متطلبات.
+-It loses LTc4, because the credit needs a minimum parking area ~ LTc4 rewards less parking. ~ العكس: LTc4 بيكافئ تقليل الجراج.
+-It changes LTc5 into a prerequisite ~ A credit does not change its type. ~ الـ credit مابيتحولش لـ prerequisite.
 ? V/N A former gas station in a historic district named by the city is cleaned as required by the authority. The project also hires 15% of workers locally. What is the BEST statement about LTc2?
-+Several paths are possible, but the credit is limited to 2 points ~ Remediation alone gives 2 points. ~ الحد نقطتين.
--The project earns 4 points in LTc2 ~ The maximum is 2. ~ الأقصى 2.
++Several paths are possible, but the credit is limited to 2 points ~ Remediation alone gives 2 points. ~ الـ remediation لوحدها بنقطتين، وده أقصى الـ credit.
+-The project earns 4 points in LTc2 ~ The maximum is 2. ~ أقصى نقط LTc2 هي 2.
 -The project earns nothing, because paths cannot apply to one site ~ A site can meet more than one path. ~ ممكن أكتر من مسار.
--Local hiring cancels remediation ~ They do not cancel each other. ~ مفيش إلغاء.
+-Local hiring cancels remediation ~ They do not cancel each other. ~ التوظيف المحلي والتنضيف مابيلغوش بعض.
 ? D/A A project wants more LT points without changing its site. Which credit can STILL be improved by design decisions?
-+LTc4, by reducing parking and adding showers ~ These are design decisions, not location facts. ~ قرارات تصميم.
++LTc4, by reducing parking and adding showers ~ These are design decisions, not location facts. ~ دي قرارات تصميم، مش حقايق عن مكان الموقع.
 -LTc3, by increasing the surrounding density ~ Existing buildings around the site cannot be changed by the project. ~ اللي حوالينا ثابت.
 -LTc1, by changing the type of land ~ The history of the land is fixed. ~ تاريخ الأرض ثابت.
--LTc3, by shortening the distance to the metro ~ The location is fixed. ~ المكان ثابت.
+-LTc3, by shortening the distance to the metro ~ The location is fixed. ~ مكان الموقع ثابت، ماتقدرش تقرّبه من المترو.

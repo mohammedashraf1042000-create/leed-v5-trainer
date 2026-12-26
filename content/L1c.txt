@@ -3,7 +3,7 @@
 +LEED is still a voluntary rating system, and the city uses it as an incentive ~ A local policy can refer to LEED, but this does not make LEED a building code. ~ المدينة بتستخدم LEED كحافز، بس LEED نفسه اختياري.
 -LEED has become part of the building code, so all new projects in that city must use it ~ The city still has its own code. An incentive is not a code. ~ الحافز مش building code.
 -USGBC now issues building permits in that city ~ Permits come from the local authority. ~ التصاريح من الجهة المحلية.
--Projects outside that city can no longer use LEED for their permits ~ LEED is used around the world. ~ LEED عالمي.
+-Projects outside that city can no longer use LEED for their permits ~ LEED is used around the world. ~ نظام LEED بيُستخدم في كل دول العالم، مش في مدينة واحدة.
 ? D/N An owner wants "a system that measures the green performance of the whole project, with several levels of achievement." Why does LEED fit this need?
 +It awards points across many categories and has four certification levels ~ LEED looks at site, water, energy, materials and indoor quality together. ~ نقط في فئات كتير وأربع مستويات.
 -It measures only the yearly energy cost and compares it with a national average ~ Energy is one part of LEED, not all of it. ~ الطاقة جزء بس.
@@ -13,7 +13,7 @@
 ? D/N A company website says: "Our director is LEED accredited, so all our buildings are LEED certified." What is the mistake?
 +A person's credential does not certify any building ~ Each project must be registered, documented and reviewed. ~ كل مشروع لازم يتسجّل ويتراجع لوحده.
 -Directors are not allowed to hold credentials ~ Any person who meets the requirements can hold one. ~ أي شخص يقدر.
--Buildings receive accreditation, not certification ~ This reverses the two words. ~ الكلمتين معكوسين.
+-Buildings receive accreditation, not certification ~ This reverses the two words. ~ الكلمتين معكوسين: المبنى بياخد certification مش accreditation.
 -Only LEED Fellows can certify buildings ~ GBCI certifies buildings, not Fellows. ~ GBCI اللي بيعتمد.
 ? M/R Which list contains ONLY words used for LEED certified projects?
 +Certified, Silver, Gold, Platinum ~ These are the four project levels. ~ دي مستويات المشاريع.
@@ -39,9 +39,9 @@
 -LEED Fellow ~ Fellow is a recognition for long experience, not a specialty. ~ Fellow تكريم مش تخصص.
 ? M/N Which comparison between a LEED Green Associate and a LEED AP is correct?
 +The first shows basic knowledge; the second shows advanced knowledge in a specialty ~ The AP credential builds on the Green Associate credential. ~ الأول أساسي والتاني متخصص.
--The first is a credential for projects; the second is a credential for people ~ Both are for people. ~ الاتنين للأشخاص.
--The first needs 30 CE hours every two years; the second needs only 15 CE hours ~ The numbers are reversed. ~ الأرقام معكوسة.
--The first is issued by Prometric; the second by GBCI ~ GBCI manages both credentials. ~ GBCI للاتنين.
+-The first is a credential for projects; the second is a credential for people ~ Both are for people. ~ الاتنين credentials للأشخاص، مش للمشاريع.
+-The first needs 30 CE hours every two years; the second needs only 15 CE hours ~ The numbers are reversed. ~ الأرقام معكوسة: الـ Green Associate محتاج 15 ساعة، والـ AP محتاج 30.
+-The first is issued by Prometric; the second by GBCI ~ GBCI manages both credentials. ~ الـ GBCI هي المسؤولة عن الاتنين. Prometric بتقدّم الامتحان بس.
 #@exam
 ? M/N A candidate got a score of 168. What does this result mean?
 +The candidate did not pass, because the passing score is 170 ~ 168 is below 170 on the 125-200 scale. ~ 168 أقل من 170.
@@ -55,30 +55,30 @@
 -Speed is not important, because unanswered questions are not counted ~ An unanswered question cannot earn a point. ~ السؤال الفاضي مابياخدش درجة.
 ? M/R What does the handbook say about unscored questions in the LEED Green Associate exam?
 +They are mixed with scored questions and are not identified ~ So a candidate should answer every question seriously. ~ متوزعين ومش متعلّم عليهم.
--They always appear together at the end of the exam ~ They are placed randomly. ~ عشوائي.
--They are marked with a star ~ They are not marked. ~ مفيش علامة.
--They give extra points when a candidate answers them correctly ~ They do not affect the score. ~ مالهمش درجة.
+-They always appear together at the end of the exam ~ They are placed randomly. ~ الأسئلة دي متوزعة عشوائي وسط الامتحان، مش في آخره.
+-They are marked with a star ~ They are not marked. ~ الأسئلة دي مش متعلّم عليها، فماتقدرش تعرفها.
+-They give extra points when a candidate answers them correctly ~ They do not affect the score. ~ الأسئلة دي مابتأثرش على الدرجة، لا بالزيادة ولا بالنقص.
 #@levels
 ? V/N A project has 58 confirmed points. Four more points are pending, and GBCI denies two of them. What is the final level?
 +Gold, with 60 points ~ 58 + 2 = 60, which is the first Gold score. ~ 58 + 2 = 60.
--Silver, with 58 points ~ Two pending points were accepted. ~ اتقبل نقطتين.
--Gold, with 62 points ~ This counts the two denied points. ~ حسب المرفوضين.
+-Silver, with 58 points ~ Two pending points were accepted. ~ فيه نقطتين كانوا pending واتقبلوا، فلازم يتضافوا.
+-Gold, with 62 points ~ This counts the two denied points. ~ الرقم ده حسب النقطتين المرفوضين، وده غلط.
 -Silver, with 56 points ~ Denied pending points are not taken from the 58. ~ مابنطرحش من الـ 58.
 ? M/A Which score is the LOWEST that gives LEED Silver?
 +50 ~ Silver starts at 50 points. ~ Silver من 50.
--40 ~ This is the first Certified score. ~ أول Certified.
--49 ~ This is the highest Certified score. ~ آخر Certified.
--60 ~ This is the first Gold score. ~ أول Gold.
+-40 ~ This is the first Certified score. ~ الـ 40 هي أول درجة في مستوى Certified.
+-49 ~ This is the highest Certified score. ~ الـ 49 هي آخر درجة في مستوى Certified.
+-60 ~ This is the first Gold score. ~ الـ 60 هي أول درجة في مستوى Gold.
 ? M/N A project has 36 points and has met all prerequisites. What is the correct conclusion?
 +It cannot be certified yet, because at least 40 points are needed ~ Prerequisites alone do not give certification. ~ لازم 40 نقطة على الأقل.
--It is Certified, because every prerequisite in the system is met ~ The minimum points are missing. ~ النقط ناقصة.
+-It is Certified, because every prerequisite in the system is met ~ The minimum points are missing. ~ الـ prerequisites لوحدها مش كفاية، لسه الحد الأدنى للنقط ناقص.
 -It is Silver, because prerequisites are counted as bonus points ~ Prerequisites do not give points. ~ الـ prerequisites مالهاش نقط.
 -It must start with a new rating system ~ It only needs more points. ~ محتاج نقط بس.
 #@plat
 ? D/A A New Construction team reaches 86 points and every Platinum condition except embodied carbon, where its reduction is 15%. What must it do for Platinum?
-+Reach at least a 20% embodied carbon reduction ~ This is one of the extra Platinum conditions for New Construction. ~ لازم 20%.
--Collect at least 4 more points in any other category ~ Points are already above 80. ~ النقط كفاية.
--Reduce the total to 80 points ~ This has no benefit. ~ مالوش معنى.
++Reach at least a 20% embodied carbon reduction ~ This is one of the extra Platinum conditions for New Construction. ~ تقليل الـ embodied carbon بنسبة 20% شرط إضافي لـ Platinum في New Construction.
+-Collect at least 4 more points in any other category ~ Points are already above 80. ~ النقط أصلاً فوق 80، فالمشكلة مش في عدد النقط.
+-Reduce the total to 80 points ~ This has no benefit. ~ تقليل النقط مش هيفيد المشروع في حاجة.
 -Nothing, because 86 points is enough for Platinum ~ In v5, points alone are not enough for Platinum. ~ النقط لوحدها مش كفاية.
 ? D/N Which impact area is MOST closely connected with the extra Platinum requirements in LEED v5?
 +@DECARB ~ Electrification, efficiency, renewable energy and embodied carbon all reduce emissions. ~ كلهم بيقللوا الكربون.
@@ -93,24 +93,24 @@
 -@IP
 ? M/A Which two categories are easily confused because both deal with the land around a project?
 +Location and Transportation, and Sustainable Sites ~ LT is about where the site is; SS is about what is done on it. ~ LT المكان، SS تصميم الموقع.
--Water Efficiency, and Energy and Atmosphere ~ These deal with water and energy use. ~ مية وطاقة.
--Materials and Resources, and Project Priorities ~ They do not focus on land. ~ مش أرض.
--Indoor Environmental Quality, and Integrative Process ~ They deal with interiors and planning. ~ داخلي وتخطيط.
+-Water Efficiency, and Energy and Atmosphere ~ These deal with water and energy use. ~ الفئتين دول عن استهلاك المية والطاقة.
+-Materials and Resources, and Project Priorities ~ They do not focus on land. ~ الفئتين دول مش مركزين على الأرض.
+-Indoor Environmental Quality, and Integrative Process ~ They deal with interiors and planning. ~ الفئتين دول عن المساحات الداخلية والتخطيط.
 ? D/N A team compares two strategies: a cool roof and a bicycle room. In which categories do they belong?
 +Cool roof: SS; bicycle room: LT ~ Heat island is in SSc5 and bicycle facilities are in LTc4. ~ الحر SS والعجل LT.
--Cool roof: LT; bicycle room: SS ~ This is reversed. ~ معكوسة.
--Cool roof: EQ; bicycle room: EA ~ Neither category is correct. ~ الاتنين غلط.
--Both belong to SS ~ Bicycles are a transportation topic. ~ العجل نقل.
+-Cool roof: LT; bicycle room: SS ~ This is reversed. ~ الفئتين معكوسين: السطح العاكس SS، وأوضة العجل LT.
+-Cool roof: EQ; bicycle room: EA ~ Neither category is correct. ~ الفئتين غلط: السطح العاكس SS، وأوضة العجل LT.
+-Both belong to SS ~ Bicycles are a transportation topic. ~ العجل موضوع مواصلات، يعني LT مش SS.
 #@impact
 ? D/N A project restores a wetland but makes no change to energy or services for people. Which impact area is the main one?
 +@ECO ~ Restoring habitat supports ecosystems. ~ إصلاح بيئة طبيعية.
 -@DECARB
 -@QOL
--All three equally ~ The question says energy and people are not addressed. ~ السؤال استبعدهم.
+-All three equally ~ The question says energy and people are not addressed. ~ السؤال قال إن الطاقة والناس مش داخلين، فالتلاتة مش متساويين.
 ? M/A Lower-carbon concrete and an all-electric kitchen are chosen for a project. What do they have in common?
 +Both support decarbonization ~ One lowers embodied carbon and the other removes fuel combustion on site. ~ الاتنين بيقللوا الكربون.
--Both support habitat restoration ~ They do not restore land. ~ مش habitat.
--Both are prerequisites in every project ~ The question describes choices, not general prerequisites. ~ دي اختيارات.
+-Both support habitat restoration ~ They do not restore land. ~ الاتنين مابيصلّحوش أرض ولا بيرجّعوا habitat.
+-Both are prerequisites in every project ~ The question describes choices, not general prerequisites. ~ السؤال بيوصف اختيارات، مش prerequisites إجبارية على كل المشاريع.
 -Both earn points in Sustainable Sites ~ These are materials and energy topics. ~ دي MR و EA.
 #@usgbc
 ? D/N A student wants to suggest a change to a future LEED version. Which organization leads that development?
@@ -121,13 +121,13 @@
 ? M/N USGBC is a non-profit organization. What does this mean?
 +Its income supports its mission and is not shared as profit with owners ~ A non-profit can still charge fees and sell education. ~ الدخل بيروح للرسالة مش لأصحاب.
 -It gives all its courses, guides and other services to the public for free ~ A non-profit can charge fees. ~ ممكن ياخد رسوم.
--It is an agency that belongs to the U.S. federal government ~ USGBC is not a government agency. ~ مش حكومة.
--It cannot have members ~ USGBC has member organizations. ~ فيه أعضاء.
+-It is an agency that belongs to the U.S. federal government ~ USGBC is not a government agency. ~ الـ USGBC مش جهة حكومية.
+-It cannot have members ~ USGBC has member organizations. ~ الـ USGBC فيها منظمات أعضاء.
 #@gbci
 ? D/N A supplier offers to "certify your building for LEED" for a low price. Why should the owner refuse?
-+Only GBCI administers LEED certification ~ A supplier can support documentation but cannot award certification. ~ GBCI بس.
--Certification is awarded only by Prometric ~ Prometric delivers exams. ~ بتقدّم الامتحانات.
--Certification is always free ~ Registration and review have fees. ~ فيه رسوم.
++Only GBCI administers LEED certification ~ A supplier can support documentation but cannot award certification. ~ المورّد يقدر يساعد بالمستندات، بس اللي بيدّي الشهادة GBCI بس.
+-Certification is awarded only by Prometric ~ Prometric delivers exams. ~ الـ Prometric بتقدّم الامتحانات بس، ومابتدّيش شهادات للمباني.
+-Certification is always free ~ Registration and review have fees. ~ فيه رسوم للتسجيل وللمراجعة، فالشهادة مش مجانية.
 -Suppliers may certify only ID+C projects ~ Suppliers cannot certify any project. ~ ولا أي مشروع.
 ? M/A Who should a person contact about a problem with a LEED professional credential?
 +@GBCI ~ GBCI manages credentials and their maintenance. ~ GBCI بيدير الـ credentials.
@@ -138,126 +138,126 @@
 ? D/N Which sentence shows the correct relationship between Arc, USGBC and GBCI?
 +USGBC writes LEED, the team documents in Arc, and GBCI reviews ~ Each one has a different role. ~ USGBC بيكتب، الفريق على Arc، و GBCI يراجع.
 -Arc writes LEED, USGBC documents, and GBCI sells products ~ Arc is only a platform. ~ Arc منصة بس.
--GBCI writes LEED, Arc reviews, and USGBC documents ~ All roles are mixed. ~ الأدوار ملخبطة.
--USGBC reviews, GBCI writes LEED, and Arc awards levels ~ The main roles are reversed. ~ معكوسة.
+-GBCI writes LEED, Arc reviews, and USGBC documents ~ All roles are mixed. ~ الأدوار كلها ملخبطة: USGBC بتطوّر LEED، وGBCI بتراجع، وArc منصة رقمية.
+-USGBC reviews, GBCI writes LEED, and Arc awards levels ~ The main roles are reversed. ~ الأدوار الأساسية معكوسة: USGBC بتطوّر النظام وGBCI بتراجع المشاريع.
 ? M/N When should a new project ideally be registered?
 +As early as possible, ideally before the design phase ~ The official guide connects early registration with the integrated design process. ~ بدري قبل التصميم.
 -After the final review, when the credits are known ~ Review is not possible without registration. ~ مفيش مراجعة من غير تسجيل.
--Only after the building is occupied for one full year ~ This loses early opportunities. ~ متأخر.
+-Only after the building is occupied for one full year ~ This loses early opportunities. ~ الانتظار ده بيضيّع الفرص المبكرة في التصميم.
 -On the last day of construction ~ Early decisions would already be fixed. ~ القرارات خلاص اتاخدت.
 #@score
 ? D/N A team has 41 likely points and wants to be Certified. What does good scorecard planning suggest?
 +Target several extra points, because some credits may be denied ~ One lost credit could move the project below 40. ~ خد احتياطي نقط.
 -Stop there, because 41 points is always enough for a safe result ~ Only one point above the limit is risky. ~ نقطة واحدة مخاطرة.
 -Remove some credits to save paper ~ This may put the total below 40. ~ ممكن تنزل عن 40.
--Skip one difficult prerequisite and add one more easy credit ~ Prerequisites cannot be replaced by credits. ~ مينفعش.
+-Skip one difficult prerequisite and add one more easy credit ~ Prerequisites cannot be replaced by credits. ~ الـ prerequisite إجباري، وماينفعش تعوّضه بـ credit.
 ? M/A Which item is the BEST evidence that a credit requirement was met?
-+Completed forms, calculations and supporting documents ~ GBCI reviews documentation. ~ المستندات والحسابات.
++Completed forms, calculations and supporting documents ~ GBCI reviews documentation. ~ الـ GBCI بتراجع المستندات: النماذج والحسابات والملفات الداعمة.
 -A "yes" mark next to the credit on the project scorecard ~ This shows a plan only. ~ ده تخطيط بس.
 -A written promise in an email from the main contractor ~ A promise does not show results. ~ وعد مش إثبات.
--A photo of the project team ~ It does not show compliance. ~ مش إثبات.
+-A photo of the project team ~ It does not show compliance. ~ صورة الفريق مابتثبتش إن المتطلبات اتحققت.
 #@review
 ? M/R What is true about the final review stage?
 +It is optional, because a team can accept the preliminary results ~ The team can accept the preliminary review as final. ~ ممكن نقبل الـ preliminary.
--It happens before the preliminary review ~ It follows the preliminary review. ~ بعده.
--It is required for every prerequisite failure on the same day ~ There is no such rule. ~ مفيش كده.
--It is performed by the project owner ~ GBCI performs the review. ~ GBCI.
+-It happens before the preliminary review ~ It follows the preliminary review. ~ الـ appeal بييجي بعد المراجعة، مش قبل المراجعة الأولية.
+-It is required for every prerequisite failure on the same day ~ There is no such rule. ~ مفيش قاعدة بتقول كده في LEED.
+-It is performed by the project owner ~ GBCI performs the review. ~ الـ GBCI هي اللي بتعمل المراجعة، مش المالك.
 ? D/N Why should a team check everything carefully before accepting the final certification?
 +After acceptance, it can no longer appeal or contest decisions ~ The official guide says that acceptance closes the review. ~ بعد القبول مفيش appeal.
 -After acceptance, it must wait two years to use the LEED logo ~ There is no two-year wait. Certified public projects can promote their result. ~ مفيش انتظار سنتين.
--Acceptance moves the project to the newest rating system ~ The rating system stays the same. ~ مابيتغيرش.
--Acceptance removes all prerequisites ~ Prerequisites remain part of the result. ~ لأ.
+-Acceptance moves the project to the newest rating system ~ The rating system stays the same. ~ المشروع بيفضل على نفس الـ rating system اللي اتسجل عليه.
+-Acceptance removes all prerequisites ~ Prerequisites remain part of the result. ~ الـ prerequisites بتفضل جزء من النتيجة ومابتتلغيش.
 ? M/A A team disagrees with a denied credit and also wants to add a credit it never tried. When is this possible after the final review?
 +In a supplemental (appeal) review, with a fee ~ The team can revise denied credits and add new ones. ~ في الـ appeal وبرسوم.
 -Never, because the final review closes the project ~ It closes only when the team accepts the results. ~ بيتقفل لما نقبل.
--Only during a new Prometric exam ~ Exams are for people. ~ الامتحان للأشخاص.
--Only if USGBC writes a new rating system ~ This is not needed. ~ مش محتاج.
+-Only during a new Prometric exam ~ Exams are for people. ~ امتحان Prometric للأشخاص، ومالوش علاقة بمراجعة المشروع.
+-Only if USGBC writes a new rating system ~ This is not needed. ~ مش محتاجين نظام جديد عشان الحالة دي.
 #@systems
 ? V/A A project is suitable for ID+C in 35% of its floor area and for BD+C in 65%. Which rating system should be used, and for which area?
 +BD+C for the entire floor area ~ 65% is above 60%, and one rating system covers the whole project. ~ فوق 60% ونظام واحد للكل.
 -ID+C for the entire floor area ~ 35% is below 40%, so it should not be used. ~ أقل من 40%.
--BD+C for 65% and ID+C for 35% ~ A project cannot be divided between two systems. ~ مينفعش نقسم.
+-BD+C for 65% and ID+C for 35% ~ A project cannot be divided between two systems. ~ المشروع الواحد ماينفعش يتقسم بين نظامين.
 -Either one, by team choice ~ Free choice is only for 40% to 60%. ~ الاختيار بين 40 و 60 بس.
 ? D/N What makes a renovation "major" enough for BD+C?
 +Extensive interior work plus work on the shell, structure, core systems or site ~ The space normally cannot be used during the work. ~ شغل كبير داخلي ومعاه واجهة أو هيكل أو أنظمة.
--New furniture, wall paint and carpets on every floor of the building ~ This is minor interior work. ~ شغل بسيط.
+-New furniture, wall paint and carpets on every floor of the building ~ This is minor interior work. ~ ده شغل داخلي بسيط، مش major renovation.
 -Any interior work in a project that is older than 10 years ~ Age is not the test. ~ العمر مش المعيار.
--A change of building owner ~ Ownership is not renovation. ~ مش تجديد.
+-A change of building owner ~ Ownership is not renovation. ~ تغيير المالك نقل ملكية، مش تجديد للمبنى.
 ? M/A A new building will be 50% incomplete inside at certification because tenants will finish it. Which option fits?
 +BD+C: Core and Shell ~ At least 40% of the floor area is incomplete. ~ 40% أو أكتر مش متشطب.
 -BD+C: New Construction ~ This needs at least 60% complete. ~ محتاج 60% كامل.
--O+M: Existing Buildings ~ The building is new. ~ المبنى جديد.
+-O+M: Existing Buildings ~ The building is new. ~ المبنى لسه جديد، وO+M للمباني القائمة.
 -ID+C: Commercial Interiors ~ The project includes the shell. ~ فيه هيكل وواجهة.
 ? M/N A building opened three months ago. The owner wants O+M certification today. What is the problem?
 +O+M needs a building that has been operating and occupied for at least one year ~ Performance data must exist. ~ لازم سنة تشغيل.
--O+M is only for buildings that have been in use for more than 20 years ~ There is no such age. ~ مفيش كده.
--O+M is only for houses ~ It is for existing buildings. ~ للمباني القائمة.
+-O+M is only for buildings that have been in use for more than 20 years ~ There is no such age. ~ مفيش شرط إن المبنى يكون عمره 20 سنة.
+-O+M is only for houses ~ It is for existing buildings. ~ نظام O+M للمباني القائمة عموماً، مش للبيوت بس.
 -O+M requires a new facade or a new structure before certification ~ It focuses on operations. ~ بيركّز على التشغيل.
 #@mpr
 ? M/N A restaurant is built inside a train car that moves between cities. Why is it not eligible for LEED?
 +It is not in a permanent location ~ A project designed to move cannot pursue LEED. ~ مش مكان ثابت.
--Restaurants are not eligible ~ Restaurants can be certified. ~ المطاعم ينفع.
--It has no Green Associate ~ This is not an MPR. ~ مش MPR.
--It uses electricity from the train ~ Energy source is not an MPR. ~ مش MPR.
+-Restaurants are not eligible ~ Restaurants can be certified. ~ المطاعم ينفع تاخد شهادة LEED عادي.
+-It has no Green Associate ~ This is not an MPR. ~ وجود Green Associate في الفريق مش من الـ MPRs.
+-It uses electricity from the train ~ Energy source is not an MPR. ~ مصدر الكهربا مش من الـ MPRs.
 ? D/N Which boundary is MOST reasonable for a stand-alone office?
 +The building, its parking, its sidewalks and its landscaping ~ All connected land that supports normal use must be included. ~ كل الأرض التابعة للتشغيل.
--The building only, so that site requirements do not apply ~ This excludes land to gain an advantage. ~ استبعاد لمصلحة.
--Only the floors with good energy results ~ Parts of the building cannot be left out unfairly. ~ مينفعش ننقّي.
+-The building only, so that site requirements do not apply ~ This excludes land to gain an advantage. ~ ده استبعاد لأرض المشروع عشان ياخد ميزة، وده ممنوع.
+-Only the floors with good energy results ~ Parts of the building cannot be left out unfairly. ~ ماينفعش ننقّي الأدوار الكويسة ونسيب الباقي.
 -The building and a public park next to it owned by the city ~ The park is not part of the project. ~ مش تبع المشروع.
 ? M/R What is one goal of the Minimum Program Requirements?
 +To protect the integrity of the LEED program ~ They also give clear guidance and reduce problems during certification. ~ حماية مصداقية LEED.
--To give extra points to small buildings ~ MPRs give no points. ~ مفيش نقط.
--To replace the prerequisites ~ They are a separate set of rules. ~ منفصلة.
--To test the knowledge of the project team ~ Exams do this. ~ دي الامتحانات.
+-To give extra points to small buildings ~ MPRs give no points. ~ الـ MPRs شروط أهلية، ومابتدّيش نقط.
+-To replace the prerequisites ~ They are a separate set of rules. ~ الـ MPRs قواعد منفصلة، ومابتلغيش الـ prerequisites.
+-To test the knowledge of the project team ~ Exams do this. ~ الـ MPRs للمشاريع. معلومات الأشخاص بتتقاس بالامتحانات.
 #@prvcr
 ? D/N A project chooses not to attempt SSc6 Light Pollution Reduction. What happens?
-+It loses the chance for that point, but it can still be certified ~ Credits are optional. ~ credit اختياري.
++It loses the chance for that point, but it can still be certified ~ Credits are optional. ~ الـ credit اختياري: المشروع يخسر النقطة بس ممكن ياخد الشهادة.
 -It cannot be certified, because every item on the scorecard is needed ~ Only missing prerequisites or too few points block certification. ~ الـ prerequisite بس اللي بيمنع.
--It must pay a penalty ~ There is no penalty. ~ مفيش غرامة.
--It must register again under a rating system without this credit ~ This is not needed. ~ مش محتاج.
+-It must pay a penalty ~ There is no penalty. ~ مفيش غرامة على credit ماتحققش.
+-It must register again under a rating system without this credit ~ This is not needed. ~ الـ credit اختياري، فتسيبه من غير ما تسجّل المشروع تاني.
 ? M/A A scorecard shows these items: IPp1, SSc3, LTc1, WEc2. Which one is mandatory?
 +IPp1 ~ The letter "p" means prerequisite. ~ p يعني prerequisite.
 -SSc3 ~ The letter "c" means credit. ~ c يعني credit.
--LTc1 ~ It is an optional credit. ~ اختياري.
--WEc2 ~ It is an optional credit. ~ اختياري.
+-LTc1 ~ It is an optional credit. ~ الـ LTc1 credit اختياري، مش إجباري.
+-WEc2 ~ It is an optional credit. ~ الـ WEc2 credit اختياري، مش إجباري.
 ? D/N Why does LEED have both prerequisites and credits?
 +Prerequisites set a minimum for all; credits let teams choose strategies that suit the project ~ This gives a common base and flexibility. ~ حد أدنى للكل + مرونة.
 -Prerequisites are for USGBC member projects; credits are for all the other projects ~ Membership does not change requirements. ~ العضوية مش فارقة.
 -Prerequisites are for the design phase; credits are for the operation of the building ~ Both can apply to several phases. ~ مش مرتبطة بالمرحلة.
--Prerequisites earn more points than credits ~ Prerequisites earn no points. ~ مالهاش نقط.
+-Prerequisites earn more points than credits ~ Prerequisites earn no points. ~ الـ prerequisites مالهاش نقط خالص.
 #@cirli
 ? D/N A team receives a favorable CIR for LTc3. What must it still do at certification review?
 +Submit documentation that shows it followed the ruling ~ The CIR itself does not award the credit. ~ لازم مستندات، الـ CIR مش بيدي نقطة.
--Nothing, because the point is already awarded ~ A CIR does not guarantee points. ~ مش ضمان.
--Ask USGBC to change the rating system ~ A CIR does not change LEED. ~ مابيغيرش النظام.
--Share the ruling so that other projects can use it as a rule ~ A CIR does not set a precedent. ~ مش precedent.
+-Nothing, because the point is already awarded ~ A CIR does not guarantee points. ~ الـ CIR بيوضّح المتطلب، ومابيضمنش النقطة.
+-Ask USGBC to change the rating system ~ A CIR does not change LEED. ~ الـ CIR بيجاوب على سؤال، ومابيغيّرش نظام LEED.
+-Share the ruling so that other projects can use it as a rule ~ A CIR does not set a precedent. ~ رد الـ CIR لمشروعه بس، ومابيبقاش قاعدة للمشاريع التانية.
 ? M/N Which word separates a LEED Interpretation from a project CIR?
 +Precedent ~ An Interpretation can guide future projects; a CIR cannot. ~ الـ LI بيعمل سابقة.
--Technical ~ Both give technical answers. ~ الاتنين فنيين.
+-Technical ~ Both give technical answers. ~ الاتنين بيدّوا إجابات فنية، فده مش الفرق بينهم.
 -Credit ~ Both can be about a credit. ~ الاتنين عن credits.
 -Question ~ Both answer a question. ~ الاتنين رد على سؤال.
 #@addenda
 ? D/N A project registered in June. USGBC published addenda in February and in September. Which are mandatory for the project?
 +Only the February addenda ~ Addenda published before registration apply. Later ones are optional. ~ اللي قبل التسجيل بس.
 -Only the September addenda ~ These came after registration. ~ بعد التسجيل = اختياري.
--Both ~ The September addenda are optional. ~ سبتمبر اختياري.
--Neither ~ The February addenda were already in force. ~ فبراير إجباري.
+-Both ~ The September addenda are optional. ~ الـ addenda بتاعة سبتمبر نزلت بعد التسجيل، فهي اختيارية.
+-Neither ~ The February addenda were already in force. ~ الـ addenda بتاعة فبراير كانت سارية قبل التسجيل، فهي مطلوبة.
 ? M/A What does "consensus-based" mean in the LEED development process?
 +Different stakeholders review and agree on changes through an open process ~ Volunteers, members and the public take part. ~ أطراف مختلفة بتتفق.
--One technical expert decides all changes and publishes them each year ~ This is the opposite of consensus. ~ العكس.
--The government votes on each credit before it becomes part of LEED ~ LEED is not a government program. ~ مش حكومي.
--Projects with the most points write the rules ~ Points do not give this right. ~ مالهاش علاقة.
+-One technical expert decides all changes and publishes them each year ~ This is the opposite of consensus. ~ ده عكس الـ consensus، اللي معناه إن ناس كتير بتشارك في القرار.
+-The government votes on each credit before it becomes part of LEED ~ LEED is not a government program. ~ الـ LEED مش برنامج حكومي، والحكومة مابتصوّتش عليه.
+-Projects with the most points write the rules ~ Points do not give this right. ~ عدد نقط المشروع مابيدّيش صاحبه حق يكتب القواعد.
 #@benefits
 ? D/N An investor cares only about money. Which argument for green building is MOST relevant?
 +Lower operating costs and stronger asset value ~ These are financial benefits over the life of the building. ~ تشغيل أرخص وقيمة أعلى.
--More habitat for birds and other wildlife ~ This is an ecological benefit. ~ فايدة بيئية.
--Less light pollution and a clearer night sky ~ This is an environmental benefit. ~ فايدة بيئية.
--More community art ~ This is a social benefit. ~ فايدة اجتماعية.
+-More habitat for birds and other wildlife ~ This is an ecological benefit. ~ دي فايدة بيئية، لأنها للطيور والحياة البرية.
+-Less light pollution and a clearer night sky ~ This is an environmental benefit. ~ تقليل التلوث الضوئي فايدة بيئية.
+-More community art ~ This is a social benefit. ~ الفن للمجتمع فايدة اجتماعية.
 ? M/N Which benefit is social rather than financial or environmental?
-+Healthier and more comfortable occupants ~ Human wellbeing is a social benefit. ~ صحة الناس.
--Lower water and energy bills ~ This is mainly financial. ~ فلوس.
--Less construction waste in landfills ~ This is mainly environmental. ~ بيئة.
--Higher rental income ~ This is financial. ~ فلوس.
++Healthier and more comfortable occupants ~ Human wellbeing is a social benefit. ~ صحة وراحة الناس فايدة اجتماعية.
+-Lower water and energy bills ~ This is mainly financial. ~ توفير الفواتير فايدة مالية في الأساس.
+-Less construction waste in landfills ~ This is mainly environmental. ~ تقليل مخلفات البناء فايدة بيئية في الأساس.
+-Higher rental income ~ This is financial. ~ زيادة الإيجار فايدة مالية.
 #roles|Project administrator and owner roles|21,22|GD|Certification process|ext
 E The owner has ultimate control over the LEED application and accepts the certification agreement. The project administrator manages the work: assigns credits, checks quality and submits the application. The person who registers the project becomes the administrator first, but this role can be transferred.
 A الـ owner صاحب السلطة النهائية على طلب LEED. الـ project administrator بيدير الشغل: يوزع الـ credits ويراجع الجودة ويقدّم الطلب. اللي بيسجّل المشروع بيبقى administrator تلقائي، والدور ممكن يتنقل.
@@ -267,20 +267,20 @@ M Owner owns, admin organizes. || المالك يملك، والـ admin ينظ�
 X The LEED consultant assigns SSp1 to the civil engineer and checks the files before submittal. || الاستشاري وزّع SSp1 على المهندس المدني وراجع الملفات.
 K project administrator, owner, application
 ? M/R Who has the final authority over a project's LEED application?
-+The owner ~ The official guide says that the owner has ultimate control. ~ المالك.
++The owner ~ The official guide says that the owner has ultimate control. ~ الـ guide الرسمي بيقول إن المالك هو صاحب التحكم النهائي.
 -The product supplier ~ Suppliers only give product data. ~ المورد بيدي بيانات بس.
--The local newspaper ~ This is not a project role. ~ مش دور.
--The exam provider ~ Exams are not related to projects. ~ مالهاش علاقة.
+-The local newspaper ~ This is not a project role. ~ الجرنال المحلي مالوش دور في المشروع.
+-The exam provider ~ Exams are not related to projects. ~ الجهة اللي بتقدّم الامتحانات مالهاش علاقة بالمشاريع.
 ? M/A Before submittal, one person checks that all forms are complete and all files are correct. Whose main task is this?
 +The project administrator's ~ This person has the quality control role. ~ دور الـ administrator.
--The GBCI reviewer's ~ The reviewer works after submittal. ~ بعد التقديم.
--The building tenant's ~ Tenants do not manage the application. ~ مش دورهم.
--The Prometric proctor's ~ A proctor watches exams. ~ بيراقب امتحانات.
+-The GBCI reviewer's ~ The reviewer works after submittal. ~ المراجع بيشتغل بعد ما الفريق يقدّم المستندات.
+-The building tenant's ~ Tenants do not manage the application. ~ المستأجر مش هو اللي بيدير طلب الشهادة.
+-The Prometric proctor's ~ A proctor watches exams. ~ الـ proctor بيراقب الامتحانات بس.
 ? D/A The architect registered the project, but a consultant will manage LEED work. What can the team do?
 +Transfer the project administrator role to the consultant ~ The role can be transferred to another team member. ~ الدور ممكن يتنقل.
--Register the same project a second time ~ This is not needed. ~ مش محتاج.
+-Register the same project a second time ~ This is not needed. ~ المشروع متسجل خلاص، ومش محتاج يتسجل تاني.
 -Ask GBCI to manage the documents ~ GBCI is the independent reviewer. ~ GBCI مراجع مستقل.
--Keep the architect, because the role is permanent ~ The role is not permanent. ~ مش ثابت.
+-Keep the architect, because the role is permanent ~ The role is not permanent. ~ الدور ده مش ثابت، وينفع يتغيّر لشخص تاني.
 #timeline|Deadlines after certification and submittal|22,26|GD|Certification process|ext
 E BD+C and ID+C projects must submit for review no later than two years after substantial completion. After certification, projects commit to share whole-project energy and water data with USGBC for five years.
 A مشاريع BD+C و ID+C لازم تقدّم للمراجعة خلال سنتين من substantial completion. وبعد الشهادة، المشروع بيلتزم يشارك بيانات الطاقة والمية مع USGBC خمس سنين.
@@ -290,20 +290,20 @@ M 2 to submit, 5 to share. || 2 تقديم و 5 بيانات.
 X A tower was completed in May 2025, so it must submit by May 2027. || برج خلص مايو 2025، آخر معاد مايو 2027.
 K substantial completion, deadline, data sharing
 ? M/R For how long do certified projects commit to share whole-project energy and water data?
-+Five years ~ The official guide states a five-year period. ~ 5 سنين.
--One year ~ This is too short. ~ قليل.
--Fifteen years ~ 15 years is for affordable housing in LTc2. ~ 15 للسكن.
--Twenty-five years ~ 25 years is the carbon projection in IPp3. ~ 25 للكربون.
++Five years ~ The official guide states a five-year period. ~ الـ guide الرسمي بيحدد مدة خمس سنين.
+-One year ~ This is too short. ~ سنة واحدة مدة أقل من المطلوب.
+-Fifteen years ~ 15 years is for affordable housing in LTc2. ~ الـ 15 سنة دي للـ affordable housing في LTc2.
+-Twenty-five years ~ 25 years is the carbon projection in IPp3. ~ الـ 25 سنة دي مدة توقّع الكربون في IPp3.
 ? D/A A BD+C building received its certificate of occupancy on 1 June 2025. What is the latest time to submit for the LEED review?
-+By 1 June 2027 ~ The limit is two years after substantial completion. ~ سنتين.
++By 1 June 2027 ~ The limit is two years after substantial completion. ~ الحد هو سنتين بعد الـ substantial completion.
 -By 1 September 2025 ~ Three months is too short. ~ 3 شهور مش القاعدة.
 -By 1 June 2026 ~ One year is not the limit. ~ سنة مش الحد.
 -By 1 June 2030 ~ Five years is the data-sharing period. ~ 5 سنين للبيانات.
 ? M/N Why does USGBC ask certified projects to share energy and water data?
 +To understand real performance and support improvement ~ Actual data can be compared with design targets. ~ نعرف الأداء الحقيقي.
--To decide the fair monthly rent of certified buildings ~ Rent is decided by owners. ~ الإيجار للمالك.
--To choose exam questions ~ This is unrelated. ~ مالوش علاقة.
--To calculate the certification review fee a second time ~ The fee was already paid. ~ اتدفع خلاص.
+-To decide the fair monthly rent of certified buildings ~ Rent is decided by owners. ~ الإيجار بيحدده المالك، مش المستند ده.
+-To choose exam questions ~ This is unrelated. ~ اختيار أسئلة الامتحان مالوش علاقة بالمشروع.
+-To calculate the certification review fee a second time ~ The fee was already paid. ~ رسوم مراجعة الشهادة اتدفعت خلاص، ومابتتحسبش تاني.
 #resources|LEED reference resources|18,21,30|GD,HB|Rulings and addenda|ext
 E Know which resource answers which question. Rating system: the official requirements. Reference guide: how to understand and apply them. Credit library: online list of credits. Addenda database: corrections and LEED Interpretations. Project directory: information on LEED projects.
 A اعرف كل مرجع لإيه. rating system: المتطلبات الرسمية. reference guide: إزاي تفهم وتطبق. credit library: الـ credits أونلاين. addenda database: التصحيحات والـ Interpretations. project directory: معلومات المشاريع.
@@ -313,20 +313,20 @@ M Rules, Guide, Fixes, Examples. || قواعد، شرح، تصحيح، أمثل�
 X A student looks in the project directory to find Gold hotels in Dubai. || طالب بيدوّر على فنادق Gold في دبي.
 K reference guide, credit library, directory
 ? M/A A team wants step-by-step guidance on how to apply a credit. Which resource is MOST useful?
-+The LEED reference guide ~ It explains the requirements and gives practical guidance. ~ بيشرح التطبيق.
--The project directory ~ It lists projects, not guidance. ~ قائمة مشاريع.
--The exam appointment page ~ This is for candidates. ~ للامتحان.
--The scorecard ~ It lists points only. ~ نقط بس.
++The LEED reference guide ~ It explains the requirements and gives practical guidance. ~ الـ reference guide بيشرح المتطلبات ويدّي إرشادات للتطبيق.
+-The project directory ~ It lists projects, not guidance. ~ الـ directory قائمة بالمشاريع، مش شرح للمتطلبات.
+-The exam appointment page ~ This is for candidates. ~ صفحة الحجز للناس اللي داخلة الامتحان بس.
+-The scorecard ~ It lists points only. ~ الـ scorecard بيعرض النقط بس، من غير شرح.
 ? M/A Where can a team search for published LEED Interpretations?
 +The addenda database ~ Interpretations are published there as addenda. ~ قاعدة بيانات الـ addenda.
 -The project's own CIR file ~ This contains only its own rulings. ~ ردود المشروع بس.
--The Prometric website ~ It is for exam booking. ~ لحجز الامتحان.
--The building permit ~ It is a local document. ~ مستند محلي.
+-The Prometric website ~ It is for exam booking. ~ موقع Prometric لحجز ميعاد الامتحان.
+-The building permit ~ It is a local document. ~ رخصة البناء مستند محلي، مش مرجع لـ LEED.
 ? M/A A researcher wants examples of certified schools and their scorecards. Which resource is BEST?
-+The LEED project directory ~ Public projects can show their level, points and scorecard. ~ مشاريع بنقطها.
--The addenda database ~ It contains corrections and rulings. ~ تصحيحات.
--The candidate handbook ~ It explains the exam. ~ للامتحان.
--The list of Minimum Program Requirements ~ It gives eligibility rules. ~ شروط أهلية.
++The LEED project directory ~ Public projects can show their level, points and scorecard. ~ المشاريع المعلنة بتظهر هناك بالمستوى والنقط والـ scorecard.
+-The addenda database ~ It contains corrections and rulings. ~ قاعدة بيانات الـ addenda فيها تصحيحات وقرارات، مش مشاريع.
+-The candidate handbook ~ It explains the exam. ~ الـ handbook ده بيشرح الامتحان، مش المشاريع.
+-The list of Minimum Program Requirements ~ It gives eligibility rules. ~ قائمة الـ MPRs بتحدد مين مؤهل للتسجيل بس.
 #reviewtype|Expedited review and review timing|22|GD|Certification process|ext
 E GBCI normally returns each review phase in 20-25 business days. An expedited review may be available for an extra charge and takes 10-12 business days. It is faster, but it does not change the requirements.
 A الـ GBCI عادة بيرد في 20-25 يوم عمل لكل مرحلة. الـ expedited review برسوم زيادة وبياخد 10-12 يوم. أسرع بس من غير تغيير المتطلبات.
@@ -337,14 +337,14 @@ X An owner needs the result before a big opening, so the team asks GBCI early fo
 K expedited, business days
 ? M/R What is an expedited review?
 +A faster GBCI review for an additional charge ~ It reduces the review time by about half. ~ أسرع وبرسوم زيادة.
--A shorter review that checks fewer prerequisites ~ The requirements stay the same. ~ نفس المتطلبات.
--A quick review done by the owner before GBCI ~ GBCI still does the review. ~ GBCI.
--A free second review ~ It has an extra cost. ~ مش مجاني.
+-A shorter review that checks fewer prerequisites ~ The requirements stay the same. ~ المتطلبات هي هي، والمراجعة مابتقلّش.
+-A quick review done by the owner before GBCI ~ GBCI still does the review. ~ الـ GBCI هي اللي بتراجع برضه، مش المالك.
+-A free second review ~ It has an extra cost. ~ المراجعة السريعة ليها تكلفة زيادة، مش مجانية.
 ? D/N An owner thinks that paying for an expedited review improves the chance of reaching Gold. What is the BEST answer?
-+It changes only the review time, not the requirements or the points ~ Compliance is checked in the same way. ~ الوقت بس.
--It adds one bonus point, because the project is documented faster ~ No points are linked with speed. ~ مفيش نقط.
++It changes only the review time, not the requirements or the points ~ Compliance is checked in the same way. ~ اللي بيتغيّر وقت المراجعة بس، والمتطلبات والنقط زي ما هي.
+-It adds one bonus point, because the project is documented faster ~ No points are linked with speed. ~ السرعة مابتدّيش أي نقط.
 -It removes the preliminary review ~ The review stages remain. ~ المراحل زي ما هي.
--It lets the owner choose a reviewer who knows the project well ~ This is not offered. ~ مش متاح.
+-It lets the owner choose a reviewer who knows the project well ~ This is not offered. ~ المالك مابيختارش المراجع.
 #zero40|Scenario: certification journey|21,22,23,28|GD,MPR|Certification process
 E These questions join several Lecture 1 ideas: eligibility (MPR), rating system, registration, prerequisites, points, review and level. In the exam, solve them in this order.
 A الأسئلة دي بتجمع أفكار Lecture 1: الأهلية، نظام التقييم، التسجيل، الـ prerequisites، النقط، المراجعة، المستوى. حلها بالترتيب ده.
@@ -355,31 +355,31 @@ X A 900 sq ft new kiosk with 60 possible points is not eligible for BD+C, becaus
 K scenario, eligibility, level
 ? V/N A 900-square-foot new café is on permanent land, met all prerequisites and planned 65 points under BD+C. What stops it?
 +Its floor area is below the BD+C minimum of 1,000 square feet ~ Size is an MPR, and it is checked for eligibility. ~ أقل من 1,000 قدم.
--It needs at least 80 points, because very small projects have a higher limit ~ There is no such rule. ~ مفيش كده.
--Cafés cannot use LEED ~ Cafés can be certified. ~ ينفع.
+-It needs at least 80 points, because very small projects have a higher limit ~ There is no such rule. ~ مفيش قاعدة بتقول كده في LEED.
+-Cafés cannot use LEED ~ Cafés can be certified. ~ الكافيهات ينفع تاخد شهادة LEED.
 -Its number of planned points is still too low for LEED Gold ~ 65 points is in the Gold range. ~ 65 = Gold.
 ? V/N Project X: 82 points, all prerequisites, all extra Platinum items. Project Y: 90 points, one denied prerequisite. Project Z: 81 points, all prerequisites, no renewable energy. How are they ranked now?
 +X is Platinum, Z is Gold, Y is not certified ~ Y misses a prerequisite and Z misses an extra Platinum item. ~ Y ناقص prerequisite و Z ناقص شرط Platinum.
 -Y is Platinum, X is Platinum, Z is Platinum ~ Points alone are not enough. ~ النقط مش كفاية.
 -X is Platinum, Y is Gold, Z is not certified ~ A missing prerequisite blocks Y completely. ~ Y مابياخدش حاجة.
--X is Gold, Z is Gold, Y is Silver ~ X meets all Platinum conditions. ~ X كامل.
+-X is Gold, Z is Gold, Y is Silver ~ X meets all Platinum conditions. ~ المشروع X حقق كل شروط Platinum، فهو مش Gold.
 ? V/A A project expects 63 points. In the review, two credits worth 2 points each are denied. One is won back on appeal. Which level does it earn?
 +Gold with 61 points ~ 63 - 4 + 2 = 61. ~ 63 - 4 + 2.
 -Silver with 59 points ~ This forgets the appeal result. ~ نسي الـ appeal.
 -Gold with 63 points ~ One credit is still denied. ~ لسه واحد مرفوض.
--Silver with 57 points ~ This subtracts too many points. ~ طرح زيادة.
+-Silver with 57 points ~ This subtracts too many points. ~ هنا اتطرح نقط أكتر من اللازم.
 ? V/N Which project has the CORRECT order of events?
 +Checks MPRs, selects a rating system, registers, documents, is reviewed ~ Eligibility and system selection come before registration. ~ الأهلية والاختيار قبل التسجيل.
 -Registers, is reviewed, checks MPRs, documents, selects a rating system ~ MPRs and system selection come before registration, and documents come before review. ~ الأهلية والاختيار قبل التسجيل، والمستندات قبل المراجعة.
 -Is reviewed, selects a rating system, registers, checks MPRs, documents ~ Review needs documents first. ~ المراجعة محتاجة مستندات.
--Documents, is reviewed, checks MPRs, registers ~ Eligibility must be checked first. ~ الأهلية الأول.
+-Documents, is reviewed, checks MPRs, registers ~ Eligibility must be checked first. ~ لازم تتأكد من الأهلية (MPRs) الأول قبل أي خطوة.
 ? D/N A consultant holds LEED AP, uses the reference guide, and marks 80 points on the scorecard. What can the consultant honestly tell the owner?
 +"We are targeting Platinum, but GBCI's review and extra requirements decide" ~ A plan is not a result. ~ ده هدف مش نتيجة.
 -"We are already Platinum" ~ The review has not happened. ~ لسه مفيش مراجعة.
--"I am a LEED AP, so my credential guarantees the Platinum level for you" ~ A credential does not guarantee a level. ~ مش ضمان.
+-"I am a LEED AP, so my credential guarantees the Platinum level for you" ~ A credential does not guarantee a level. ~ وجود LEED AP مابيضمنش أي مستوى للمبنى.
 -"80 points is enough for Platinum in v5, so the result is already certain" ~ Extra requirements exist. ~ فيه شروط زيادة.
 ? D/N Two owners compare projects. One says "registered with LEED" and the other says "LEED certified." What is the difference?
 +Registered means the project started the process; certified means it completed the review ~ Registration shows intent only. ~ registered بداية، certified خلص.
--There is no difference ~ They are two different stages. ~ مرحلتين مختلفتين.
+-There is no difference ~ They are two different stages. ~ دي مرحلتين مختلفتين: registered في الأول، وcertified بعد المراجعة.
 -Registered means the project has all its points; certified means it has a plaque ~ Registration does not mean that points were reviewed. ~ التسجيل مش معناه إن النقط اتراجعت.
--Registered is used for LEED professionals; certified is used for green products ~ Both words describe projects here. ~ الاتنين للمشاريع.
+-Registered is used for LEED professionals; certified is used for green products ~ Both words describe projects here. ~ الكلمتين هنا عن المشاريع، مش عن الأشخاص ولا المنتجات.

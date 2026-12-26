@@ -1,68 +1,68 @@
 #@ipkey
 ? M/N Which sentence shows traditional (linear) design and NOT integrative design?
 +Each discipline finishes its work and passes it to the next one ~ In a linear process, teams work separately. ~ كل واحد يخلص ويسلّم للي بعده.
--The owner, architect and engineers set goals together ~ This is integrative. ~ ده integrative.
+-The owner, architect and engineers set goals together ~ This is integrative. ~ لما الكل يحدد الأهداف سوا، ده شغل integrative.
 -The same early analysis is repeated whenever the design changes ~ Repeating analysis is a key part of integration. ~ تكرار التحليل من الـ integration.
--The contractor gives advice during early design ~ This is integrative. ~ ده integrative.
+-The contractor gives advice during early design ~ This is integrative. ~ مشاركة المقاول بدري في التصميم شغل integrative.
 ? D/N An engineer says that early meetings waste time. Which reason BEST supports them?
 +Early changes cost little and have a large effect ~ Later changes are expensive and have less effect. ~ التغيير بدري رخيص وتأثيره كبير.
 -Early meetings remove the need for drawings ~ Drawings are still needed. ~ الرسومات لسه مطلوبة.
--Early meetings guarantee a certification level ~ No level is guaranteed. ~ مفيش ضمان.
--Early meetings are only for the owner's comfort ~ They improve the design. ~ بتحسّن التصميم.
+-Early meetings guarantee a certification level ~ No level is guaranteed. ~ الاجتماعات المبكرة بتساعد، بس مابتضمنش مستوى معين.
+-Early meetings are only for the owner's comfort ~ They improve the design. ~ الاجتماعات المبكرة هدفها تحسين التصميم، مش راحة المالك.
 #@ipstruct
 ? D/N A New Construction team is worried because it did not prepare tenant guidelines. What should it know?
 +IPp4 Tenant Guidelines applies to Core and Shell, not to New Construction ~ New Construction does not have this prerequisite. ~ IPp4 لـ CS بس.
 -The project will lose its certification because of this missing item ~ The prerequisite does not apply to it. ~ مش مطلوبة منه.
--The project loses 6 points ~ Prerequisites have no points. ~ مفيش نقط.
+-The project loses 6 points ~ Prerequisites have no points. ~ الـ prerequisites مالهاش نقط، فمفيش نقط تتخصم.
 -IPp4 can be replaced by extra points in the credit IPc1 ~ A prerequisite is never replaced by points, and IPp4 does not apply here. ~ الـ prerequisite مابيتبدلش بنقط، وأصلاً مش مطلوبة هنا.
 ? M/A Which IP items apply to BOTH New Construction and Core and Shell?
-+IPp1, IPp2, IPp3 and IPc1 ~ IPp4 and IPc2 are only for Core and Shell. ~ المشتركين دول.
++IPp1, IPp2, IPp3 and IPc1 ~ IPp4 and IPc2 are only for Core and Shell. ~ دول المشتركين. الـ IPp4 والـ IPc2 لـ Core and Shell بس.
 -IPp4 and IPc2 only ~ These are only for Core and Shell. ~ دول CS بس.
--IPc2 only ~ Green Leases is only for Core and Shell. ~ CS بس.
+-IPc2 only ~ Green Leases is only for Core and Shell. ~ الـ IPc2 (Green Leases) لـ Core and Shell بس.
 -IPp1 and IPp4 only ~ IPp4 is not for New Construction. ~ IPp4 مش NC.
 #@ipp1
 ? D/A An assessment in a coastal city lists sea level rise, hurricanes, extreme heat and hail. What is a correct next step?
 +Choose the priority hazards and study their effect on the project ~ The official text asks for at least two priority hazards. ~ نختار الأهم وندرس تأثيره.
--Remove every hazard that would increase the construction cost ~ Risk, not cost, sets the priority. ~ الأولوية للخطر.
+-Remove every hazard that would increase the construction cost ~ Risk, not cost, sets the priority. ~ الأولوية بتتحدد بدرجة الخطر، مش بالتكلفة.
 -Study only the hazard that happened last week ~ Future climate must be considered. ~ لازم المستقبل كمان.
--Keep the list for the operations team to use after opening day ~ The results should guide the design. ~ النتيجة للتصميم.
+-Keep the list for the operations team to use after opening day ~ The results should guide the design. ~ النتايج لازم توجّه التصميم، مش تتساب لبعد الافتتاح.
 ? M/N What is the difference between a climate resilience assessment and a carbon assessment?
 +The first studies climate effects on the project; the second studies its emissions ~ One is about hazards and the other about emissions. ~ الأول تأثير المناخ علينا والتاني تأثيرنا عليه.
--The first is an optional study by the owner; the second is a credit worth 2 points ~ Both are prerequisites. ~ الاتنين prerequisites.
--The first is required only for homes; the second is required only for office projects ~ Both apply to BD+C projects. ~ للكل.
--There is no difference ~ They study opposite directions. ~ مختلفين.
+-The first is an optional study by the owner; the second is a credit worth 2 points ~ Both are prerequisites. ~ الاتنين prerequisites إجبارية، ومفيهمش نقط.
+-The first is required only for homes; the second is required only for office projects ~ Both apply to BD+C projects. ~ الاتنين مطلوبين من كل مشاريع BD+C.
+-There is no difference ~ They study opposite directions. ~ الاتنين مختلفين، كل واحد بيدرس اتجاه عكس التاني.
 ? D/N A project selects extreme heat as a priority hazard. Which design move responds MOST directly?
 +Shaded outdoor areas and a cool roof ~ They lower heat risk for people and the building. ~ ضل وسطح بارد.
--Raised electrical rooms ~ This responds to flooding. ~ ده للفيضان.
--Impact-resistant windows for hurricanes ~ This responds to wind. ~ ده للرياح.
--A snow-removal plan ~ This responds to winter storms. ~ ده للتلج.
+-Raised electrical rooms ~ This responds to flooding. ~ رفع غرف الكهربا حل للفيضان.
+-Impact-resistant windows for hurricanes ~ This responds to wind. ~ الشبابيك المقاومة للصدمات حل للرياح والأعاصير.
+-A snow-removal plan ~ This responds to winter storms. ~ خطة إزالة التلج حل للعواصف الشتوية.
 #@ipp2
 ? D/A A team learns that a neighborhood has high asthma rates and heavy truck traffic. Which use of the Human Impact Assessment is BEST?
 +Reduce dust and vehicle emissions during construction and operation ~ The response matches the health findings. ~ حل مرتبط بالمشكلة الصحية.
 -Keep the study in the project file and continue with the first design ~ Findings should inform decisions. ~ لازم نستخدم النتيجة.
--Move the truck entrance next to the school to shorten the route ~ This increases harm. ~ ضرر أكتر.
--Study only the income of the owner ~ The assessment is about the community. ~ عن المجتمع.
+-Move the truck entrance next to the school to shorten the route ~ This increases harm. ~ نقل مدخل اللواري جنب المدرسة بيزوّد الضرر على الأطفال.
+-Study only the income of the owner ~ The assessment is about the community. ~ التقييم عن المجتمع كله، مش عن دخل المالك.
 ? M/A Which data belongs to "human use and health impacts"?
-+Access to healthy food and nearby medical services ~ These describe health conditions of people. ~ صحة الناس.
++Access to healthy food and nearby medical services ~ These describe health conditions of people. ~ الأكل الصحي والخدمات الطبية بيوصفوا صحة الناس.
 -Zoning maps and the types of nearby land use ~ These belong to infrastructure and land use. ~ دي land use.
--Age and employment statistics ~ These are demographics. ~ دي demographics.
+-Age and employment statistics ~ These are demographics. ~ السن والتوظيف تبع الـ demographics.
 -Wind, sound and daylight around the building ~ These belong to occupant experience. ~ دي occupant experience.
 ? D/N What is the difference between "demographics" and "local infrastructure"?
 +Demographics describe people; infrastructure describes places and services ~ Age and income versus transport and utilities. ~ الناس مقابل الخدمات.
--Demographics describe local soil; infrastructure describes local plants ~ These are site topics. ~ دي موقع.
--Demographics are an optional study; infrastructure is a required study ~ Both are part of the assessment. ~ الاتنين جزء.
--Demographics are for homes only ~ They are used for all projects. ~ للكل.
+-Demographics describe local soil; infrastructure describes local plants ~ These are site topics. ~ التربة والنباتات مواضيع site، مش demographics ولا infrastructure.
+-Demographics are an optional study; infrastructure is a required study ~ Both are part of the assessment. ~ الاتنين جزء مطلوب من نفس التقييم.
+-Demographics are for homes only ~ They are used for all projects. ~ الـ demographics بتتدرس في كل المشاريع، مش البيوت بس.
 #@ipp3
 ? D/N The carbon report for a design shows large emissions from refrigerants. Which team member can MOST directly change this?
 +The mechanical engineer ~ Refrigerants are in cooling and heating equipment. ~ في معدات التكييف.
--The landscape architect ~ This person works on the site. ~ شغل الموقع.
+-The landscape architect ~ This person works on the site. ~ مهندس الـ landscape شغله الموقع الخارجي.
 -The exam proctor ~ This is not a project role. ~ مش دور في المشروع.
--The sign designer ~ Signs do not use refrigerants. ~ مالوش علاقة.
+-The sign designer ~ Signs do not use refrigerants. ~ اليفط مافيهاش refrigerants، فمصممها مالوش دور هنا.
 ? M/N What is the difference between operational carbon and embodied carbon?
 +Operational carbon comes from building use; embodied carbon comes from materials ~ Energy use versus making and transporting materials. ~ التشغيل مقابل المواد.
--Operational carbon is stored in the soil; embodied carbon is stored in water bodies ~ This is not correct. ~ غلط.
--Operational carbon is before construction; embodied carbon is after 25 years ~ The timing is wrong. ~ التوقيت غلط.
--They are the same emissions with two names ~ The sources are different. ~ المصادر مختلفة.
+-Operational carbon is stored in the soil; embodied carbon is stored in water bodies ~ This is not correct. ~ الكلام ده غلط. operational من التشغيل، وembodied من المواد.
+-Operational carbon is before construction; embodied carbon is after 25 years ~ The timing is wrong. ~ التوقيت غلط: operational وقت التشغيل، وembodied أغلبه قبله.
+-They are the same emissions with two names ~ The sources are different. ~ مصدرهم مختلف: واحد من التشغيل والتاني من المواد.
 ? M/A A team wants data for transportation in its carbon projection. Which credit can provide it?
 +@LTc4 ~ The transportation assessment provides this optional data. ~ تقييم النقل بيدي البيانات.
 -@SSc6
@@ -71,58 +71,58 @@
 #@ipp4
 ? D/A Which tenant guideline sentence is MOST useful for a new tenant?
 +"Our fixtures are low-flow. Choose similar ones; here is how to meet the prerequisite" ~ It connects a building feature with tenant action. ~ بيربط الميزة بالتصرف المطلوب.
--"The building is modern and green, and we are proud that you are our new tenant" ~ This gives no guidance. ~ مفيش إرشاد.
+-"The building is modern and green, and we are proud that you are our new tenant" ~ This gives no guidance. ~ الكلام ده ترحيب، ومافيهوش أي إرشاد للمستأجر.
 -"In an emergency, use the nearest stairs and call the building security office" ~ This is safety information, not sustainability guidance. ~ دي معلومات أمان مش استدامة.
--"The owner bought the land in 2019" ~ This does not help the tenant's design. ~ مش مفيد.
+-"The owner bought the land in 2019" ~ This does not help the tenant's design. ~ سنة شراء الأرض مش هتساعد المستأجر في التصميم.
 ? M/N Tenant guidelines are given, but a tenant does not follow one recommendation. Does this cancel the project's IPp4?
 +No, because the prerequisite is about providing information ~ Guidelines inform tenants; a lease can make requirements binding. ~ المطلوب نوفّر المعلومات.
--Yes, because the guidelines have the same force as a building law ~ Guidelines are not laws. ~ مش قانون.
--Yes, because each tenant must earn 40 points for its own space ~ Tenants do not need this. ~ مش مطلوب.
+-Yes, because the guidelines have the same force as a building law ~ Guidelines are not laws. ~ الـ guidelines إرشادات، مش قانون ملزم.
+-Yes, because each tenant must earn 40 points for its own space ~ Tenants do not need this. ~ المستأجر مش مطلوب منه 40 نقطة لمساحته.
 -No, because IPp4 is optional ~ It is required for Core and Shell. ~ إجبارية لـ CS.
 #@ipc1
 ? D/A Which group gives the MOST diverse perspectives for a charette with the owner?
 +Mechanical engineer, contractor, facility manager, community representative ~ These are four different points of view. ~ أربع وجهات نظر.
--Structural architect, interior architect, senior architect, junior architect ~ They share one discipline. ~ تخصص واحد.
+-Structural architect, interior architect, senior architect, junior architect ~ They share one discipline. ~ كلهم تخصص واحد، والمطلوب تخصصات مختلفة.
 -Owner's assistant, owner's lawyer, owner's accountant, owner's secretary ~ They all represent the owner's side. ~ كلهم طرف المالك.
--Four suppliers of the same carpet ~ They represent one product. ~ منتج واحد.
+-Four suppliers of the same carpet ~ They represent one product. ~ كلهم بيمثلوا منتج واحد، مش وجهات نظر مختلفة.
 ? M/N What is the difference between the OPR and the BOD?
 +The OPR states what the owner needs; the BOD explains how the design will answer ~ Requirements first, response second. ~ المالك عايز إيه، والتصميم هيعمل إيه.
--The OPR is written by the contractor after tender; the BOD is written by the tenant ~ The authors are wrong. ~ الكاتب غلط.
--The OPR is a permit; the BOD is a lease ~ Neither is correct. ~ لأ.
--The OPR covers demolition work only; the BOD covers landscaping work only ~ Both guide the whole design. ~ للتصميم كله.
+-The OPR is written by the contractor after tender; the BOD is written by the tenant ~ The authors are wrong. ~ الكُتّاب غلط: الـ OPR من المالك، والـ BOD من فريق التصميم.
+-The OPR is a permit; the BOD is a lease ~ Neither is correct. ~ الاتنين مستندات تصميم، لا رخصة ولا عقد إيجار.
+-The OPR covers demolition work only; the BOD covers landscaping work only ~ Both guide the whole design. ~ الاتنين بيوجّهوا التصميم كله، مش الهدم أو الزراعة بس.
 ? D/N A team's goals are: "low carbon, low energy cost, and low peak demand." Why are these goals incomplete for IPc1?
 +They do not address quality of life or ecology ~ Goals should cover all three impact areas. ~ لازم التلات impact areas.
--They must include the paint color ~ This is a design detail. ~ تفصيلة.
--Goals are not allowed before construction ~ Early goals are required. ~ لازم بدري.
--They need a signed lease ~ Leases are in IPc2. ~ ده IPc2.
+-They must include the paint color ~ This is a design detail. ~ لون الدهان تفصيلة تصميم، مش هدف أساسي.
+-Goals are not allowed before construction ~ Early goals are required. ~ الأهداف لازم تتحط بدري، قبل التنفيذ.
+-They need a signed lease ~ Leases are in IPc2. ~ عقد الإيجار الموقّع مطلوب في IPc2، مش هنا.
 #@ipc2
 ? D/N Which situation MOST clearly shows an executed green lease?
 +The owner and tenant signed a lease that includes energy data sharing ~ Signed plus green clauses. ~ متوقّع وفيه بنود خضراء.
--The owner emailed all tenants a brochure about recycling and energy ~ A brochure is not a lease. ~ مش عقد.
--The owner has a complete green lease template that is not signed yet ~ This is a standard lease. ~ لسه template.
--The tenant bought plants for the office ~ This is not a lease term. ~ مش بند.
+-The owner emailed all tenants a brochure about recycling and energy ~ A brochure is not a lease. ~ البروشور معلومات بس، مش عقد.
+-The owner has a complete green lease template that is not signed yet ~ This is a standard lease. ~ ده لسه نموذج مش موقّع، يعني standard lease.
+-The tenant bought plants for the office ~ This is not a lease term. ~ شراء زرع للمكتب مش بند في العقد.
 ? M/A Why can a green lease reduce energy use after the building opens?
-+It gives the owner and tenant shared duties and data ~ Operation depends on both sides. ~ مسؤولية مشتركة.
++It gives the owner and tenant shared duties and data ~ Operation depends on both sides. ~ التشغيل الأخضر محتاج المالك والمستأجر يتشاركوا المسؤولية والبيانات.
 -It allows the owner to stop reading the tenant's meters ~ Data sharing needs meters. ~ مشاركة البيانات محتاجة عدادات.
 -It moves all energy costs from the owner to the tenant ~ Moving cost to one side does not create shared action. ~ نقل التكلفة مش تعاون.
--It stops the building from operating ~ This is not the aim. ~ مش الهدف.
+-It stops the building from operating ~ This is not the aim. ~ الهدف تحسين التشغيل، مش وقف المبنى.
 #@ipteam
 ? M/A The team wants to improve window size, insulation and cooling together. Which pair must cooperate MOST closely?
 +Architect and mechanical engineer ~ The envelope changes the cooling load. ~ الغلاف بيأثر على التكييف.
--Sign maker and accountant ~ They do not design these systems. ~ مش دورهم.
--Landscape architect and exam proctor ~ They are not responsible for these systems. ~ مش مسؤولين.
--Tenant and bicycle mechanic ~ They do not design the envelope. ~ لأ.
+-Sign maker and accountant ~ They do not design these systems. ~ الاتنين دول مش بيصمموا الأنظمة دي.
+-Landscape architect and exam proctor ~ They are not responsible for these systems. ~ الاتنين دول مش مسؤولين عن الأنظمة دي.
+-Tenant and bicycle mechanic ~ They do not design the envelope. ~ الاتنين دول مش بيصمموا غلاف المبنى.
 ? M/N Why are community stakeholders part of an integrative team?
 +They know local needs and may be affected by the project ~ Their input can reveal issues the designers miss. ~ عارفين احتياجات المنطقة.
--They approve the credits before the team submits them ~ GBCI reviews credits. ~ GBCI.
--They must pay a part of the cost of public outdoor spaces ~ This is not their role. ~ مش دورهم.
+-They approve the credits before the team submits them ~ GBCI reviews credits. ~ الـ GBCI هي اللي بتراجع الـ credits.
+-They must pay a part of the cost of public outdoor spaces ~ This is not their role. ~ دفع تكلفة المساحات العامة مش دورهم.
 -They replace the engineers ~ Technical work is still needed. ~ المهندسين لسه مطلوبين.
 #@lca
 ? D/N What is the difference between life-cycle cost analysis and life-cycle assessment?
 +The first compares money over time; the second compares environmental impacts ~ Cost versus impact, both over the life cycle. ~ فلوس مقابل تأثير بيئي.
--The first is used for people and staff; the second is used for buildings only ~ Both are used for buildings and products. ~ الاتنين للمباني.
--The first covers the first year only; the second covers the first five years ~ Both cover the whole life. ~ العمر كله.
--They are two names for one method ~ They measure different things. ~ مختلفين.
+-The first is used for people and staff; the second is used for buildings only ~ Both are used for buildings and products. ~ الاتنين بيتطبقوا على المباني والمنتجات، مش على الناس.
+-The first covers the first year only; the second covers the first five years ~ Both cover the whole life. ~ الاتنين بيغطوا العمر كله، مش أول سنين بس.
+-They are two names for one method ~ They measure different things. ~ الاتنين بيقيسوا حاجات مختلفة: واحد التكلفة والتاني الأثر البيئي.
 ? V/A Pump A costs $4,000 and uses $900 of energy yearly. Pump B costs $7,000 and uses $500 yearly. Without interest, after how many years does Pump B become the cheaper total choice?
 +After 7.5 years ~ The extra $3,000 divided by the yearly saving of $400 is 7.5. ~ 3000 ÷ 400.
 -After 3 years ~ The saving would be only $1,200. ~ توفير 1200 بس.
@@ -131,8 +131,8 @@
 ? M/A A green roof lowers roof temperature, holds rain and supports insects. Which idea does this show?
 +Synergy between strategies ~ One strategy gives several benefits. ~ حل واحد بفوايد كتير.
 -Double counting of the same requirement ~ Benefits in different areas are not double counting. ~ مش حساب مرتين.
--A conflict between categories ~ The benefits work together. ~ مش تعارض.
--A minimum program requirement ~ Green roofs are not an MPR. ~ مش MPR.
+-A conflict between categories ~ The benefits work together. ~ الفوايد هنا بتكمّل بعضها، فمفيش تعارض.
+-A minimum program requirement ~ Green roofs are not an MPR. ~ السطح الأخضر مش من الـ MPRs.
 #ipscen|Scenario: early assessments guide decisions|4,8,10,13|RS,HB|Integrative process basics
 E These questions mix the climate, human and carbon assessments. The team must identify which assessment gives the information, and then which design decision follows.
 A الأسئلة دي بتخلط تقييمات المناخ والناس والكربون. حدد التقييم المناسب وبعدين القرار.
@@ -145,19 +145,19 @@ K assessment, decision, early
 +Climate resilience, human impact, carbon ~ Hazard, people, emissions. ~ خطر، ناس، انبعاثات.
 -Carbon, climate resilience, human impact ~ A flood map is not carbon data. ~ خريطة الفيضان مش كربون.
 -Human impact, carbon, climate resilience ~ Census data is about people, not carbon. ~ السكان مش كربون.
--All three support the carbon assessment ~ Only refrigerants relate to carbon emissions. ~ refrigerants بس.
+-All three support the carbon assessment ~ Only refrigerants relate to carbon emissions. ~ الـ refrigerants بس هي اللي ليها علاقة بانبعاثات الكربون هنا.
 ? V/N A school project finds: high flood risk, few parks nearby, and high grid emissions. Which single proposal responds to the MOST findings?
 +Raised building with a public rain garden and rooftop solar panels ~ It addresses flooding, open space and emissions. ~ بيرد على التلاتة.
--Larger air conditioners with a higher first cost and more parking ~ This increases emissions. ~ انبعاثات أكتر.
--A basement data room ~ This increases flood risk. ~ خطر أكتر.
--A fence around all green areas and a new basement data room ~ This does not serve the community. ~ مش للمجتمع.
+-Larger air conditioners with a higher first cost and more parking ~ This increases emissions. ~ ده بيزوّد الانبعاثات بدل ما يقللها.
+-A basement data room ~ This increases flood risk. ~ غرفة بيانات في البدروم بتزوّد خطر الغرق.
+-A fence around all green areas and a new basement data room ~ This does not serve the community. ~ السور بيمنع الناس من المكان، فمابيخدمش المجتمع.
 ? V/N A team completes all three IP assessments one month before opening the building. Which principle of the integrative process is broken?
 +Information should come early enough to influence design ~ After construction, only small changes are possible. ~ لازم بدري يأثر على التصميم.
--All assessments should be written by one independent person ~ Teamwork is encouraged. ~ شغل فريق.
--Assessments are only for Core and Shell ~ They apply to New Construction too. ~ للاتنين.
--Assessments should be prepared after the final GBCI review ~ They come at the beginning. ~ في الأول.
+-All assessments should be written by one independent person ~ Teamwork is encouraged. ~ التقييمات محتاجة شغل فريق، مش شخص واحد.
+-Assessments are only for Core and Shell ~ They apply to New Construction too. ~ التقييمات مطلوبة من New Construction كمان.
+-Assessments should be prepared after the final GBCI review ~ They come at the beginning. ~ التقييمات بتتعمل في أول المشروع، مش بعد المراجعة.
 ? D/A Which question should be asked FIRST in an integrative process?
 +"What are the project's goals and the site's main opportunities and risks?" ~ Goals and discovery come before solutions. ~ الأهداف والاكتشاف الأول.
--"Which light fixtures are the cheapest ones that meet the local code?" ~ This is a late detail. ~ تفصيلة متأخرة.
--"Which plaque size should we order?" ~ This comes after certification. ~ بعد الشهادة.
--"What new documents should we send to GBCI in our appeal?" ~ Appeals come after the final review. ~ بعد المراجعة.
+-"Which light fixtures are the cheapest ones that meet the local code?" ~ This is a late detail. ~ اختيار نوع الكشافات تفصيلة بتيجي متأخر.
+-"Which plaque size should we order?" ~ This comes after certification. ~ اللوحة بتتطلب بعد الحصول على الشهادة.
+-"What new documents should we send to GBCI in our appeal?" ~ Appeals come after the final review. ~ الـ appeal بييجي بعد المراجعة النهائية.

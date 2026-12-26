@@ -10,7 +10,7 @@ K early, synergies, interdisciplinary, predesign
 +Predesign ~ Decisions made before design have the most effect and the lowest cost. ~ القرارات قبل التصميم أقوى وأرخص.
 -Schematic design ~ This is early, but some basic decisions are already made. ~ بدري بس فيه قرارات اتاخدت خلاص.
 -Construction documents ~ The design is almost complete, so changes are expensive. ~ التصميم خلص تقريباً والتغيير غالي.
--Construction ~ It is too late for most synergies. ~ متأخر جداً.
+-Construction ~ It is too late for most synergies. ~ وقت التنفيذ متأخر جداً على أغلب فرص التكامل.
 ? E/R What is the PRIMARY benefit of an integrative process?
 +More opportunities for integrated, cost-effective green strategies ~ Working together early finds solutions that serve several goals. ~ التعاون المبكر بيطلّع حلول تخدم كذا هدف.
 -A guaranteed Platinum certification for teams that meet early ~ No process can guarantee a level. ~ مفيش ضمان لمستوى.
@@ -47,8 +47,8 @@ X An office developer who will rent every floor uses Core and Shell, so the team
 K Core and Shell, New Construction, tenant
 ? E/R Which prerequisite in the IP category is required only for Core and Shell projects?
 +@IPp4 ~ Tenants finish the interiors, so they need guidance. ~ المستأجرين هما اللي بيشطبوا فمحتاجين إرشاد.
--@IPp1 ~ This is required for both project types. ~ مطلوبة للاتنين.
--@IPp3 ~ This is required for both project types. ~ مطلوبة للاتنين.
+-@IPp1 ~ This is required for both project types. ~ التقييم ده مطلوب لـ New Construction وCore and Shell مع بعض.
+-@IPp3 ~ This is required for both project types. ~ التقييم ده مطلوب لـ New Construction وCore and Shell مع بعض.
 -@IPc2 ~ This is only for Core and Shell, but it is a credit, not a prerequisite. ~ لـ CS بس فعلاً، لكنها credit مش prerequisite.
 ? M/R How many points are available in the IP category for a New Construction project?
 +1 ~ Only IPc1 Integrative Design Process gives a point. ~ IPc1 بس بنقطة.
@@ -77,13 +77,13 @@ K hazard, resilience, projected, assessment
 ? E/R What must a team complete for IPp1?
 +A climate and natural hazard assessment ~ This is the full requirement shown in the lecture. ~ ده المتطلب في المحاضرة.
 -A survey of residents' average income ~ Income data belongs to IPp2 demographics. ~ ده في IPp2.
--A 25-year carbon projection ~ This belongs to IPp3. ~ ده IPp3.
--An erosion control plan ~ This belongs to SSp1. ~ ده SSp1.
+-A 25-year carbon projection ~ This belongs to IPp3. ~ توقّع الكربون لـ 25 سنة تبع IPp3.
+-An erosion control plan ~ This belongs to SSp1. ~ خطة منع التآكل تبع SSp1.
 ? E/A Which topic would be studied in a Climate Resilience Assessment?
 +Projected sea level rise near the site ~ It is a natural hazard linked with climate. ~ خطر طبيعي مرتبط بالمناخ.
 -Local household income ~ This is demographic data for IPp2. ~ بيانات سكان، IPp2.
--Embodied carbon of the concrete structure ~ This is a materials topic. ~ موضوع مواد.
--Number of parking spaces ~ This is a transportation topic. ~ موضوع نقل.
+-Embodied carbon of the concrete structure ~ This is a materials topic. ~ كربون الخرسانة موضوع مواد (MR).
+-Number of parking spaces ~ This is a transportation topic. ~ عدد أماكن العربيات موضوع مواصلات (LT).
 ? M/A A project is in an area with wildfires and extreme heat. According to the official text, what should the team do with the assessment results?
 +Identify at least two priority hazards to address through design ~ The official requirement asks for two priority hazards at minimum. ~ النص الرسمي بيطلب خطرين على الأقل.
 -Move the project to another city ~ IPp1 does not force relocation. ~ مش بيجبرك تنقل.
@@ -114,7 +114,7 @@ M D-I-H-O: Demographics, Infrastructure, Health, Occupant. || D-I-H-O.
 X For a new clinic, the team studies age groups, bus routes, access to health care and street noise. || لعيادة جديدة: الأعمار، خطوط الأتوبيس، الخدمات الصحية، دوشة الشارع.
 K inequities, demographics, community, social context
 ? E/R Which four categories are included in the Human Impact Assessment?
-+Demographics, local infrastructure and land use, human use and health impacts, occupant experience ~ These are the four listed categories. ~ دول الأربعة.
++Demographics, local infrastructure and land use, human use and health impacts, occupant experience ~ These are the four listed categories. ~ دول الأربع فئات المذكورين في التقييم.
 -Demographics, building energy demand, land use and zoning, construction waste and recycling ~ Energy demand and waste are not included. ~ الطاقة والمخلفات مش منهم.
 -Transportation, carbon impact, accessibility codes, water use ~ These mix parts of other topics. ~ خليط من مواضيع تانية.
 -Land development, air quality, recycling, soil erosion ~ These are environmental topics from other categories. ~ مواضيع بيئية من فئات تانية.
@@ -126,7 +126,7 @@ K inequities, demographics, community, social context
 ? M/A Which data belongs to "local infrastructure and land use"?
 +Nearby sidewalks, transit and accessibility codes ~ These describe what exists around the site. ~ بيوصف اللي موجود حوالين الموقع.
 -Daylight and views from the workspace ~ This is occupant experience. ~ ده occupant experience.
--Employment rate and household types ~ This is demographics. ~ ده demographics.
+-Employment rate and household types ~ This is demographics. ~ نسبة التوظيف وأنواع الأسر تبع الـ demographics.
 -Access to social services and housing cost ~ This is human use and health impacts. ~ ده human use and health.
 ? D/A The team studies daylight, operable windows, wind patterns and noise around a proposed building. Which category is being assessed?
 +Occupant experience ~ All these conditions affect how people feel in the building. ~ كلها بتأثر على إحساس المستخدم.
@@ -136,7 +136,7 @@ K inequities, demographics, community, social context
 ? M/R What is the intent of the Human Impact Assessment?
 +To understand the local context and address inequities ~ This is the intent in the lecture. ~ ده الهدف في المحاضرة.
 -To reduce the carbon emissions from building materials ~ This is related to embodied carbon. ~ ده embodied carbon.
--To identify natural hazards ~ This is IPp1. ~ ده IPp1.
+-To identify natural hazards ~ This is IPp1. ~ تحديد المخاطر الطبيعية تبع IPp1.
 -To teach tenants how to use the building ~ This is closer to tenant guidelines. ~ ده أقرب لـ IPp4.
 ? D/N A developer studies only the future building users and ignores nearby residents and construction workers. What is the main weakness?
 +Human impact also includes the community, workforce and supply chain ~ The official intent goes beyond the occupants. ~ الهدف أوسع من مستخدمي المبنى.
@@ -145,9 +145,9 @@ K inequities, demographics, community, social context
 -Nearby residents are studied only in LEED for Neighborhood Development ~ BD+C projects must consider the local community. ~ BD+C برضه بيدرس المجتمع.
 ? D/N Findings show that many nearby residents have no car and few parks. Which design response BEST uses this information?
 +Provide a public garden and a safe walking route to transit ~ It answers both needs found in the assessment. ~ بيرد على الاحتياجين.
--Add a private roof terrace for the building's executives ~ It does not help the residents. ~ مابيفيدش السكان.
+-Add a private roof terrace for the building's executives ~ It does not help the residents. ~ تراس خاص بالمديرين مابيفيدش سكان المنطقة.
 -Increase the number of free parking spaces for visitors ~ Residents without cars do not benefit. ~ مفيش عندهم عربيات.
--Use darker facade materials ~ This is unrelated to the findings. ~ مالوش علاقة.
+-Use darker facade materials ~ This is unrelated to the findings. ~ لون الواجهة مالوش علاقة بنتايج التقييم.
 
 #ipp3|IPp3 Carbon Assessment|12,13|RS|IP prerequisites
 E USGBC provides a 25-year projection of the project's carbon emissions. The team only submits data from EAp1, EAp5 and MRp2; LTc4 is optional. The team reviews the report and uses it to make lower-carbon decisions.
@@ -161,17 +161,17 @@ K projection, operational carbon, embodied carbon, refrigerant
 +@USGBC ~ The team submits data and USGBC creates the report. ~ الفريق يقدّم البيانات و USGBC يعمل التقرير.
 -The project team ~ The team supplies data and uses the results. ~ الفريق بيدي بيانات بس.
 -A third-party auditor ~ LEED does not require an auditor for this. ~ مفيش مدقق مطلوب.
--The local building authority ~ It has no role in this assessment. ~ مالهاش دور.
+-The local building authority ~ It has no role in this assessment. ~ الجهة المحلية للمباني مالهاش دور في التقييم ده.
 ? E/R What period does the carbon projection in IPp3 cover?
-+25 years ~ The projection covers 25 years of emissions. ~ 25 سنة.
++25 years ~ The projection covers 25 years of emissions. ~ التوقّع بيغطي انبعاثات 25 سنة.
 -10 years ~ This is shorter than the requirement. ~ أقصر من المطلوب.
 -15 years ~ 15 years is the affordable housing period in LTc2. ~ 15 سنة للسكن الميسّر في LTc2.
 -60 years ~ This is not the period used in IPp3. ~ مش المدة المستخدمة.
 ? M/R Which item is OPTIONAL data for the carbon assessment?
 +@LTc4 ~ Transportation emissions can be added, but they are not required. ~ انبعاثات النقل اختيارية.
--@EAp1 ~ This data is required. ~ مطلوبة.
--@EAp5 ~ This data is required. ~ مطلوبة.
--@MRp2 ~ This data is required. ~ مطلوبة.
+-@EAp1 ~ This data is required. ~ البيانات دي مطلوبة فعلاً في المستند.
+-@EAp5 ~ This data is required. ~ البيانات دي مطلوبة فعلاً في المستند.
+-@MRp2 ~ This data is required. ~ البيانات دي مطلوبة فعلاً في المستند.
 ? M/A Which three emission sources are included in the USGBC projection?
 +Operations, refrigerants and embodied carbon ~ They come from EAp1, EAp5 and MRp2. ~ من EAp1 و EAp5 و MRp2.
 -Operations, water use and waste ~ Water and waste are not the listed sources. ~ المية والمخلفات مش منهم.
@@ -199,22 +199,22 @@ K tenants, guidance, point of contact
 ? E/R Which item must be included in the tenant guidelines?
 +A point of contact for coordination ~ It is one of the three required parts. ~ واحد من التلاتة.
 -The tenant's annual income ~ The guidelines give information to tenants; they do not collect income data. ~ مش بنجمع بيانات دخل.
--A signed green lease ~ This belongs to IPc2. ~ ده IPc2.
--The LEED AP certificate of the architect ~ It is not required content. ~ مش مطلوب.
+-A signed green lease ~ This belongs to IPc2. ~ عقد الإيجار الأخضر الموقّع تبع IPc2.
+-The LEED AP certificate of the architect ~ It is not required content. ~ شهادة LEED AP بتاعة المهندس مش من المحتوى المطلوب.
 ? M/A According to the official requirement, when should tenants receive the guidelines?
 +Before signing the lease ~ Tenants can then plan their space with the information. ~ عشان يخططوا المساحة صح.
--After finishing their interior work ~ It would be too late to use the advice. ~ متأخر جداً.
+-After finishing their interior work ~ It would be too late to use the advice. ~ بعد التشطيب بيبقى الوقت متأخر على الاستفادة من النصايح.
 -After the building is certified ~ This may be too late for the fit-out. ~ ممكن يبقى متأخر.
 -Only when they ask for them ~ They must be shared with all tenants. ~ لازم توصل لكل المستأجرين.
 ? M/N What is the main purpose of the tenant guidelines?
 +To coordinate the sustainable features of the building with tenants ~ This is the intent in the lecture. ~ ده الهدف في المحاضرة.
--To explain why the rent is higher in a building with LEED certification ~ Rent is not the purpose. ~ مش الهدف.
+-To explain why the rent is higher in a building with LEED certification ~ Rent is not the purpose. ~ الهدف مش تبرير الإيجار.
 -To replace the tenants' own designers ~ Tenants still choose their designers. ~ المستأجر بيختار مصممه.
 -To set fines for tenants who use more energy than the owner planned ~ Guidelines inform; they do not punish. ~ للمعلومة مش للعقاب.
 ? D/N A Core and Shell owner gives tenants only a list of building features. What is missing to meet IPp4?
 +Recommendations for tenant spaces and a contact person ~ The three parts are features, guidance and a contact. ~ ناقص التوصيات وشخص التواصل.
 -A climate hazard assessment and a 25-year carbon report ~ These are separate prerequisites. ~ دول prerequisites تانية.
--A training certificate for every tenant ~ Training certificates are not required. ~ مش مطلوبة.
+-A training certificate for every tenant ~ Training certificates are not required. ~ مش مطلوب شهادة تدريب لكل مستأجر.
 -Nothing, because features are enough ~ One of three parts is not enough. ~ جزء واحد مش كفاية.
 
 #ipc1|IPc1 Integrative Design Process|16,17,18|RS|Integrative design credit
@@ -229,7 +229,7 @@ K charette, diverse perspectives, goals, OPR, BOD
 +An early workshop where different stakeholders work together on the project ~ It brings key participants together early in design. ~ ورشة مبكرة بتجمع الأطراف.
 -A final inspection of all green features before the building opens ~ A charette happens at the beginning. ~ الـ charette في الأول.
 -A legal contract between the owner, the architect and the contractor ~ It is a working session, not a contract. ~ ورشة مش عقد.
--A software tool for LEED documentation ~ Arc is the platform. ~ ده Arc.
+-A software tool for LEED documentation ~ Arc is the platform. ~ منصة LEED الرقمية اسمها Arc، وده حاجة تانية.
 ? E/R At least how many key perspectives must take part in the charette for IPc1?
 +Four ~ The requirement is at least four key participants or perspectives. ~ أربعة على الأقل.
 -Two ~ Two is the number of priority hazards in IPp1. ~ 2 عدد المخاطر في IPp1.
@@ -243,8 +243,8 @@ K charette, diverse perspectives, goals, OPR, BOD
 ? M/R Which documents record the LEED goals and how the design responds to them?
 +OPR and BOD ~ The OPR gives the owner's goals and the BOD explains the design response. ~ OPR أهداف المالك و BOD رد التصميم.
 -CIR and addenda ~ These are rulings and updates. ~ دي ردود وتحديثات.
--ESC plan and site survey ~ These are SSp1 documents. ~ دي SSp1.
--Lease and letter of attestation ~ These are IPc2 documents. ~ دي IPc2.
+-ESC plan and site survey ~ These are SSp1 documents. ~ المستندات دي تبع SSp1.
+-Lease and letter of attestation ~ These are IPc2 documents. ~ المستندات دي تبع IPc2.
 ? M/A The owner writes, "We want a healthy building with low energy use and native plants." In which document should this appear first?
 +@OPR ~ These are the owner's goals. ~ دي أهداف المالك.
 -@BOD
@@ -252,19 +252,19 @@ K charette, diverse perspectives, goals, OPR, BOD
 -The certificate of occupancy ~ This is an official document that allows use of the building. ~ ده تصريح إشغال.
 ? D/N Which set of goals BEST meets the goal-setting part of IPc1?
 +Cut energy carbon by 60%, improve air quality, restore 25% of the site with native plants ~ The goals are specific and cover all three impact areas. ~ أهداف محددة وبتغطي التلات مجالات.
--Be green, be modern, be attractive ~ The goals are not specific or measurable. ~ مش محددة.
+-Be green, be modern, be attractive ~ The goals are not specific or measurable. ~ الأهداف دي عامة، لا محددة ولا تتقاس.
 -Cut energy use by 40%, buy efficient lights and motors, add solar panels on the roof ~ All three support only decarbonization. ~ كلها كربون بس.
 -Finish on time, reduce cost, rent quickly ~ These are business goals, not impact area goals. ~ دي أهداف تجارية.
 ? D/A Which record is the BEST proof that the charette took place?
 +Meeting notes with the date, participants and roles ~ This matches the documentation listed in the lecture. ~ ده المذكور في المحاضرة.
--A photo of the finished building with the project team ~ It says nothing about the early workshop. ~ مابتثبتش الورشة.
+-A photo of the finished building with the project team ~ It says nothing about the early workshop. ~ صورة المبنى بعد ما خلص مابتثبتش إن الورشة المبكرة حصلت.
 -The construction schedule ~ A schedule does not show who attended. ~ مابيوضحش مين حضر.
--The final energy bill ~ It is unrelated to the charette. ~ مالهاش علاقة.
+-The final energy bill ~ It is unrelated to the charette. ~ فاتورة الطاقة مالهاش علاقة بالـ charette.
 ? D/N A team held a charette after the construction documents were finished. What is the MAIN problem?
 +The ideas come too late to change the design at low cost ~ The charette should be in predesign or early design. ~ الأفكار جت متأخرة.
--Charettes are required only for Core and Shell projects with tenants ~ IPc1 is for both project types. ~ للاتنين.
--A charette is valid only when a GBCI reviewer leads the meeting ~ The project team organizes it. ~ الفريق بينظمها.
--Construction documents are not allowed in LEED ~ They are a normal design phase. ~ مرحلة عادية.
+-Charettes are required only for Core and Shell projects with tenants ~ IPc1 is for both project types. ~ الـ IPc1 للنوعين: New Construction وCore and Shell.
+-A charette is valid only when a GBCI reviewer leads the meeting ~ The project team organizes it. ~ فريق المشروع هو اللي بينظّم الـ charette، مش GBCI.
+-Construction documents are not allowed in LEED ~ They are a normal design phase. ~ الـ construction documents مرحلة عادية من مراحل التصميم.
 
 #ipc2|IPc2 Green Leases|19,20|RS|Core and Shell items
 E This Core and Shell credit (up to 6 points) uses the rental agreement to protect sustainability. Option 1 is a standard green lease (a template). Option 2 is an executed (signed) lease or a letter of attestation. Option 3 is Green Lease Leaders recognition.
@@ -276,33 +276,33 @@ X The lease says tenants must share yearly energy data with the owner. || الع
 K lease, executed, attestation, tenant
 ? E/R In the context of IPc2, what does an "executed" green lease mean?
 +A lease that has been signed ~ "Executed" is a legal word for signed and active. ~ executed قانونياً يعني متوقّع.
--A lease that has been cancelled ~ This is the opposite meaning. ~ العكس.
+-A lease that has been cancelled ~ This is the opposite meaning. ~ العقد الـ executed معناه موقّع وساري، مش ملغي.
 -A lease template with no tenant ~ This is a standard green lease, Option 1. ~ ده Option 1.
 -A lease written by GBCI ~ GBCI does not write leases. ~ GBCI مابيكتبش عقود.
 ? M/A An owner prepares a lease template with energy and water requirements but has no tenants yet. Which option can the project use now?
 +Option 1, Standard Green Lease ~ A template that will be used in future leases fits Option 1. ~ النموذج هو Option 1.
--Option 2, Executed Standard Green Lease ~ It needs a signed lease or a tenant letter. ~ محتاج توقيع.
+-Option 2, Executed Standard Green Lease ~ It needs a signed lease or a tenant letter. ~ الاختيار ده محتاج عقد موقّع أو خطاب من المستأجر.
 -Option 3, Green Lease Leaders Recognition ~ It needs recognition from the program. ~ محتاج تكريم من البرنامج.
 -None, because tenants are required for every option ~ Option 1 does not need a signed tenant. ~ Option 1 مش محتاج مستأجر.
 ? M/N What makes a green lease stronger than tenant guidelines?
 +The lease creates agreed obligations; guidelines only give information ~ A signed agreement can require action. ~ العقد التزام، والـ guidelines معلومات.
--The guidelines are only for office tenants; the lease is for everyone ~ They apply to all Core and Shell tenants. ~ لكل المستأجرين.
+-The guidelines are only for office tenants; the lease is for everyone ~ They apply to all Core and Shell tenants. ~ الـ guidelines لكل مستأجري Core and Shell، مش المكاتب بس.
 -The lease is required for New Construction ~ Green Leases is for Core and Shell only. ~ لـ CS بس.
 -The guidelines earn more points, so owners prefer to use them ~ IPp4 is a prerequisite and earns no points. ~ prerequisite من غير نقط.
 ? M/A Which clause belongs in a green lease?
 +Tenants share their annual energy data with the owner ~ Energy disclosure is one of the listed best practices. ~ من أفضل الممارسات المذكورة.
--Tenants must earn a LEED Green Associate credential ~ This is not a listed practice. ~ مش مذكور.
+-Tenants must earn a LEED Green Associate credential ~ This is not a listed practice. ~ حصول المستأجر على Green Associate مش من البنود المذكورة.
 -Tenants cannot use daylight in the morning ~ This would harm comfort and energy savings. ~ ده ضد الراحة والتوفير.
--Tenants pay a fee for each LEED point ~ LEED does not use such a fee. ~ مفيش كده.
+-Tenants pay a fee for each LEED point ~ LEED does not use such a fee. ~ مفيش في LEED رسوم على المستأجر عن كل نقطة.
 ? D/A How many points can a Core and Shell project earn in IPc2 as a maximum?
 +6 ~ The credit is worth 1 to 6 points. ~ من 1 لـ 6.
 -1 ~ This is the value of IPc1, and of a signed lease under Option 2. ~ دي قيمة IPc1 أو Option 2.
 -4 ~ This is Green Lease Leaders at Gold level. ~ ده مستوى Gold في البرنامج.
--10 ~ No IP credit has 10 points. ~ مفيش.
+-10 ~ No IP credit has 10 points. ~ مفيش credit في IP بـ 10 نقط.
 ? D/N An owner pays for a cooling upgrade, but tenants receive the savings on their bills. Which lease clause helps solve this problem?
 +A cost-recovery clause for energy upgrades ~ The owner recovers part of the cost while tenants keep savings. ~ المالك يسترد جزء من التكلفة.
 -A clause that stops tenants from seeing energy data ~ Hiding data weakens cooperation. ~ إخفاء البيانات بيضر.
--A clause that increases parking spaces ~ This is unrelated. ~ مالوش علاقة.
+-A clause that increases parking spaces ~ This is unrelated. ~ عدد أماكن العربيات مالوش علاقة بتقسيم توفير الطاقة.
 -A clause that removes submeters ~ Submeters help measure savings. ~ العدادات بتساعد في القياس.
 
 #ipteam|Integrative project team roles|4,17|HB,RS|Integrative process basics
@@ -315,24 +315,24 @@ X The facility manager says the filters are hard to reach, so the design moves t
 K stakeholder, facility manager, contractor
 ? E/A A team wants to know if equipment will be easy to clean and repair for many years. Who should join the early meetings?
 +The facility manager ~ This person operates and maintains the building. ~ هو اللي بيشغّل ويصين.
--The exam proctor ~ A proctor has no role in a project. ~ مالوش دور.
+-The exam proctor ~ A proctor has no role in a project. ~ الـ proctor مالوش أي دور في المشروع.
 -The GBCI reviewer ~ A reviewer must stay independent. ~ لازم يفضل مستقل.
 -The product salesperson only ~ Sales staff can help, but do not run the building. ~ مش هو اللي بيشغّل المبنى.
 ? M/A Nearby residents worry about noise and traffic from a new project. Who should represent their view in the charette?
-+A community stakeholder ~ This participant brings the community's needs into the design. ~ بيمثل المجتمع.
--The structural engineer ~ This person focuses on structure. ~ شغله الإنشاءات.
--The cost consultant ~ This person focuses on budget. ~ شغله التكلفة.
++A community stakeholder ~ This participant brings the community's needs into the design. ~ ده الشخص اللي بينقل احتياجات المجتمع للتصميم.
+-The structural engineer ~ This person focuses on structure. ~ الشخص ده مركز على الهيكل الإنشائي.
+-The cost consultant ~ This person focuses on budget. ~ الشخص ده مركز على الميزانية.
 -The LEED Fellow ~ A Fellow does not automatically represent the community. ~ مش بيمثل السكان.
 ? M/A Which professional is MOST helpful for reducing runoff with planting and soil design?
 +Landscape architect ~ Planting, soil and site water are part of this role. ~ شغله الزرع والتربة ومية الموقع.
--Lighting designer ~ This person works on light. ~ شغله الإضاءة.
--Elevator consultant ~ This person works on vertical transport. ~ شغله المصاعد.
--Interior designer ~ This person works on indoor spaces. ~ شغله الداخلي.
+-Lighting designer ~ This person works on light. ~ الشخص ده شغله الإضاءة.
+-Elevator consultant ~ This person works on vertical transport. ~ الشخص ده شغله المصاعد.
+-Interior designer ~ This person works on indoor spaces. ~ الشخص ده شغله المساحات الداخلية.
 ? D/N Why should the contractor join the team before construction documents are complete?
 +To give early advice on cost, methods and schedule ~ Early advice prevents expensive changes later. ~ نصيحته بدري بتوفّر تعديلات غالية.
--To approve the LEED certification level before construction starts ~ GBCI awards certification. ~ دي GBCI.
+-To approve the LEED certification level before construction starts ~ GBCI awards certification. ~ الـ GBCI هي اللي بتحدد مستوى الشهادة بعد المراجعة.
 -To take the place of the architect during the design phase ~ The roles support each other. ~ الأدوار بتكمّل بعض.
--To register the exam for the team ~ This is unrelated to project delivery. ~ مالوش علاقة.
+-To register the exam for the team ~ This is unrelated to project delivery. ~ التسجيل في الامتحان مالوش علاقة بتنفيذ المشروع.
 
 #lca|Systems thinking and early analysis|4,16|HB|Integrative process basics
 E Systems thinking means seeing the building as one connected whole. A change in one part affects others. Early analysis, such as simple energy modeling and life-cycle cost analysis, helps the team compare options before decisions become fixed.
@@ -345,8 +345,8 @@ K systems thinking, life-cycle cost, synergies
 ? M/R Which method compares the purchase, operating, maintenance and replacement costs of two options?
 +Life-cycle cost analysis ~ It studies all costs over the life of the item. ~ كل التكاليف على العمر كله.
 -Life-cycle assessment ~ It measures environmental impact, not total cost. ~ ده تأثير بيئي مش فلوس.
--Human impact assessment ~ It studies social context. ~ ده مجتمع.
--Transportation demand assessment ~ It studies travel. ~ ده نقل.
+-Human impact assessment ~ It studies social context. ~ التقييم ده بيدرس المجتمع والناس.
+-Transportation demand assessment ~ It studies travel. ~ التقييم ده بيدرس المواصلات والمشاوير.
 ? M/N A team adds more windows for daylight, but cooling energy increases. What does this show?
 +Building systems affect each other, so options must be studied together ~ This is systems thinking: one choice changes light, heat and comfort. ~ قرار واحد بيأثر على كذا حاجة.
 -Daylight strategies should not be used in projects that need cooling ~ Daylight is useful when it is controlled. ~ الضوء مفيد لو متحكم فيه.
@@ -356,9 +356,9 @@ K systems thinking, life-cycle cost, synergies
 +Option B, by $50,000 ~ A costs 100,000 + 200,000 = 300,000. B costs 130,000 + 120,000 = 250,000. ~ A = 300 ألف و B = 250 ألف.
 -Option A, by $30,000 ~ This compares only the first cost. ~ ده أول تكلفة بس.
 -Option B, by $80,000 ~ This counts yearly savings but forgets the higher first cost. ~ نسي فرق أول تكلفة.
--They cost the same ~ The totals are 300,000 and 250,000. ~ الأرقام مختلفة.
+-They cost the same ~ The totals are 300,000 and 250,000. ~ الإجمالي مختلف: 300,000 قصاد 250,000.
 ? D/A At which point does energy modeling have the MOST influence on the building form?
 +During predesign, before the form is chosen ~ Shape and orientation can still change easily. ~ لسه نقدر نغيّر الشكل والاتجاه.
--After the construction documents are complete ~ The form is already fixed. ~ الشكل اتثبت.
+-After the construction documents are complete ~ The form is already fixed. ~ بعد ما الرسومات تخلص بيبقى شكل المبنى اتثبت.
 -During construction ~ Changes are very expensive. ~ التغيير غالي جداً.
 -After occupancy ~ The model can explain performance but not change the form. ~ المبنى اتبنى خلاص.
