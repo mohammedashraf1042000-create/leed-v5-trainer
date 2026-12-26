@@ -1,0 +1,109 @@
+#!/usr/bin/env python3
+"""Parse content/*.txt -> data/bank.js and validate. Exit 1 on any hard error."""
+import re,json,sys,difflib,collections,pathlib
+R=pathlib.Path(__file__).resolve().parent.parent
+C=R/'content'; err=[]; warn=[]
+ents={}
+for l in (C/'entities.txt').read_text().splitlines():
+    if l.strip() and not l.startswith('#'):
+        p=[x.strip() for x in l.split('|')]
+        if len(p)!=4: err.append('entity '+l); continue
+        ents[p[0]]=p[1:]
+FILES=[('L1a',1),('L1b',1),('L1c',1),('L2',2),('L2b',2),('L3',3),('L3b',3),('L4',4),('L4b',4),('extra',0)]
+con={}; order=[]; qs=[]
+def bi(s):
+    a=[x.strip() for x in s.split('||')]
+    if len(a)!=2: err.append('no bilingual: '+s[:70]); a=(a+[''])[:2]
+    return a
+AR=re.compile('[\u0600-\u06ff]')
+for f,lec in FILES:
+    cur=None;q=None
+    for n,l in enumerate((C/(f+'.txt')).read_text().splitlines(),1):
+        w=f'{f}:{n}'
+        if not l.strip(): continue
+        k,v=l[0],l[1:].strip()
+        if k=='#':
+            if v.startswith('@'):
+                cur=con.get(v[1:].strip())
+                if not cur: err.append(w+' unknown concept '+v)
+            else:
+                p=v.split('|')
+                if len(p) not in(5,6): err.append(w+' header');continue
+                if p[0] in con: err.append(w+' dup concept '+p[0])
+                sl=[]
+                for s in p[2].split(','):
+                    m=re.match(r'(?:L(\d):)?(\d+)$',s.strip())
+                    if not m: err.append(w+' slide '+s);continue
+                    sl.append([int(m[1] or lec),int(m[2])])
+                cur=dict(id=p[0],t=p[1],l=lec,s=sl,src=p[3].split(','),top=p[4],ext=len(p)==6)
+                con[p[0]]=cur;order.append(p[0])
+        elif k in 'EA' and l[1]==' ': cur['en' if k=='E' else 'ar']=v
+        elif k in 'RTMX' and l[1]==' ': cur[k]=bi(v)
+        elif k=='K': cur['K']=[x.strip() for x in v.split(',')]
+        elif k=='?':
+            m=re.match(r'([EMDV])/([RAN]) (.+)',v)
+            if not m: err.append(w+' q '+v);continue
+            q=dict(c=cur['id'],l=cur['l'],d='EMDV'.index(m[1])+1,v=m[2],q=m[3],o=[],w=w);qs.append(q)
+        elif k in '+-':
+            p=[x.strip() for x in v.split(' ~ ')]
+            if p[0].startswith('@'):
+                e=ents.get(p[0][1:])
+                if not e: err.append(w+' entity '+p[0]);continue
+                if len(p)==1:
+                    if k=='+': err.append(w+' correct entity without reason')
+                    p=[e[0],f'{e[0]}: {e[1]} It does not answer this question.',f'{e[0]}: {e[2]} وده مش اللي السؤال بيسأل عنه.']
+                else: p[0]=e[0]
+            if len(p)!=3: err.append(w+' option parts');continue
+            if AR.search(p[0]) or AR.search(p[1]) or (not AR.search(p[2]) and len(p[2])>24): err.append(w+' language mix')
+            q['o'].append([p[0],p[1],p[2],1 if k=='+' else 0])
+        else: err.append(w+' ?? '+l[:50])
+cnt=collections.Counter()
+for q in qs:
+    if len(q['o'])!=4 or sum(o[3] for o in q['o'])!=1: err.append(q['w']+' needs 4 options/1 correct')
+    if len({o[0].lower() for o in q['o']})!=len(q['o']): err.append(q['w']+' repeated option')
+    q['o'].sort(key=lambda o:-o[3]); cnt[q['c']]+=1; q['id']=f"{q['c']}-{cnt[q['c']]}"
+    if AR.search(q['q']): err.append(q['w']+' arabic in stem')
+for c in con.values():
+    for k in('en','ar','R','T','M','X','K'):
+        if k not in c: err.append(f"{c['id']} missing {k}")
+    mx={1:32,2:28,3:40,4:40}
+    for l,s in c['s']:
+        if s>mx[l]: err.append(c['id']+' slide range')
+    if not cnt[c['id']]: err.append(c['id']+' no questions')
+norm=lambda s:re.sub(r'[^a-z0-9 ]','',s.lower())
+for i,a in enumerate(qs):
+    for b in qs[:i]:
+        if abs(len(a['q'])-len(b['q']))<45:
+            sm=difflib.SequenceMatcher(None,norm(a['q']),norm(b['q']),autojunk=False)
+            if sm.real_quick_ratio()>.8 and sm.quick_ratio()>.8 and sm.ratio()>.8:
+                same=norm(a['o'][0][0])==norm(b['o'][0][0])
+                (err if sm.ratio()>.93 else warn).append(f"similar {sm.ratio():.2f} {'SAMEANS ' if same else ''}{b['w']} | {a['w']} :: {b['q']} || {a['q']}")
+long=[q for q in qs if len(q['o'][0][0])>1.35*max(len(o[0]) for o in q['o'][1:])and len(q['o'][0][0])>25]
+longest=sum(len(q['o'][0][0])>max(len(o[0]) for o in q['o'][1:]) for q in qs)
+print('QUESTIONS',len(qs),'concepts',len(con),'topics',len({c['top'] for c in con.values()}))
+for k in 'ldv': print(k,dict(sorted(collections.Counter(q[k] for q in qs).items())))
+print('ext-concept questions',sum(con[q['c']]['ext'] for q in qs))
+print(f'correct is longest {longest} ({longest/len(qs):.0%}); much longer {len(long)}')
+if '-v' in sys.argv:
+    for q in long: print(' LONG',q['w'],q['o'][0][0],'<<',max((o[0] for o in q['o'][1:]),key=len))
+for w in warn: print('WARN',w)
+for e in err: print('ERR',e)
+if err: sys.exit(1)
+for q in qs: q.pop('w')
+(R/'data').mkdir(exist_ok=True)
+(R/'data/bank.js').write_text('// generated by tools/build.py - edit content/*.txt instead\nwindow.BANK='+json.dumps(dict(concepts=[con[i] for i in order],questions=qs),ensure_ascii=False,separators=(',',':'))+';\n')
+
+# vocabulary + reference data
+voc=[];g=''
+seen=set()
+for l in (C/'vocab.txt').read_text().splitlines():
+    if l.startswith('## '): g=l[3:]; continue
+    if not l.strip(): continue
+    p=[x.strip() for x in l.split('|')]
+    if len(p)!=4 or p[0].lower() in seen: print('ERR vocab',l); sys.exit(1)
+    seen.add(p[0].lower()); voc.append(p+[g])
+m=json.loads((C/'extra.json').read_text())
+used={s for c in con.values() for s in c['src']}
+if used-set(m['sources']): print('ERR sources',used-set(m['sources'])); sys.exit(1)
+(R/'data/reference.js').write_text('// generated by tools/build.py\nwindow.VOCAB='+json.dumps(voc,ensure_ascii=False,separators=(',',':'))+';\nwindow.META='+json.dumps(m,ensure_ascii=False,separators=(',',':'))+';\n')
+print('VOCAB',len(voc))

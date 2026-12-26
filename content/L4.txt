@@ -1,0 +1,537 @@
+#ssover|SS overview and structure|3,4,5|RS,HB|Sustainable Sites basics
+E Sustainable Sites has one prerequisite (SSp1) and six credits worth 11 points: SSc1 (2), SSc2 (1), SSc3 (3), SSc4 (2), SSc5 (2), SSc6 (1). It supports biodiversity and climate resilience through ecosystem restoration.
+A الـ SS فيها prerequisite واحدة (SSp1) و 6 credits بـ 11 نقطة: SSc1 بـ2، SSc2 بـ1، SSc3 بـ3، SSc4 بـ2، SSc5 بـ2، SSc6 بـ1. هدفها الـ biodiversity والـ resilience.
+R Picture the land outside the walls. If the strategy happens there, it is probably SS. || تخيّل الأرض بره الحيطان، لو الاستراتيجية هناك تبقى SS غالباً.
+T SSc3 Rainwater has the most points (3), not the habitat credit. || SSc3 الأعلى بـ 3 مش الـ habitat.
+M 2-1-3-2-2-1 = 11. || 2-1-3-2-2-1.
+X Street trees reduce heat, help people and support birds. || شجر الشارع بيقلل الحر ويفيد الناس والطيور.
+K biodiversity, restoration, green infrastructure
+? E/R Which SS credit offers the MOST points?
++@SSc3 ~ It is worth up to 3 points. ~ لحد 3.
+-@SSc1 ~ It is worth up to 2 points. ~ لحد 2.
+-@SSc5 ~ It is worth up to 2 points. ~ لحد 2.
+-@SSc6 ~ It is worth 1 point. ~ نقطة.
+? E/R Which item in the SS category is mandatory for every BD+C project?
++@SSp1 ~ It is the only prerequisite in the category. ~ الـ prerequisite الوحيدة.
+-@SSc1
+-@SSc2
+-@SSc4
+? M/A Which group contains ONLY Sustainable Sites strategies?
++Native plants, green roofs, soil restoration ~ All three are listed in the SS overview. ~ التلاتة في سلايد الـ overview.
+-Native plants, low-flow toilets, LED lamps ~ Toilets and lamps belong to other categories. ~ دي WE و EA.
+-Bicycle storage, EV chargers, bus access ~ These are LT strategies. ~ دي LT.
+-Recycled steel, reused doors, low-emitting paint ~ These are MR strategies. ~ دي MR.
+? M/N An owner says, "Site credits help nature but do nothing for people." Which example BEST shows this is wrong?
++Street trees that lower heat risk and create shaded community space ~ The overview links SS with reduced heat-related risk. ~ شجر يقلل خطر الحر ويعمل مكان للناس.
+-A fence that closes a restored habitat to all visitors and staff ~ This mainly helps nature. ~ ده للطبيعة بس.
+-A light sensor that saves energy in a basement storage room ~ This is an indoor energy measure. ~ ده داخلي.
+-A bioswale that filters oil from the runoff of a parking lot ~ This mainly protects water and nature. ~ دي أساساً للمية والطبيعة.
+
+#ssp1|SSp1 Minimize Site Disturbance|6,7|RS|SSp1 Site Disturbance
+E This prerequisite limits damage from construction. It needs two things together: a site assessment AND an erosion and sedimentation control (ESC) plan. Impact area: ecological conservation and restoration.
+A الـ prerequisite دي بتقلل ضرر التنفيذ. محتاجة حاجتين مع بعض: site assessment و ESC plan. الـ impact area: ecology.
+R The key word is AND. One document alone fails the prerequisite. || الكلمة المهمة AND.
+T It applies to small sites too. || بتنطبق على المواقع الصغيرة كمان.
+M Survey + Plan. || معاينة + خطة.
+X Before digging, the team maps old trees and installs barriers around them. || قبل الحفر الفريق رسم الشجر وعمل حواجز.
+K disturbance, construction, prerequisite
+? E/R Which two documents are required for SSp1?
++A site assessment and an erosion and sedimentation control plan ~ Both are joined with AND. ~ الاتنين مع بعض.
+-A site assessment and a parking plan ~ Parking belongs to LTc4. ~ ده LTc4.
+-An erosion control plan and an exterior lighting reduction plan ~ Lighting belongs to SSc6. ~ ده SSc6.
+-A climate resilience assessment and a carbon assessment ~ These are IP prerequisites. ~ دي IP.
+? M/A A team prepared an ESC plan but did not study the plants on the site before construction. What is the status of SSp1?
++Not met, because the site assessment is missing ~ Both parts are required. ~ ناقص الـ site assessment.
+-Met, because the ESC plan is the only requirement ~ It is only one of two parts. ~ جزء واحد بس.
+-Met with half a point ~ Prerequisites have no points. ~ مفيش نقط.
+-Not met, because a bird study is always required ~ Bird-friendly glass is in SSc1. ~ ده SSc1.
+? M/R What is the main source of the site damage that SSp1 tries to limit?
++Construction activities ~ The intent is to limit disturbance from construction. ~ أعمال التنفيذ.
+-Employee commuting ~ This is an LT topic. ~ ده LT.
+-Night lighting ~ This is SSc6. ~ ده SSc6.
+-Building demolition after 50 years ~ SSp1 focuses on construction of the project. ~ التنفيذ الحالي.
+? D/N The contractor's site is only 0.3 acres, so the manager says that erosion rules do not apply. What is the BEST reply?
++LEED projects must apply the erosion requirements regardless of size ~ The official text applies the construction permit rules to any size. ~ مهما كان الحجم.
+-Correct, because LEED does not apply to sites below 1 acre in size ~ LEED does not exempt small sites. ~ مفيش إعفاء.
+-Correct, if the site is flat ~ Flat sites can also lose soil. ~ برضه ممكن تخسر تربة.
+-The rules apply only if the project also wants points in SSc3 ~ SSp1 is separate and required. ~ SSp1 منفصلة وإجبارية.
+
+#erosion|Erosion versus sedimentation|8|RS|SSp1 Site Disturbance
+E Erosion is when the earth's surface is loosened or worn away. Sedimentation is when soil is carried to water bodies and settles there, which lowers water quality. Erosion comes first; sedimentation follows.
+A الـ erosion تفكك أو تآكل سطح الأرض. الـ sedimentation انتقال التربة للمسطحات المائية وترسبها، وده بيبوّظ جودة المية. الأول erosion وبعدها sedimentation.
+R Soil leaving = erosion. Soil arriving in water = sedimentation. || التربة ماشية = erosion. وصلت المية = sedimentation.
+T Dust in the air is linked with loss of soil, not with sedimentation. || التراب في الهوا مش sedimentation.
+M E before S. || E قبل S.
+X Rain cuts lines in a bare slope (erosion). The lake turns brown (sedimentation). || المطر حفر الميل، والبحيرة بقت بني.
+K soil, water quality, topsoil
+? E/R Which statement correctly describes sedimentation?
++Soil is moved into water bodies by natural or human activity ~ This lowers the water quality of lakes, rivers and streams. ~ ده بيقلل جودة المية.
+-The earth's surface is loosened or worn away by wind and rain ~ This is erosion. ~ ده erosion.
+-Clean water passes slowly from the surface into the ground ~ This is infiltration. ~ ده infiltration.
+-Heat is stored in dark paving ~ This is linked with heat islands. ~ ده heat island.
+? E/A After a storm, a stream near a construction site becomes brown and cloudy. What is the MOST likely cause?
++Sediment carried from bare soil ~ Loose soil moved with the runoff into the stream. ~ تربة مشيت مع المية.
+-Light trespass from the site ~ Light does not color water. ~ الضوء مالوش علاقة.
+-High solar reflectance ~ Reflection does not color water. ~ لأ.
+-Too much rainwater infiltration ~ Infiltration reduces runoff. ~ بيقلل الـ runoff.
+? M/N Which action treats erosion at its source and not only its effect?
++Covering bare soil with mulch or vegetation ~ It stops soil from moving in the first place. ~ بيمنع التربة تتحرك أصلاً.
+-Cleaning mud from the river after each storm ~ This treats the effect. ~ بيعالج النتيجة.
+-Testing the water color each week ~ This only measures. ~ قياس بس.
+-Moving the drain outlet farther along the river ~ The soil still reaches the water. ~ لسه بتوصل.
+
+#esc|Erosion and sedimentation control plan|9|RS|SSp1 Site Disturbance
+E The ESC plan prevents loss of soil, air pollution from dust, and sediment in water. It must protect threatened or endangered species from discharges, include regular site inspections, and require immediate corrective action.
+A الـ ESC plan بتمنع فقد التربة وتلوث الهوا بالتراب ووصول الـ sediment للمية. لازم تحمي الكائنات المهددة، وفيها inspections منتظمة، وتصليح فوري.
+R Protect, Inspect, Correct. || احمي، فتّش، صلّح.
+T A plan that is written but not implemented is not enough. || خطة على الورق بس مش كفاية.
+M P-I-C. || P-I-C.
+X An inspector finds a broken silt fence at 9:00 and workers repair it that morning. || لقى silt fence مكسور فصلّحوه على طول.
+K inspections, corrective action, discharge
+? E/R Which item must an ESC plan include?
++Regular site inspections ~ The slide lists inspections, species protection and corrective action. ~ من المذكور في السلايد.
+-A bicycle repair station ~ This is LTc4. ~ ده LTc4.
+-A tenant contact person ~ This is IPp4. ~ ده IPp4.
+-A yearly energy bill ~ This is unrelated to erosion. ~ مالوش علاقة.
+? M/A An inspection shows that a silt fence has fallen and mud is moving to the street. What should the contractor do?
++Repair the control immediately ~ The plan requires immediate corrective action. ~ تصليح فوري.
+-Record it and repair it at the end of the month ~ This delay allows more damage. ~ التأخير غلط.
+-Wait for the GBCI reviewer ~ The contractor is responsible on site. ~ المقاول مسؤول.
+-Remove the fence, because it failed ~ The control must be repaired or replaced. ~ لازم يتصلّح.
+? M/N Which problem does an ESC plan address in addition to soil loss?
++Dust and particles in the air ~ The slide says the plan prevents polluting the air with dust and particulates. ~ التراب في الهوا.
+-High electricity demand ~ This is an energy topic. ~ طاقة.
+-Poor acoustics in classrooms ~ This is an indoor topic. ~ داخلي.
+-Glare from exterior signs ~ This is a lighting topic. ~ إضاءة.
+? D/N A project has an excellent ESC plan in its files, but no barriers were installed and no inspections took place. What is the correct conclusion?
++The requirement is not met, because the plan must be implemented ~ Creating the plan is only the first part. ~ لازم تتنفذ.
+-The requirement is met, because a complete plan exists in the files ~ Paper alone does not protect the site. ~ الورق مش كفاية.
+-The requirement is met, if no heavy storm happened during construction ~ Compliance does not depend on luck. ~ مش بالحظ.
+-The requirement moves to the operations phase ~ ESC is for construction. ~ دي للتنفيذ.
+? V/R In the official text, how often can ESC inspections be scheduled as the simple fixed interval?
++At least once every seven calendar days ~ The other route is every 14 days plus within 24 hours after a storm of 0.25 inches or more. ~ كل 7 أيام، أو كل 14 يوم + بعد العاصفة.
+-At least once every fourteen calendar days ~ The 14-day schedule is accepted only together with inspections after storms. ~ 14 يوم لازم معاها تفتيش بعد المطر.
+-At the beginning and at the end of construction ~ Controls must be checked during the work. ~ لازم أثناء الشغل.
+-Once every 30 days ~ This is longer than both routes. ~ أطول من المسموح.
+
+#siteassess|Site assessment (preconstruction survey)|10|RS|SSp1 Site Disturbance
+E Before construction, survey three things: special-status vegetation (protect all of it), healthy habitat (protect healthy plant communities) and invasive vegetation (locate and remove it).
+A قبل التنفيذ نعاين 3 حاجات: special-status vegetation (نحميها كلها)، healthy habitat (نحمي النباتات السليمة)، invasive vegetation (نحدد مكانها ونشيلها).
+R Special = protect. Healthy = protect. Invasive = remove. || خاص احمي، سليم احمي، invasive شيل.
+T Not all plants are good. Invasive plants must be controlled. || مش كل زرع كويس.
+M Keep, Keep, Kick out. || سيب، سيب، شيل.
+X The survey finds a protected old tree and a fast-spreading weed. The tree is fenced; the weed is removed. || شجرة محمية اتسوّرت، وحشيش بينتشر اتشال.
+K survey, invasive, special-status, vegetation
+? E/R When should the site assessment be done?
++Before construction ~ The slide calls it a preconstruction survey. ~ اسمها preconstruction survey.
+-During the final cleaning ~ The site would already be changed. ~ متأخر.
+-One year after occupancy ~ It could not inform the design. ~ مش هتفيد التصميم.
+-Only after a complaint ~ It is a required early step. ~ خطوة مطلوبة بدري.
+? M/A The survey finds a plant species that spreads fast and harms local plants. What should the team do?
++Locate, remove and control it ~ This is the treatment for invasive vegetation. ~ ده التعامل مع الـ invasive.
+-Protect 100% of it ~ This is for special-status vegetation. ~ دي للنباتات الخاصة.
+-Use it for the new landscape ~ New planting must not be invasive. ~ ممنوع نزرعها.
+-Ignore it if it looks healthy ~ Healthy invasive plants cause more harm. ~ كده ضررها أكبر.
+? M/R How much of the special-status vegetation on site must be conserved according to the official text?
++100% ~ All special-status vegetation must be conserved. ~ كلها.
+-20% ~ 20% is a restoration value in SSc1. ~ 20% في SSc1.
+-40% ~ 40% is the greenfield value in SSc1. ~ 40% للـ greenfield.
+-75% ~ This is less than required. ~ أقل من المطلوب.
+? M/N What is the difference between native and invasive plants?
++Native plants belong to the region; invasive plants spread and harm other species ~ LEED supports native and adapted planting. ~ المحلي مفيد والـ invasive ضار.
+-Native plants need more water and care; invasive plants need none of them ~ They usually need less, because they fit the climate. ~ غالباً مية أقل.
+-Native plants grow only in forests; invasive plants grow only in cities ~ Place does not define these terms in this way. ~ المكان مش التعريف.
+-There is no difference if both are green ~ Their effect on the ecosystem is different. ~ تأثيرهم مختلف.
+
+#ssc1|SSc1 Biodiverse Habitat: preserve and restore|11,12,13|RS|SSc1 Biodiverse Habitat
+E Option 1 Path 1: preserve 40% of the greenfield area on site (1 point). Path 2: meet Path 1 if greenfield exists, and restore at least 20% of previously disturbed areas with native and adapted plants. Official points: 20% = 1, 40% = 2 (zero lot line: 10% and 20%).
+A Option 1 Path 1: نحافظ على 40% من الـ greenfield (نقطة). Path 2: نحقق Path 1 لو فيه greenfield، ونصلّح 20% على الأقل من الأرض المتضررة بنباتات native و adapted. النقط: 20% = 1، 40% = 2 (zero lot line: 10% و 20%).
+R Natural land: preserve 40%. Damaged land: restore 20%. || أرض طبيعية: حافظ على 40%. أرض متضررة: صلّح 20%.
+T Preserve and restore are different verbs with different numbers. || preserve غير restore ولكل واحدة رقم.
+M Keep 40, fix 20. || سيب 40، صلّح 20.
+X On 10,000 m² of disturbed land, 2,000 m² of native planting earns 1 point. || من 10,000 متر متضرر، 2,000 متر زرع محلي = نقطة.
+K preserve, restore, native, adapted, disturbed
+? E/R What share of greenfield area must be preserved in SSc1 Path 1?
++40% ~ It must be protected from development and construction. ~ 40% بعيد عن أي بناء.
+-20% ~ 20% is the first restoration level for disturbed areas. ~ 20% للإصلاح.
+-30% ~ 30% is the outdoor space value in SSc2. ~ 30% في SSc2.
+-25% ~ 25% is the vegetated part in SSc2. ~ 25% في SSc2.
+? M/A A site has no greenfield area and 50,000 sq ft of previously disturbed land. What is the MINIMUM area to restore for 1 point?
++10,000 sq ft ~ 20% of 50,000 is 10,000. ~ 20%.
+-20,000 sq ft ~ 40% gives 2 points. ~ دي لنقطتين.
+-5,000 sq ft ~ 10% is enough only for zero lot line projects. ~ 10% للـ zero lot line بس.
+-12,500 sq ft ~ 25% is not an SSc1 level. ~ مش مستوى هنا.
+? M/N Which planting plan BEST supports habitat restoration?
++A mix of native trees, shrubs and flowers ~ Different native plants support local insects and birds. ~ تنوع محلي.
+-A wide lawn of one imported type of grass ~ One species gives little habitat. ~ نوع واحد مش habitat.
+-Fast-growing invasive climbers ~ These harm local species. ~ ضارة.
+-A border of flowers replaced every season ~ Short-life decoration gives little stable habitat. ~ زينة مؤقتة مش habitat.
+? D/N A site has both greenfield and disturbed areas. The team restores 30% of the disturbed area but preserves only 10% of the greenfield. Does it meet Path 2?
++No, because Path 1 must be met first when greenfield exists ~ 40% of the greenfield must be preserved. ~ لازم 40% الأول.
+-Yes, because 30% is more than the 20% needed for restoration ~ The greenfield condition is still missing. ~ لسه شرط الـ greenfield.
+-Yes, because 30% and 10% together give the 40% that is needed ~ The two areas are calculated separately and cannot be added. ~ كل نسبة لوحدها.
+-No, because Path 2 needs 50% restoration ~ The levels are 20% and 40%. ~ المستويات 20 و 40.
+? M/A Construction workers want to store materials inside the preserved 40% area for two weeks. What is the correct answer?
++Not allowed, because the area must be protected from all construction activity ~ Even short storage can compact soil and kill plants. ~ حتى التخزين المؤقت ممنوع.
+-Allowed, if the materials stay in the area for less than one month ~ There is no time exception. ~ مفيش استثناء.
+-Allowed if the materials are recycled ~ The type of material does not matter. ~ نوع المادة مش مهم.
+-Allowed, if the contractor plants new native grass after the work ~ This would not be preservation. ~ ده مش preserve.
+
+#bird|SSc1 Option 2: Bird-friendly glass|14|RS|SSc1 Biodiverse Habitat
+E Exterior glass must have a maximum threat factor of 30 according to the American Bird Conservancy. A lower threat factor means the glass is safer for birds. It is worth 1 point.
+A الزجاج الخارجي لازم threat factor بتاعه 30 كحد أقصى حسب American Bird Conservancy. رقم أقل = أأمن للطيور. بنقطة.
+R Threat = danger. Lower is better. || threat يعني خطر، الأقل أحسن.
+T 30 is a maximum, not a minimum. || 30 حد أقصى مش أدنى.
+M Threat under thirty. || تحت التلاتين.
+X Glass with small printed dots has a lower threat factor than clear reflective glass. || زجاج عليه نقط أأمن من العاكس.
+K threat factor, maximum, collision
+? E/R What is the maximum threat factor allowed for bird-friendly glass in SSc1?
++30 ~ The glass must be at or below 30. ~ 30 أو أقل.
+-10 ~ This would be stricter than the requirement. ~ أشد من المطلوب.
+-40 ~ This is above the limit. ~ فوق الحد.
+-100 ~ This represents very dangerous glass. ~ خطر جداً.
+? M/A Four glass products are available. Which threat factor value is the SAFEST for birds and meets the credit?
++22 ~ It is below 30, and it is the lowest value here. ~ أقل رقم وتحت 30.
+-31 ~ This is slightly above the limit. ~ فوق الحد بشوية.
+-45 ~ This is above the limit. ~ فوق الحد.
+-60 ~ This is the most dangerous option here. ~ الأخطر.
+? M/R Which organization's threat factor rating is used for this option?
++American Bird Conservancy ~ The slide shows this organization. ~ المذكورة في السلايد.
+-American Forests ~ It provides the Tree Equity Score used in SSc5. ~ دي للـ Tree Equity.
+-Green Lease Leaders ~ It is a leasing program in IPc2. ~ ده للإيجار.
+-Walk Score ~ It measures walkability in LTc3. ~ ده للمشي.
+? D/N Why do birds hit clear or reflective glass?
++They see reflections of sky and trees, or do not see the glass ~ Patterns on glass help birds see it. ~ بيشوفوا انعكاس السما أو مش شايفين الزجاج.
+-They are attracted by the warm air that escapes from windows ~ Heat is not the main reason. ~ مش السبب.
+-They need salt from the glass ~ This is not true. ~ مش صحيح.
+-They follow the sound of ventilation equipment near the facade ~ This is not the main reason. ~ مش السبب.
+
+#ssc2|SSc2 Accessible Outdoor Space|15,16|RS|SSc2 Outdoor Space
+E Worth 1 point. All three parts are needed: (1) accessible outdoor space of at least 30% of the site, with 25% of that space vegetated; (2) an urban outdoor element such as biophilic space, garden, recreation or social area; (3) a community element: public access, culture or acoustics.
+A بنقطة، ولازم التلات أجزاء: (1) مساحة خارجية 30% على الأقل من الموقع، و 25% منها مزروعة. (2) عنصر urban: biophilic أو garden أو recreational أو social. (3) عنصر community: مفتوح للناس أو ثقافي أو acoustics.
+R The 25% is taken from the outdoor space, not from the whole site. || الـ 25% من المساحة الخارجية مش من الموقع كله.
+T Do not calculate 25% of the site. || ماتحسبش 25% من الموقع.
+M 30% open, a quarter of it green. || 30% مفتوح وربعه أخضر.
+X Site 10,000 m²: 3,000 m² outdoor space, with 750 m² vegetated. || موقع 10,000: 3,000 خارجي منهم 750 أخضر.
+K accessible, vegetated, open space, barrier-free
+? E/R What is the minimum accessible outdoor space for SSc2?
++30% of the site area ~ This is the first number in the requirement. ~ 30% من الموقع.
+-25% of the site area ~ 25% is the vegetated share of the outdoor space. ~ 25% للمزروع.
+-40% of the site area ~ 40% is a greenfield value in SSc1. ~ 40% في SSc1.
+-20% of the site area ~ 20% is a restoration value in SSc1. ~ 20% في SSc1.
+? M/A A site is 40,000 sq ft. What is the MINIMUM vegetated area needed for SSc2?
++3,000 sq ft ~ 30% of 40,000 is 12,000, and 25% of 12,000 is 3,000. ~ 12,000 × 25%.
+-10,000 sq ft ~ This takes 25% of the whole site. ~ حسب من الموقع كله.
+-12,000 sq ft ~ This is the total outdoor space. ~ دي المساحة الخارجية.
+-4,000 sq ft ~ This is 10% of the site. ~ مش الرقم المطلوب.
+? M/A Which feature is an example of the "cultural" community element?
++Sculptures by local artists ~ The slide lists art and sculptures. ~ فن وتماثيل.
+-A tennis court ~ This is a recreational area. ~ recreational.
+-A vegetable garden ~ This is a garden element. ~ garden.
+-A water feature that masks traffic noise ~ This is an acoustic element. ~ acoustics.
+? M/N A project near a railway adds water sounds and dense planting to make the outdoor area more pleasant. Which community element is this?
++Acoustics ~ Positive soundscape elements respond to noise. ~ أصوات لطيفة ضد الدوشة.
+-Cultural ~ No art is provided. ~ مفيش فن.
+-Social area ~ This is part of the urban outdoor list. ~ ده في قائمة urban.
+-Community access ~ Nothing says it is open to the public. ~ مش مذكور إنه للعامة.
+? D/N A project provides 35% outdoor space with enough planting and a basketball court, but it has no community, cultural or acoustic element. What is the result?
++The credit is not earned, because one required part is missing ~ The three parts are joined with AND. ~ التلاتة لازم.
+-The credit is earned, because 35% is above 30% ~ Area is only one part. ~ المساحة جزء بس.
+-The credit is earned, because a court counts as cultural ~ A court is recreational. ~ الملعب recreational.
+-Two thirds of a point is earned ~ LEED does not give partial points here. ~ مفيش أجزاء من نقطة.
+? D/A What does "accessible" mean in SSc2?
++Barrier-free and usable by people with limited mobility ~ The space must be physically accessible. ~ سهل لأصحاب الحركة المحدودة.
+-Open every day, but only to building owners and tenants ~ This is the opposite of the intent. ~ عكس الهدف.
+-Easy to reach by private car from the main street ~ Car access is not the point. ~ مش العربيات.
+-Free of charge for the contractor ~ Cost is not the meaning. ~ مش تكلفة.
+
+#runoff|Runoff, infiltration and hydrology terms|17,20|RS|SSc3 Rainwater Management
+E Runoff is rainwater that flows over hard surfaces. Infiltration is water passing into the soil. Impervious surfaces such as asphalt stop infiltration and increase runoff. SSc3 tries to copy the natural hydrology of the site.
+A الـ runoff مية مطر بتجري على الأسطح الصلبة. الـ infiltration المية بتدخل التربة. الأسطح الـ impervious زي الأسفلت بتمنع الدخول وتزوّد الـ runoff. SSc3 بيحاول يقلّد الطبيعة.
+R Hard surface = more runoff. Soft surface = more infiltration. || سطح صلب runoff، سطح طري infiltration.
+T Pervious and permeable mean water can pass. Impervious means it cannot. || pervious بيعدّي، impervious لأ.
+M "Im" = impossible for water. || im = مستحيل للمية.
+X After rain, the asphalt street floods but the park grass is only wet. || الشارع غرق والنجيلة بس مبلولة.
+K runoff, infiltration, impervious, hydrology
+? E/R What does "impervious surface" mean?
++A surface that does not let water pass through ~ Asphalt and normal concrete are examples. ~ زي الأسفلت.
+-A surface that lets water pass into the soil ~ This is a pervious surface. ~ ده pervious.
+-A surface that reflects sunlight ~ This is about albedo. ~ ده albedo.
+-A surface covered with plants ~ Vegetated surfaces usually absorb water. ~ دي بتمتص.
+? E/A A meadow is replaced by an asphalt parking lot. What is the MOST likely effect on rainwater?
++Runoff increases and infiltration decreases ~ Water can no longer enter the soil. ~ المية مش بتدخل التربة.
+-Runoff decreases and infiltration increases ~ This is the opposite. ~ العكس.
+-Both runoff and infiltration stop ~ Rain still flows over the asphalt. ~ المطر لسه بيجري.
+-Water quality improves ~ Runoff carries oil and dirt from paving. ~ بيشيل زيت ووسخ.
+? M/R What is a benefit of increasing open vegetated space?
++More stormwater infiltration ~ This is the answer to the lecture practice question. ~ إجابة سؤال المحاضرة.
+-Higher surface temperature ~ Vegetation cools the area. ~ بيبرّد.
+-More impervious area ~ Vegetated space is pervious. ~ عكسه.
+-Lower building durability ~ Open space does not have this effect. ~ لأ.
+? D/N Why does LEED connect rainwater management with water quality and not only with flooding?
++Runoff carries pollutants from streets and roofs into water bodies ~ Less runoff means fewer pollutants reach rivers. ~ الـ runoff بينقل ملوثات.
+-Rainwater from the sky is always more polluted than river water ~ This is not true. ~ مش صحيح.
+-Flooding is covered only by the climate resilience prerequisite ~ Reducing flooding is also a goal of rainwater management. ~ الفيضان هدف كمان.
+-Clean water cannot enter soil ~ Clean water infiltrates easily. ~ بتدخل عادي.
+
+#lidgi|LID and green infrastructure|19|RS|SSc3 Rainwater Management
+E Low impact development (LID) and green infrastructure (GI) manage rain near where it falls. LID examples: rain gardens, bioswales, permeable pavement, green roofs. GI examples: tree canopy, wetlands, vegetated buffers.
+A الـ LID والـ GI بيتعاملوا مع المطر في مكانه. LID: rain gardens، bioswales، permeable pavement، green roofs. GI: tree canopy، wetlands، vegetated buffers.
+R Choose the option that slows, spreads and soaks water. || اختار اللي بيبطّأ المية ويوزعها ويخليها تتشرب.
+T A bigger pipe moves water away faster. It is not LID. || ماسورة أكبر مش LID.
+M Slow it, spread it, soak it. || بطّأ، وزّع، اشرب.
+X A bioswale beside a parking lot filters the rain before it enters the soil. || bioswale جنب الـ parking بيفلتر المية.
+K low impact development, green infrastructure, bioswale
+? E/R Which is an example of low impact development?
++@LID ~ Rain gardens and permeable paving let water soak into the ground. ~ بيخلوا المية تتشرب.
+-Underground pipe to the city sewer ~ This moves runoff away from the site. ~ بينقل المية بره.
+-Wide asphalt driveway ~ This increases runoff. ~ بيزوّد الـ runoff.
+-High concrete drainage wall ~ This does not support infiltration. ~ مابيشربش.
+? M/A A parking lot sends oily runoff into a stream. Which strategy treats the water BEST on site?
++A bioswale along the parking edge ~ Plants and soil slow, filter and absorb water. ~ الزرع والتربة بيفلتروا.
+-A larger storm pipe ~ The pollution moves faster to the stream. ~ التلوث يوصل أسرع.
+-A darker asphalt surface ~ This increases heat and does not clean water. ~ حرارة من غير تنضيف.
+-A higher curb without openings ~ This only holds or moves the water. ~ مابيعالجش.
+? D/N One choice helps both rainwater management and heat island reduction. Which one is it?
++Light-colored permeable paving ~ It lets water pass and reflects sunlight. ~ بيعدّي المية ويعكس الشمس.
+-Dark impermeable asphalt ~ It increases both problems. ~ بيزوّد المشكلتين.
+-White painted walls inside the lobby ~ They do not affect the site. ~ مالهاش تأثير بره.
+-An underground storm sewer ~ It does not reduce heat. ~ مابيقللش الحر.
+? M/A A dense city project has no ground space for a rain garden. Which LID strategy is MOST practical?
++A green roof ~ It holds rainwater on the roof area. ~ بيحجز المطر على السطح.
+-A vegetated buffer along a river ~ There is no space for it. ~ مفيش مكان.
+-A new natural wetland ~ This needs a large area. ~ محتاج مساحة.
+-A dark metal roof ~ It sends water quickly to drains. ~ بيصرّف بسرعة.
+
+#rain|SSc3 percentile and options|18,19,20|RS|SSc3 Rainwater Management
+E Option 1: retain on site the runoff from a percentile of rainfall events with LID and GI: 80th = 1 point, 85th = 2, 90th = 3. Zero lot line: 70th, 75th, 80th. Reusing rainwater can add 1 point at the first two levels. Option 2: retain the increase in runoff compared with natural land cover (3 points).
+A Option 1: نحتفظ في الموقع بـ runoff بتاع percentile معين: 80 = 1، 85 = 2، 90 = 3. zero lot line: 70 و 75 و 80. وإعادة استخدام المطر بتزوّد نقطة في أول مستويين. Option 2: نحتفظ بالزيادة عن الحالة الطبيعية (3 نقط).
+R Percentile is about the size of storms, not the percent of water. || الـ percentile عن حجم العواصف مش نسبة المية.
+T 80th percentile does not mean "keep 80% of the water". It means manage every storm up to that size. || مش معناها نحتفظ بـ 80% من المية، معناها نتعامل مع كل مطرة لحد الحجم ده.
+M 80-85-90 for 1-2-3. Zero lot line: minus 10. || zero lot line ناقص 10.
+X If 80% of storms are 25 mm or smaller, the site must hold the first 25 mm. || لو 80% من المطرات 25 مم أو أقل، الموقع يستوعب 25 مم.
+K percentile, retain, zero lot line, natural land cover
+? M/R Which percentile of rainfall events gives 1 point to a normal (not zero lot line) project?
++80th ~ This is the first level for all projects. ~ أول مستوى.
+-70th ~ 70th is the first level for zero lot line projects. ~ للـ zero lot line.
+-85th ~ 85th gives 2 points. ~ 85 = 2.
+-90th ~ 90th gives 3 points. ~ 90 = 3.
+? V/A A zero lot line project retains the 75th percentile of rainfall events without water reuse. How many points does it earn?
++2 ~ For zero lot line: 70th = 1, 75th = 2, 80th = 3. ~ 75 = 2.
+-0 ~ 75th is below the normal minimum, but zero lot line has lower levels. ~ ليها مستويات أقل.
+-1 ~ This is the 70th percentile level. ~ دي 70.
+-3 ~ This is the 80th percentile level. ~ دي 80.
+? E/R What does "zero lot line" mean?
++A building constructed on the property boundary with no setback ~ This leaves little space for rain gardens. ~ المبنى على حدود الأرض من غير مسافة.
+-A site that keeps all its stormwater, with no runoff at all ~ The term is about building position. ~ عن مكان المبنى.
+-A project that provides no parking spaces for its occupants ~ Parking is not part of the definition. ~ مش parking.
+-A site with no greenfield area ~ This is a different idea. ~ فكرة تانية.
+? D/N A student says, "80th percentile means the site must keep 80% of all yearly rain." What is the BEST correction?
++It means managing storms up to a size that covers 80% of events ~ Percentile ranks storms by size. ~ بيرتب المطرات حسب الحجم.
+-It means that 80% of the site must be vegetated or permeable ~ The number is not an area. ~ مش مساحة.
+-It means that rain must be collected on 80% of rainy days ~ The number is not days of collection. ~ مش أيام.
+-The student is correct ~ Percentile and percentage of volume are not the same. ~ مش نفس الحاجة.
+? V/A A normal project retains the 85th percentile and reuses part of the water for irrigation. How many points can it earn?
++3 ~ 85th gives 2 points and water reuse adds 1. ~ 2 + 1.
+-1 ~ 1 point is for the 80th percentile without reuse. ~ دي 80 بس.
+-2 ~ This leaves out the reuse point. ~ ناقص نقطة إعادة الاستخدام.
+-4 ~ The credit has a 3-point maximum. ~ الحد 3.
+? M/N What is the goal of Option 2, Natural Land Cover Conditions?
++To make the developed site handle rain as the natural land did before ~ The increase in runoff must be retained on site. ~ الموقع يتصرف زي قبل البناء.
+-To cover most of the site with natural stone and local gravel ~ Stone type is not the goal. ~ مش نوع حجر.
+-To move all rainwater to the city sewer ~ This is the opposite of natural hydrology. ~ العكس.
+-To keep the land in its natural state, without any building on it ~ Building is allowed. ~ البناء مسموح.
+
+#ssc4|SSc4 Enhanced Resilient Site Design|21,22|RS|SSc4 Resilient Site
+E Worth 2 points. Design the site for at least two of the highest-priority hazards found in IPp1. Examples: drought (native plants), extreme heat (shade), flooding (raise well heads), hail and wind (FORTIFIED), wildfires (vegetation management), winter storms (snow-removal plan).
+A بنقطتين. نصمّم الموقع لخطرين على الأقل من الأهم في IPp1. جفاف: نباتات محلية. حر: ضل. فيضان: رفع الآبار. برَد ورياح: FORTIFIED. حرائق: إدارة الزرع. عواصف شتوية: خطة إزالة تلج.
+R Match the hazard with the direct solution. || طابق الخطر مع الحل المباشر.
+T One hazard, even with excellent design, is not enough. || خطر واحد مش كفاية مهما كان الحل.
+M Two hazards, two points. || خطرين، نقطتين.
+X A coastal hotel designs for sea level rise and extreme heat. || فندق على البحر: ارتفاع البحر + الحر.
+K resilient, hazard, FORTIFIED, drought-tolerant
+? E/R For at least how many priority hazards must a project design to earn SSc4?
++Two ~ The slide says at least 2 of the highest-priority hazards. ~ خطرين.
+-One ~ One hazard is not enough. ~ مش كفاية.
+-Four ~ Four is the number of perspectives in the IPc1 charette. ~ 4 في الـ charette.
+-All identified hazards ~ The credit requires at least two. ~ مش كلهم.
+? M/A Which design measure matches the hazard correctly?
++Drought: native, drought-tolerant plants ~ These plants need less water. ~ محتاجة مية أقل.
+-Wildfire: more dry vegetation near the building ~ Dry plants increase fire risk. ~ بيزوّد الخطر.
+-Extreme heat: large dark paved areas ~ Dark paving makes heat worse. ~ بيزوّد الحر.
+-Flooding: critical equipment in an open basement ~ Water would damage the equipment. ~ المية هتبوّظها.
+? M/A A project uses FORTIFIED requirements in its site and structure design. Which hazards is it MOST likely addressing?
++Hail and high winds ~ The slide links FORTIFIED with hail, hurricanes and high winds. ~ برَد ورياح.
+-Drought and heat ~ These use plants and shade. ~ زرع وضل.
+-Tsunamis and sea level rise ~ These use other guidance. ~ إرشادات تانية.
+-Light trespass and glare ~ These are not natural hazards. ~ مش مخاطر طبيعية.
+? D/N A desert project chose sea level rise and winter storms as its hazards because the solutions were easy. What is wrong?
++The hazards must be the highest priorities identified in IPp1 ~ Easy but unrelated hazards do not reduce real risk. ~ لازم من الأهم في التقييم.
+-Only one hazard is allowed, so the second one must be removed ~ At least two are needed. ~ على الأقل اتنين.
+-Winter storms are not in the list of hazards for this credit ~ They are on the list. ~ موجودة.
+-Desert projects cannot earn SSc4 ~ They can address heat and drought. ~ ينفع حر وجفاف.
+? D/N What is the relationship between IPp1 and SSc4?
++IPp1 identifies the hazards; SSc4 rewards design that responds to them ~ One is a required study and the other is optional action. ~ الأولى دراسة والتانية حل.
+-SSc4 identifies the hazards; IPp1 rewards design that responds to them ~ The roles are reversed. ~ معكوسة.
+-Both are prerequisites ~ SSc4 is a credit. ~ SSc4 credit.
+-A project may choose one and skip the other ~ IPp1 is required for every project. ~ IPp1 إجبارية.
+
+#uhi|Urban heat island|23,24,33|RS|SSc5 Heat Island
+E A heat island is an area that is hotter than nearby undeveloped land. Hardscape, buildings and dark materials absorb heat and release it to the area around them. The result is more cooling energy, health risk and harm to habitats.
+A الـ heat island منطقة أسخن من الأرض الطبيعية اللي جنبها. الرصف والمباني والمواد الغامقة بتمتص الحرارة وترجّعها. النتيجة: تكييف أكتر وخطر صحي وضرر للـ habitat.
+R Dark + hard = hot. Light + green = cool. || غامق وصلب حر، فاتح وأخضر برد.
+T Heat islands are not caused by the ozone layer. || مالهاش علاقة بالأوزون.
+M City hot, park cool. || المدينة سخنة والجنينة باردة.
+X At night, downtown Cairo stays warmer than farms outside the city. || بالليل وسط القاهرة أدفى من الأراضي الزراعية.
+K heat island, hardscape, microclimate, absorb
+? E/R What is a heat island?
++A developed area that is warmer than nearby undeveloped areas ~ It is measured as a temperature difference. ~ فرق حرارة.
+-A small coastal island where the climate is hot all year ~ The term is about cities, not real islands. ~ مش جزيرة حقيقية.
+-A roof with a high SRI ~ High SRI reduces heat islands. ~ ده بيقللها.
+-A thin part of the ozone layer above a large city ~ This is a different issue. ~ مشكلة تانية.
+? E/A Which surface contributes MOST to a heat island?
++New black asphalt ~ Dark materials absorb much of the sun's heat. ~ الغامق بيمتص.
+-White roof membrane ~ It reflects sunlight. ~ بيعكس.
+-Vegetated roof ~ Plants cool the air. ~ بيبرّد.
+-Shaded grass ~ Shade and plants stay cooler. ~ أبرد.
+? M/N How can a heat island increase carbon emissions?
++Buildings use more energy for cooling ~ Hotter surroundings raise the cooling load. ~ تكييف أكتر = كهربا أكتر.
+-Trees release more carbon at night because of roofs ~ This is not the main link. ~ مش الرابط.
+-Rainwater becomes carbon dioxide ~ This is not correct. ~ غلط.
+-White roofs burn fuel ~ Roofs do not burn fuel. ~ لأ.
+? M/A Which change gives the BEST result for people walking around a hot building?
++Shade trees along the walkways ~ Trees cool the air and block the sun. ~ ضل وتبريد.
+-Dark stone paving on the walkways ~ It absorbs heat. ~ بيمتص الحر.
+-A larger open asphalt lot ~ It increases heat. ~ بيزوّد.
+-Brighter exterior lamps ~ Lamps do not reduce heat. ~ مالهاش علاقة.
+
+#sri|Albedo versus SRI|25|RS|SSc5 Heat Island
+E Albedo (solar reflectance) measures only reflection, from 0 (absorbs all) to 1 (reflects all). SRI combines reflection and the release of heat, and is a larger number: a white roof is about 80 and a dark roof about 10. Higher values mean a cooler surface.
+A الـ albedo انعكاس بس من 0 (بيمتص) لـ 1 (بيعكس). الـ SRI انعكاس + التخلص من الحرارة، ورقمه أكبر: سطح أبيض حوالي 80 وغامق حوالي 10. الرقم الأعلى أبرد.
+R 0 to 1 = albedo. Tens = SRI. || من 0 لـ 1 albedo، بالعشرات SRI.
+T A low SRI is bad for heat. Do not choose it because "low" sounds good. || SRI قليل وحش.
+M SRI = Shine + Release. || عكس + تخلص.
+X Fresh snow has albedo about 0.9; black asphalt about 0.05. || التلج 0.9 والأسفلت 0.05.
+K albedo, SRI, reflectance, emittance
+? E/R Which statement about albedo is correct?
++It measures reflection of sunlight on a scale of 0 to 1 ~ It does not include heat release. ~ انعكاس بس.
+-It measures only the release of stored heat at night ~ Release is the additional part in SRI. ~ ده جزء من SRI.
+-It measures the water absorbed by a surface ~ This is about permeability. ~ ده للمية.
+-It measures the brightness of exterior lamps on a surface ~ This is a lighting measure. ~ ده إضاءة.
+? M/N What does SRI include that albedo does not?
++The ability of a material to release heat ~ SRI = reflectivity plus heat release. ~ التخلص من الحرارة.
+-The ability of a material to hold rainwater ~ This is about water, not about heat. ~ ده للمية مش للحرارة.
+-The ability of a material to stop birds ~ Bird safety is measured by the threat factor. ~ ده threat factor.
+-The ability of a material to let light in ~ This is about glass, not about roofs and paving. ~ ده للزجاج.
+? M/A Four roof products have these SRI values. Which one BEST reduces heat island effect?
++82 ~ The highest SRI stays the coolest. ~ الأعلى أبرد.
+-64 ~ This is good, but lower than 82. ~ أقل من 82.
+-29 ~ This absorbs much more heat. ~ بيمتص أكتر.
+-10 ~ This is similar to a dark roof. ~ زي السطح الغامق.
+? V/N Material X has albedo 0.65 and releases heat well. Material Y has albedo 0.65 and holds heat. Which statement is MOST likely correct?
++X has a higher SRI than Y ~ They reflect equally, but X releases heat better. ~ نفس الانعكاس بس X بيتخلص من الحرارة.
+-Y has a higher SRI than X ~ Holding heat lowers SRI. ~ العكس.
+-Both have the same SRI ~ Heat release is different. ~ التخلص مختلف.
+-SRI cannot be compared for these materials ~ SRI is made for this comparison. ~ معمول للمقارنة.
+? D/R Why does the official text give lower SRI values for aged roofs than for new roofs?
++Dirt and weather reduce reflection over time ~ For low-sloped roofs the values are 82 initial and 64 aged. ~ الوسخ والجو بيقللوا الانعكاس.
+-Old roofs are normally replaced after three years ~ The aged value is measured on a used surface, not on a new one. ~ القيمة لسطح مستعمل.
+-Aged roofs receive more rain than new roofs do ~ Rain amount is not the reason. ~ مش السبب.
+-Aged roofs become steeper as the building settles ~ The slope does not change like this. ~ الميل مابيتغيرش كده.
+
+#ssc5|SSc5 Heat Island Reduction options|26,38|RS|SSc5 Heat Island
+E Worth 1-2 points; each option gives 1 point. Option 1: nonroof and roof (reflective surfaces, shade, vegetation). Option 2: put 100% of parking under cover, with a reflective, vegetated or solar cover. Option 3: Tree Equity: use the American Forests score and increase tree canopy.
+A من نقطة لنقطتين، كل اختيار بنقطة. Option 1: أسطح عاكسة وضل وزرع. Option 2: 100% من الـ parking مغطى (غطا عاكس أو مزروع أو عليه solar). Option 3: Tree Equity نستخدم American Forests score ونزوّد الشجر.
+R Roof and paving = 1, parking = 2, trees = 3. || أسطح 1، parking 2، شجر 3.
+T Option 2 needs ALL parking under cover, not half. || كل الـ parking مش نصه.
+M Surfaces, Cars, Trees. || أسطح، عربيات، شجر.
+X Solar panels over the whole parking lot shade the cars and make electricity. || ألواح شمسية فوق كل الـ parking.
+K nonroof, under cover, Tree Equity, canopy
+? E/A Which strategy helps reduce the heat island effect?
++Placing parking underground ~ It removes hot exposed paving; this is a lecture practice answer. ~ بيشيل الرصف السخن.
+-Painting surface parking black ~ Dark surfaces absorb heat. ~ بيمتص.
+-Removing street trees ~ This removes shade. ~ بيشيل الضل.
+-Adding more surface parking ~ This adds hot paving. ~ رصف سخن أكتر.
+? M/R What share of parking must be under cover for SSc5 Option 2?
++100% ~ All parking spaces must be under cover. ~ كله.
+-50% ~ Half is not enough. ~ مش كفاية.
+-75% ~ 75% is still less than all parking spaces. ~ مش كفاية.
+-30% ~ 30% is linked with parking reduction in LTc4. ~ 30% في LTc4.
+? M/A All parking is under a new cover. Which cover does NOT meet the criteria?
++A dark metal cover with SRI 12 ~ A reflective cover needs an aged SRI of at least 32. ~ أقل من 32.
+-A cover with solar panels ~ Energy generation systems are accepted. ~ مقبول.
+-A vegetated roof ~ Vegetated covers are accepted. ~ مقبول.
+-A light cover with aged SRI 40 ~ It is above 32. ~ فوق 32.
+? M/R Which tool is used in SSc5 Option 3?
++American Forests Tree Equity Score ~ It shows where communities need more tree canopy. ~ بيوضح المناطق المحتاجة شجر.
+-American Bird Conservancy threat factor ~ This is for glass in SSc1. ~ ده للزجاج.
+-Walk Score ~ This is for walkability in LTc3. ~ ده للمشي.
+-Model Lighting Ordinance zones ~ These are for SSc6. ~ دي للإضاءة.
+? D/N A city block has low tree canopy and many low-income residents. Why is Tree Equity a good option here?
++It increases shade where communities suffer more from heat ~ The option joins heat reduction with social fairness. ~ بيقلل الحر للناس الأكتر احتياجاً.
+-It gives the project free trees from USGBC and its members ~ USGBC does not provide trees. ~ مفيش شجر مجاني.
+-It replaces the site assessment that SSp1 would require ~ SSp1 is still required. ~ SSp1 لسه مطلوبة.
+-It allows darker roofs ~ This is not a benefit. ~ مش ميزة.
+
+#ssc6|SSc6 Light Pollution Reduction|27,28|RS|SSc6 Light Pollution
+E Worth 1 point. Meet limits for uplight AND light trespass AND internally illuminated exterior signage. Goals: better night visibility, more night sky, less harm to wildlife. Signs are limited by luminance; luminaires by uplight, backlight and glare ratings.
+A بنقطة. لازم حدود الـ uplight والـ light trespass واليفط المضيئة، التلاتة. الهدف: رؤية أحسن بالليل وسما أوضح وضرر أقل للكائنات.
+R Up = sky. Sideways = neighbor. Sign = brightness. || فوق سما، جنب جيران، يفطة سطوع.
+T All three parts are needed. Good uplight control alone is not enough. || التلاتة لازم.
+M Up, Out, Sign. || فوق، بره، يفطة.
+X A lamp with a cover pointing down lights the path, not the sky or the neighbor's bedroom. || لمبة موجهة لتحت بتنوّر الممر بس.
+K uplight, light trespass, luminance, luminaire
+? E/R Which three items are controlled by SSc6?
++Uplight, light trespass, internally illuminated signage ~ All three are required. ~ التلاتة مطلوبين.
+-Daylight access, views to the outside, and window size ~ These are indoor quality topics. ~ دي EQ.
+-Lamp price, color, brand ~ These are not requirements. ~ مش متطلبات.
+-Albedo, SRI, shade ~ These are heat island topics. ~ دي SSc5.
+? E/A Light from a project parking lot shines into nearby bedrooms. What is this problem called?
++@TRES ~ The light crosses the boundary where it is not wanted. ~ الضوء بيعدّي للجيران.
+-@UPL
+-@UHI
+-@RUNOFF
+? M/A Which exterior light BEST reduces uplight?
++A fully shielded fixture aimed down ~ The shield stops light from going to the sky. ~ الغطا بيمنع الضوء لفوق.
+-A floodlight aimed at the sky ~ This creates uplight. ~ ده uplight.
+-A clear glass globe ~ It sends light in all directions. ~ في كل اتجاه.
+-A brighter lamp on a taller pole ~ This can increase light pollution. ~ ممكن يزوّدها.
+? D/N The lighting boundary in SSc6 normally follows which line?
++The property line, but it may extend in some conditions ~ This is written at the bottom of the slide. ~ مكتوب تحت في السلايد.
+-The outside wall of the building, without exception ~ This would exclude most of the site. ~ كده الموقع كله بره.
+-The bicycle network ~ This is unrelated. ~ مالهاش علاقة.
+-The closest public street, even outside the property ~ The rule starts from the property line. ~ القاعدة بتبدأ من property line.
+? M/N Why does light pollution harm wildlife?
++Artificial light changes natural behavior such as migration and feeding ~ Many animals depend on darkness. ~ كائنات كتير محتاجة ضلمة.
+-Artificial light makes loose soil move faster into rivers and lakes ~ This is sedimentation. ~ ده sedimentation.
+-Artificial light increases the amount of rain that enters the soil ~ Light does not affect infiltration. ~ مالوش علاقة.
+-Light lowers the air temperature ~ This is not the effect. ~ لأ.
+? D/N A project controls uplight and light trespass, but its internally lit sign is far brighter than the allowed level. What is the result?
++SSc6 is not earned, because all three requirements must be met ~ They are joined by AND. ~ AND.
+-SSc6 is earned, because two of the three requirements are met ~ Two are not enough. ~ مش كفاية.
+-SSc6 is earned, if the sign is part of the building's address ~ The type of sign does not remove the limit. ~ نوع اليفطة مش بيلغي الحد.
+-The project loses its certification ~ SSc6 is an optional credit. ~ credit اختياري.
+
+#openspace|Open space strategies|30,31,35|RS|SSc2 Outdoor Space
+E Open space grows when the building footprint, paving and parking shrink. A narrow tall building leaves more land than a wide low one. Open space supports infiltration, habitat, cooler air and community life.
+A المساحة المفتوحة بتزيد لما الـ footprint والرصف والـ parking يقلّوا. مبنى ضيق وعالي بيسيب أرض أكتر. وده بيفيد المية والـ habitat والجو والناس.
+R Same floor area, more floors = smaller footprint = more open space. || نفس المساحة وأدوار أكتر = أرض أكتر.
+T Being next to a park does not increase open space on your own site. || جنب حديقة مش معناه عندك مساحة.
+M Go up to free the ground. || اطلع لفوق تفضّي الأرض.
+X 50,000 sq ft in 5 floors covers 10,000 sq ft; in 10 floors it covers 5,000. || 5 أدوار = 10,000، و 10 أدوار = 5,000.
+K open space, footprint, stories
+? E/A Which design choice creates MORE open space for the same total floor area?
++A narrow 10-story building instead of a wide 5-story building ~ More floors mean a smaller footprint. ~ footprint أصغر.
+-A wide 2-story building instead of a 5-story building ~ This uses more land. ~ أرض أكتر.
+-A building next to a public park ~ The park is not on the project site. ~ مش في موقعك.
+-A building on a greenfield ~ Site type does not reduce the footprint. ~ مش بيقلل الـ footprint.
+? M/A A building needs 60,000 sq ft of floor area. How much land is saved if it has 6 equal floors instead of 3?
++10,000 sq ft ~ 60,000/3 = 20,000 and 60,000/6 = 10,000. ~ 20,000 - 10,000.
+-20,000 sq ft ~ This is the footprint with 3 floors. ~ دي المساحة بـ 3 أدوار.
+-30,000 sq ft ~ This is half the floor area, not land saved. ~ مش أرض.
+-0 sq ft ~ The footprint changes with the number of floors. ~ بتتغير.
+? M/R Light-colored pervious paving helps with which TWO goals?
++Heat island reduction and stormwater management ~ Light color reflects sun and pervious paving absorbs rain. ~ الفاتح للحر والـ pervious للمطر.
+-Regional materials and construction waste reduction ~ These depend on the source, not the color. ~ حسب المصدر.
+-Bird safety and night sky ~ These depend on glass and light. ~ زجاج وإضاءة.
+-Indoor air quality and acoustics ~ Paving is outside. ~ بره المبنى.

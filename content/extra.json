@@ -1,0 +1,504 @@
+{
+ "phrases": [
+  [
+   "Which is the BEST …?",
+   "More than one answer can be partly right. Choose the strongest one.",
+   "ممكن أكتر من إجابة فيها صح، اختار الأقوى."
+  ],
+  [
+   "Which is the MOST likely …?",
+   "Choose the normal, probable result, not a rare one.",
+   "اختار النتيجة المتوقعة مش النادرة."
+  ],
+  [
+   "What should the team do FIRST?",
+   "Think about order. A correct action can be wrong because it comes later.",
+   "ركز في الترتيب: الفعل ممكن يكون صح بس مش الأول."
+  ],
+  [
+   "What is the PRIMARY purpose …?",
+   "Choose the main reason, not a side benefit.",
+   "الهدف الأساسي مش الفايدة الجانبية."
+  ],
+  [
+   "Which is NOT …?",
+   "Three options are true. You need the false one.",
+   "تلاتة صح، عايزين الغلط."
+  ],
+  [
+   "All of the following EXCEPT …",
+   "Same as NOT. Find the odd one.",
+   "زي NOT، دوّر على المختلف."
+  ],
+  [
+   "at a minimum / at least",
+   "The smallest number that is accepted.",
+   "أقل رقم مقبول."
+  ],
+  [
+   "no more than / at most",
+   "The largest number that is accepted.",
+   "أكبر رقم مقبول."
+  ],
+  [
+   "whichever is greater",
+   "Calculate both numbers and take the larger one.",
+   "احسب الاتنين وخد الأكبر."
+  ],
+  [
+   "within walking distance",
+   "Measured on the real walking path.",
+   "بتتقاس على طريق المشي الفعلي."
+  ],
+  [
+   "in lieu of",
+   "In place of; instead of.",
+   "بدلاً من."
+  ],
+  [
+   "with respect to",
+   "About; related to.",
+   "بخصوص."
+  ],
+  [
+   "is responsible for",
+   "It is this person's or group's job.",
+   "مسؤول عن."
+  ],
+  [
+   "is intended to",
+   "The purpose is to …",
+   "الهدف منه إنه …"
+  ],
+  [
+   "prior to",
+   "Before.",
+   "قبل."
+  ],
+  [
+   "upon completion",
+   "When it is finished.",
+   "عند الانتهاء."
+  ],
+  [
+   "as a result of",
+   "Because of.",
+   "نتيجة لـ."
+  ],
+  [
+   "meets the requirement",
+   "It is enough; it passes.",
+   "محقق المطلوب."
+  ],
+  [
+   "in addition to",
+   "Also; plus.",
+   "بالإضافة إلى."
+  ],
+  [
+   "is applicable to",
+   "The rule is for this case.",
+   "بينطبق على."
+  ],
+  [
+   "pursue a credit",
+   "Try to earn it.",
+   "يحاول ياخد الـ credit."
+  ],
+  [
+   "contribute to a credit",
+   "Helps with a credit, but may not be enough alone.",
+   "بيساعد بس ممكن مايكفيش لوحده."
+  ],
+  [
+   "The team wants to …",
+   "This sentence shows the goal. The answer must match it.",
+   "الجملة دي فيها الهدف، والإجابة لازم تخدمه."
+  ],
+  [
+   "According to …",
+   "Use this source or rule, not your opinion.",
+   "استخدم المرجع مش رأيك."
+  ]
+ ],
+ "pairs": [
+  [
+   "Certification",
+   "Accreditation",
+   "For projects",
+   "For people",
+   "الشهادة للمشروع، والـ accreditation للشخص."
+  ],
+  [
+   "Prerequisite",
+   "Credit",
+   "Mandatory, no points",
+   "Optional, gives points",
+   "إجباري من غير نقط، واختياري بنقط."
+  ],
+  [
+   "USGBC",
+   "GBCI",
+   "Develops LEED and education",
+   "Certifies projects and manages credentials",
+   "USGBC بيكتب، GBCI بيراجع."
+  ],
+  [
+   "CIR",
+   "LEED Interpretation",
+   "For one project, no precedent",
+   "Published, precedent for future projects",
+   "CIR لمشروع واحد، LI للكل."
+  ],
+  [
+   "OPR",
+   "BOD",
+   "What the owner needs",
+   "How the design answers",
+   "المالك عايز إيه، والتصميم هيعمل إيه."
+  ],
+  [
+   "Tenant guidelines",
+   "Green lease",
+   "Information and advice",
+   "A signed agreement with duties",
+   "إرشادات مقابل التزام."
+  ],
+  [
+   "Operational carbon",
+   "Embodied carbon",
+   "From using the building",
+   "From materials and construction",
+   "تشغيل مقابل مواد."
+  ],
+  [
+   "Life-cycle cost analysis",
+   "Life-cycle assessment",
+   "Compares money over time",
+   "Compares environmental impact",
+   "فلوس مقابل أثر بيئي."
+  ],
+  [
+   "Greenfield",
+   "Brownfield",
+   "Never developed",
+   "Contaminated or possibly contaminated",
+   "بكر مقابل ملوث."
+  ],
+  [
+   "Building footprint",
+   "Development footprint",
+   "Building perimeter only",
+   "All changed land, with parking and landscape",
+   "المبنى بس مقابل كل الأرض المتغيرة."
+  ],
+  [
+   "Property boundary",
+   "LEED boundary",
+   "The whole owned site",
+   "The part submitted for LEED",
+   "الأرض كلها مقابل الجزء المتقدم."
+  ],
+  [
+   "LTc1",
+   "SSc1",
+   "Choose land that is not sensitive",
+   "Preserve and restore habitat on site",
+   "اختيار المكان مقابل تحسين الموقع."
+  ],
+  [
+   "LTc3",
+   "LTc4",
+   "What is near the site",
+   "How the project reduces driving",
+   "قرب الخدمات مقابل تقليل السواقة."
+  ],
+  [
+   "EVSE",
+   "EV-ready",
+   "Charger installed",
+   "Electrical capacity only",
+   "شاحن متركب مقابل كهربا جاهزة."
+  ],
+  [
+   "Short-term storage",
+   "Long-term storage",
+   "Visitors",
+   "Employees and residents",
+   "زوار مقابل موظفين وسكان."
+  ],
+  [
+   "Erosion",
+   "Sedimentation",
+   "Soil leaves its place",
+   "Soil arrives in water",
+   "التربة ماشية مقابل التربة وصلت المية."
+  ],
+  [
+   "Native",
+   "Invasive",
+   "From the region, helpful",
+   "Spreads and harms",
+   "محلي مفيد مقابل ضار."
+  ],
+  [
+   "Preserve",
+   "Restore",
+   "Keep natural land as it is",
+   "Repair damaged land",
+   "حافظ مقابل صلّح."
+  ],
+  [
+   "Runoff",
+   "Infiltration",
+   "Water flows over the surface",
+   "Water enters the soil",
+   "جري المية مقابل دخولها التربة."
+  ],
+  [
+   "Albedo",
+   "SRI",
+   "Reflection only, 0 to 1",
+   "Reflection plus heat release, larger numbers",
+   "انعكاس بس مقابل انعكاس + تخلص من الحرارة."
+  ],
+  [
+   "Uplight",
+   "Light trespass",
+   "Light goes to the sky",
+   "Light goes to the neighbors",
+   "للسما مقابل للجيران."
+  ],
+  [
+   "SSc1",
+   "SSc2",
+   "Outdoor space for nature",
+   "Outdoor space for people",
+   "للطبيعة مقابل للناس."
+  ],
+  [
+   "SSp1",
+   "SSc1",
+   "Limits harm in construction (required)",
+   "Improves habitat (optional)",
+   "منع ضرر مقابل تحسين."
+  ],
+  [
+   "IPp1",
+   "SSc4",
+   "Studies the hazards",
+   "Designs the site for them",
+   "دراسة المخاطر مقابل الحل."
+  ]
+ ],
+ "discrepancies": [
+  [
+   "L1",
+   "CIR fee",
+   "The slide shows $220.",
+   "The official fee page shows $250 per credit.",
+   "FEE"
+  ],
+  [
+   "L1",
+   "CIR use by other projects",
+   "The slide can suggest that a CIR is a general answer.",
+   "A CIR is for one project and does not set a precedent. A LEED Interpretation does.",
+   "GD"
+  ],
+  [
+   "L1",
+   "Member registration fee",
+   "About $1,200 for USGBC members.",
+   "The official fee page showed $1,350 for members and $1,700 for others when checked. Fees change, so check before you pay.",
+   "FEE"
+  ],
+  [
+   "L1",
+   "First LEED version",
+   "LEED launched in 1998.",
+   "1998 was the version 1.0 pilot. The wider public launch came in 2000. The question bank says \"pilot\".",
+   "MV"
+  ],
+  [
+   "L1",
+   "LEED Fellow",
+   "Older wording of the experience rule.",
+   "The current page asks for eight years as LEED AP and exceptional LEED-related impact over ten years.",
+   "FH"
+  ],
+  [
+   "L1",
+   "Minimum size",
+   "Only 1,000 sq ft is shown.",
+   "BD+C and O+M: 1,000 sq ft (93 m²). ID+C: 250 sq ft (22 m²).",
+   "MPR"
+  ],
+  [
+   "L1",
+   "Rating systems in v5",
+   "The slide lists many systems.",
+   "LEED v5 registration was open for BD+C, ID+C and O+M when checked. Others use earlier versions or are still coming.",
+   "SEL"
+  ],
+  [
+   "L1",
+   "\"Choose two\" sample question",
+   "The lecture has a sample question with two correct answers.",
+   "The September 2026 handbook says each question has one correct option, so this app uses single-answer questions only.",
+   "HB"
+  ],
+  [
+   "L2",
+   "IPc1 participants",
+   "Charette with a diverse team.",
+   "Officially the charette needs the owner or a representative and at least four key perspectives.",
+   "RS"
+  ],
+  [
+   "L2",
+   "IPp1 hazards",
+   "Study natural hazards.",
+   "The official text asks to identify at least two priority hazards.",
+   "RS"
+  ],
+  [
+   "L2",
+   "Green Lease Leaders period",
+   "A three-year program.",
+   "Not verified in the official documents that could be opened. Treat as unconfirmed.",
+   "—"
+  ],
+  [
+   "L3",
+   "LTc1 Option 2",
+   "\"Protect 40% of the greenfield area\".",
+   "This text was not found in LTc1 in the February 2025, November 2025 or July 2026 editions. The 40% greenfield rule is in SSc1. In LTc1, 40% is for slopes of 15-25%.",
+   "RS"
+  ],
+  [
+   "L3",
+   "LTc1 water buffers",
+   "No distances are shown.",
+   "100 feet (30 m) from water bodies and 50 feet (15 m) from wetlands.",
+   "RS"
+  ],
+  [
+   "L3",
+   "LTc3 entrance",
+   "Distance from the main entrance.",
+   "The official text uses any functional entry.",
+   "RS"
+  ],
+  [
+   "L3",
+   "LTc4 parking",
+   "Only \"at least 30%\" is shown.",
+   "30% = 1 point, 60% = 2 points, 100% = 3 points, from base ratios.",
+   "RS"
+  ],
+  [
+   "L3",
+   "Practice question on parking",
+   "Answer: provide the minimum required by local code.",
+   "This is older LEED logic. LEED v5 rewards reductions from base ratios or a parking fee.",
+   "RS"
+  ],
+  [
+   "L4",
+   "SSc2 grass and pond slope",
+   "Turf grass does not count; pond slope 1:4.",
+   "These two rules were not found in the current LEED v5 text. The bank does not test them as facts.",
+   "RS"
+  ],
+  [
+   "L4",
+   "SSc3 wording",
+   "Reduce runoff by at least 80%.",
+   "The official rule is to retain runoff from the 80th percentile of rainfall events. It is not 80% of the water.",
+   "RS"
+  ],
+  [
+   "L4",
+   "SSc3 rainfall data",
+   "A 30-year minimum period is stated.",
+   "This was not found in the requirement text. Treat as unconfirmed.",
+   "—"
+  ],
+  [
+   "L4",
+   "SSc6 luminance",
+   "Luminance is linked with all lights.",
+   "Luminance limits are for internally illuminated signs. Uplight and trespass use luminaire ratings.",
+   "RS"
+  ]
+ ],
+ "missing": [
+  [
+   "LEED Process",
+   "The 40/60 rule, review phases, addenda rule, consensus development, research resources and benefits are thin or missing in Lecture 1. The app adds short lessons and questions from official pages (marked \"beyond the lecture\" when there is no matching slide)."
+  ],
+  [
+   "Water Efficiency (10 questions)",
+   "Not in your four lectures. Indoor and outdoor water, metering, cooling towers, reuse."
+  ],
+  [
+   "Energy and Atmosphere (15 questions)",
+   "Not in your four lectures. Loads, efficiency, renewables, metering, refrigerants, commissioning."
+  ],
+  [
+   "Materials and Resources (11 questions)",
+   "Not in your four lectures. Life-cycle impact, embodied carbon, product declarations, waste."
+  ],
+  [
+   "Indoor Environmental Quality (11 questions)",
+   "Not in your four lectures. Air quality, lighting, sound, thermal comfort."
+  ]
+ ],
+ "sources": {
+  "HB": [
+   "LEED Green Associate Candidate Handbook (September 2026)",
+   "https://usgbc.gitbook.io/leed-candidate-handbooks/leed-green-associate-candidate-handbook"
+  ],
+  "RS": [
+   "LEED v5 BD+C Rating System (July 2026)",
+   "https://www.usgbc.org/sites/default/files/2026-07/LEED%20v5%20BD+C%20Rating%20System_July%202026.pdf"
+  ],
+  "MPR": [
+   "LEED Minimum Program Requirements",
+   "https://www.usgbc.org/leed-tools/minimum-program-requirements"
+  ],
+  "GD": [
+   "Guide to LEED Certification: Commercial",
+   "https://www.usgbc.org/tools/leed-certification/commercial"
+  ],
+  "FEE": [
+   "LEED certification fees",
+   "https://www.usgbc.org/tools/leed-certification/fees"
+  ],
+  "GA": [
+   "LEED Green Associate credential page",
+   "https://www.usgbc.org/credentials/leed-green-associate"
+  ],
+  "AP": [
+   "LEED AP with specialty credential page",
+   "https://www.usgbc.org/credentials/leed-ap"
+  ],
+  "SEL": [
+   "LEED rating system selection guidance",
+   "https://www.usgbc.org/leed-tools/rating-system-selection-guidance"
+  ],
+  "V5": [
+   "LEED v5 page",
+   "https://www.usgbc.org/leed/v5"
+  ],
+  "MV": [
+   "USGBC mission and history page",
+   "https://www.usgbc.org/about/mission-vision"
+  ],
+  "FH": [
+   "LEED Fellow handbook (USGBC candidate handbooks)",
+   "https://usgbc.gitbook.io/leed-candidate-handbooks"
+  ]
+ }
+}

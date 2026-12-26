@@ -1,0 +1,98 @@
+USGBC | USGBC | the non-profit that develops the LEED rating systems, reference guides and education. It does not run project reviews or credential exams. | المنظمة غير الربحية اللي بتطوّر نظام LEED والـ reference guides والتعليم، لكن مش هي اللي بتراجع المشاريع أو تدير الامتحانات.
+GBCI | GBCI | the third-party body that reviews projects, awards certification and manages professional credentials. It does not write the LEED rating systems. | الجهة المستقلة (third party) اللي بتراجع المشاريع وتمنح الـ certification وتدير الـ credentials، لكن مش هي اللي بتكتب نظام LEED.
+ARC | Arc | the online platform used to register, document, submit and track a project. It is a tool, not a decision-making organization. | المنصة الأونلاين اللي بنسجّل عليها المشروع ونرفع المستندات. دي أداة، مش جهة بتاخد قرارات.
+EPA | EPA | a U.S. government agency. LEED refers to some of its standards, but it does not develop or administer LEED. | هيئة حكومية أمريكية. LEED بيستخدم بعض معاييرها، لكنها مش بتدير LEED.
+PROM | Prometric | the company that only delivers the exam (test centers and online proctoring). It does not certify buildings or set LEED rules. | الشركة اللي بتقدّم الامتحان بس (مراكز أو أونلاين)، ومالهاش علاقة باعتماد المباني.
+ASHRAE | ASHRAE | an engineering society that publishes technical standards. LEED refers to them, but ASHRAE does not run LEED. | جمعية هندسية بتصدر معايير فنية. LEED بيرجع لها، لكنها مش بتدير LEED.
+PREREQ | Prerequisite | a mandatory requirement inside the rating system. It earns no points, but missing one blocks certification. | شرط إجباري جوه الـ rating system. مابيديش نقط، ولو نقص واحد المشروع مش هياخد certification.
+CREDIT | Credit | an optional strategy that a team chooses in order to earn points. | استراتيجية اختيارية الفريق بيختارها عشان يكسب نقط.
+MPR | Minimum Program Requirement | an eligibility rule checked for every project: permanent location, reasonable boundary, minimum size. | شرط أهلية لأي مشروع: مكان ثابت، حدود منطقية، وحد أدنى للمساحة.
+CIR | Project Credit Interpretation Ruling (CIR) | technical guidance from GBCI for one specific project. It does not set a precedent for others. | رد فني من GBCI لمشروع واحد بس، ومش بيتطبق على مشاريع تانية.
+LI | LEED Interpretation | a published, precedent-setting answer administered by USGBC. It applies to projects registered in the future. | إجابة رسمية منشورة من USGBC وبتعمل سابقة (precedent) لكل المشاريع اللي هتسجّل بعد كده.
+ADD | LEED addenda | published corrections and updates to the rating systems and reference guides. | تحديثات وتصحيحات رسمية منشورة على الـ rating systems والـ reference guides.
+SCORE | LEED scorecard | a planning checklist that shows which credits and level the team targets. It is not proof of compliance. | checklist للتخطيط: الفريق ناوي على أنهي credits وأنهي مستوى. مش إثبات إن المتطلبات اتحققت.
+APPEAL | Supplemental (appeal) review | an optional paid review after the final review, used to reconsider denied credits. | مراجعة اختيارية بفلوس بعد الـ final review عشان نعيد النظر في credits اترفضت.
+PRECERT | Precertification | an optional early review of intended strategies for BD+C, useful for marketing. It is not final certification. | مراجعة مبكرة اختيارية للاستراتيجيات المخطط لها (BD+C)، مفيدة للتسويق، ومش شهادة نهائية.
+BDC | LEED BD+C | the rating system for new construction, major renovation, and core and shell buildings. | نظام المباني الجديدة، التجديدات الكبيرة، والـ core and shell.
+IDC | LEED ID+C | the rating system for interior fit-out projects with no exterior shell or site work. | نظام تشطيب المساحات الداخلية من غير شغل في الواجهة أو الموقع.
+OM | LEED O+M | the rating system for existing buildings that are operating, focused on performance. | نظام المباني القائمة اللي شغّالة فعلاً، وبيركّز على الأداء.
+ND | LEED for Neighborhood Development | the rating system for whole neighborhoods, not for a single building. | نظام الأحياء والمناطق، مش مبنى واحد.
+HOMES | LEED for Homes | the rating system for residential dwelling projects. | نظام المشاريع السكنية.
+CITIES | LEED for Cities and Communities | the rating system for entire cities or parts of a city. | نظام المدن أو أجزاء من المدينة.
+ZERO | LEED Zero | a program that recognizes net zero performance, such as carbon or energy. | برنامج بيكرّم مشاريع الـ net zero زي الكربون أو الطاقة.
+GA | LEED Green Associate | the entry credential, showing basic green building knowledge. | أول credential، بتثبت معرفة أساسية بالمباني الخضراء.
+AP | LEED AP with specialty | the advanced credential in one rating system. It requires the LEED Green Associate first. | الـ credential المتقدمة في تخصص واحد، ولازم قبلها LEED Green Associate.
+FELLOW | LEED Fellow | the highest recognition, for very experienced LEED APs. | أعلى تكريم، لأصحاب الخبرة الطويلة من الـ LEED AP.
+CERT | Certified | the first level, 40 to 49 points. | أول مستوى: من 40 لـ 49 نقطة.
+SILVER | Silver | the second level, 50 to 59 points. | المستوى التاني: من 50 لـ 59 نقطة.
+GOLD | Gold | the third level, 60 to 79 points. | المستوى التالت: من 60 لـ 79 نقطة.
+PLAT | Platinum | the highest level. It needs at least 80 points and, in LEED v5, extra decarbonization requirements. | أعلى مستوى: 80 نقطة على الأقل، وفي LEED v5 فيه شروط decarbonization إضافية.
+IP | Integrative Process, Planning and Assessments | the category about early collaboration and early assessments. | فئة التعاون المبكر والتقييمات المبكرة.
+LT | Location and Transportation | the category about where the project is and how people travel to it. | فئة مكان المشروع والناس بتوصل له إزاي.
+SS | Sustainable Sites | the category about the land around the building: habitat, rainwater, heat, light. | فئة الأرض حوالين المبنى: الـ habitat ومية المطر والحرارة والإضاءة.
+WE | Water Efficiency | the category about reducing and measuring water use. | فئة تقليل وقياس استهلاك المية.
+EA | Energy and Atmosphere | the category about energy use, renewable energy and refrigerants. | فئة الطاقة والطاقة المتجددة والـ refrigerants.
+MR | Materials and Resources | the category about materials, embodied carbon and waste. | فئة المواد والـ embodied carbon والمخلفات.
+EQ | Indoor Environmental Quality | the category about air, light, sound and comfort inside the building. | فئة جودة الهوا والإضاءة والصوت والراحة جوه المبنى.
+PR | Project Priorities | the category for extra priority strategies and for having a LEED AP on the team. | فئة الأولويات الإضافية ووجود LEED AP في الفريق.
+DECARB | Decarbonization | the impact area about cutting carbon emissions from energy, materials, refrigerants and transport. | الـ impact area الخاصة بتقليل انبعاثات الكربون من الطاقة والمواد والـ refrigerants والنقل.
+QOL | Quality of life | the impact area about health, resilience, equity and community well-being. | الـ impact area الخاصة بالصحة والـ resilience والعدالة وراحة المجتمع.
+ECO | Ecological conservation and restoration | the impact area about protecting and repairing nature and ecosystems. | الـ impact area الخاصة بحماية الطبيعة وإصلاحها.
+IPp1 | Climate Resilience Assessment | the prerequisite that studies natural and climate hazards at the site. | الـ prerequisite اللي بتدرس المخاطر الطبيعية والمناخية في الموقع.
+IPp2 | Human Impact Assessment | the prerequisite that studies the community, workforce and social context. | الـ prerequisite اللي بتدرس المجتمع والناس والظروف الاجتماعية.
+IPp3 | Carbon Assessment | the prerequisite about a 25-year projection of the project's carbon emissions. | الـ prerequisite الخاصة بتوقّع انبعاثات الكربون للمشروع لمدة 25 سنة.
+IPp4 | Tenant Guidelines | the Core and Shell prerequisite that shares sustainable features and advice with tenants. | الـ prerequisite الخاصة بـ Core and Shell: كتيّب إرشادات للـ tenants.
+IPc1 | Integrative Design Process | the 1-point credit for an integrated team, a design charette and LEED goal setting. | credit بنقطة واحدة: integrated team و design charette وتحديد أهداف LEED.
+IPc2 | Green Leases | the Core and Shell credit (up to 6 points) that puts sustainability terms in the rental agreement. | credit لـ Core and Shell (لحد 6 نقط) بيحط شروط الاستدامة في عقد الإيجار.
+LTc1 | Sensitive Land Protection | the 1-point credit about not developing sensitive land. | credit بنقطة: ماتبنيش على أرض حساسة.
+LTc2 | Equitable Development | the credit about priority sites, local jobs, affordable housing and worker training. | credit عن المواقع ذات الأولوية والوظايف المحلية والسكن الميسّر وتدريب العمال.
+LTc3 | Compact and Connected Development | the credit about surrounding density, transit access and walkable uses. | credit عن الكثافة حوالين الموقع والقرب من الـ transit والمشي للخدمات.
+LTc4 | Transportation Demand Management | the credit about reducing car trips through parking and active travel measures. | credit عن تقليل مشاوير العربيات عن طريق الـ parking وتسهيلات العجل.
+LTc5 | Electric Vehicles | the credit about installing EV chargers or EV-ready spaces. | credit عن تركيب شواحن EV أو تجهيز أماكن EV-ready.
+SSp1 | Minimize Site Disturbance | the prerequisite that needs a site assessment and an erosion and sedimentation control plan. | الـ prerequisite اللي محتاجة site assessment وخطة erosion and sedimentation control.
+SSc1 | Biodiverse Habitat | the credit about preserving greenfield, restoring disturbed land and bird-friendly glass. | credit عن حماية الـ greenfield وإصلاح الأرض المتضررة والزجاج الآمن للطيور.
+SSc2 | Accessible Outdoor Space | the 1-point credit about usable, accessible outdoor areas for people. | credit بنقطة عن مساحات خارجية سهل الوصول ليها ويستخدمها الناس.
+SSc3 | Rainwater Management | the credit about retaining runoff on site with LID and GI. | credit عن الاحتفاظ بمية المطر في الموقع باستخدام LID و GI.
+SSc4 | Enhanced Resilient Site Design | the 2-point credit about designing the site for at least two priority hazards. | credit بنقطتين عن تصميم الموقع لمواجهة خطرين على الأقل.
+SSc5 | Heat Island Reduction | the credit about reflective, shaded and vegetated surfaces and covered parking. | credit عن الأسطح العاكسة والضل والزرع والـ parking المغطى.
+SSc6 | Light Pollution Reduction | the 1-point credit about uplight, light trespass and illuminated signs. | credit بنقطة عن الـ uplight والـ light trespass واليفط المضيئة.
+WEp2 | Minimum Water Efficiency | a Water Efficiency prerequisite about using less water. | prerequisite في فئة المية عن تقليل الاستهلاك.
+EAc1 | Electrification | an Energy credit about using electricity in place of burning fuel on site. | credit في فئة الطاقة: نستخدم كهربا بدل حرق وقود في الموقع.
+EAc4 | Renewable Energy | an Energy credit about supplying the project with renewable energy. | credit في فئة الطاقة عن استخدام طاقة متجددة.
+EAc3 | Enhanced Energy Efficiency | an Energy credit about using much less energy than the baseline. | credit في فئة الطاقة عن استهلاك أقل بكتير من الـ baseline.
+EAc6 | Grid Interactive | an Energy credit about shifting or reducing demand to help the electric grid. | credit عن إدارة الأحمال عشان نساعد شبكة الكهربا.
+EAc5 | Enhanced Commissioning | an Energy credit about deeper checking that systems work as designed. | credit عن التأكد بشكل أعمق إن الأنظمة شغالة زي التصميم.
+MRc2 | Reduce Embodied Carbon | a Materials credit about lowering the carbon from making and transporting materials. | credit في فئة المواد عن تقليل الكربون الناتج من تصنيع ونقل المواد.
+MRc3 | Low-Emitting Materials | a Materials credit about products that release fewer harmful chemicals indoors. | credit عن مواد بتطلّع مواد كيميائية ضارة أقل جوه المبنى.
+MRp2 | Quantify and Assess Embodied Carbon | the Materials prerequisite that calculates carbon from materials. | الـ prerequisite اللي بتحسب الكربون بتاع المواد.
+EAp1 | Operational Carbon Projection and Decarbonization Plan | the Energy prerequisite that projects carbon from operating the building. | الـ prerequisite اللي بتتوقع الكربون الناتج من تشغيل المبنى.
+EAp5 | Fundamental Refrigerant Management | the Energy prerequisite about refrigerants and their emissions. | الـ prerequisite الخاصة بالـ refrigerants وانبعاثاتها.
+EQp1 | Construction Management | an indoor quality prerequisite about protecting air quality during construction. | prerequisite عن حماية جودة الهوا أثناء التنفيذ.
+WEp1 | Water Metering and Reporting | a Water Efficiency prerequisite about measuring water use. | prerequisite عن قياس استهلاك المية.
+FARM | Prime farmland | sensitive land that is valuable for growing food. | أرض حساسة لأنها ممتازة للزراعة.
+FLOOD | Floodplain | sensitive land with a 1% or greater chance of flooding in any year. | أرض حساسة احتمال إنها تغرق في أي سنة 1% أو أكتر.
+WET | Wetland | sensitive land that is saturated with water; LEED also protects a 50-foot (15 m) buffer around it. | أرض مشبّعة بالمية، و LEED بيحمي كمان 50 قدم (15 متر) حواليها.
+BROWN | Brownfield | a previously used site with real or possible contamination. Redeveloping it is encouraged. | موقع مستخدم قبل كده وفيه تلوث. LEED بيشجّع إعادة تطويره.
+GREENF | Greenfield | land that was never developed, graded or disturbed. LEED tries to protect it. | أرض عمرها ما اتبنى عليها ولا اتغيّرت. LEED بيحاول يحميها.
+PREV | Previously developed site | land already changed by buildings, paving or grading; the preferred place to build. | أرض اتغيّرت قبل كده بمباني أو رصف. دي المكان المفضل للبناء.
+INFILL | Infill site | a site mostly surrounded by land that is already developed. | موقع معظم اللي حواليه أرض مبنية قبل كده.
+BFOOT | Building footprint | only the perimeter of the building on the ground, without landscape or parking. | محيط المبنى على الأرض بس، من غير landscape ولا parking.
+DFOOT | Development footprint | all land changed by the project: building, paving, parking, landscape. | كل الأرض اللي المشروع غيّرها: مبنى ورصف و parking و landscape.
+PBOUND | Property boundary | the total legally owned site. | حدود الأرض كلها المملوكة قانونياً.
+LBOUND | LEED project boundary | the portion of the site submitted for LEED certification. | الجزء من الموقع اللي متقدم لشهادة LEED.
+EROS | Erosion | the wearing away or loosening of the earth's surface. | تآكل أو تفكك سطح الأرض.
+SEDI | Sedimentation | soil particles being carried into and settling in water bodies. | انتقال حبيبات التربة وترسّبها في المسطحات المائية.
+RUNOFF | Stormwater runoff | rainwater that flows over surfaces and does not soak into the ground. | مية المطر اللي بتجري على الأسطح ومابتتشربش في الأرض.
+ALB | Albedo (solar reflectance) | reflectivity only, on a scale of 0 to 1. | انعكاس ضوء الشمس بس، من 0 لـ 1.
+SRI | Solar reflectance index (SRI) | reflectivity plus the ability to release heat. | الانعكاس + القدرة على التخلص من الحرارة.
+UHI | Heat island effect | developed areas being hotter than nearby undeveloped areas. | المناطق المبنية بتبقى أسخن من المناطق الطبيعية اللي جنبها.
+LID | Low impact development (LID) | site strategies such as rain gardens, bioswales and permeable paving that act like nature. | استراتيجيات زي rain gardens و bioswales و permeable paving بتقلّد الطبيعة.
+UPL | Uplight | light that goes up to the sky. | إضاءة طالعة لفوق ناحية السما.
+TRES | Light trespass | unwanted light that crosses the project's lighting boundary. | إضاءة غير مرغوبة بتعدّي حدود المشروع للجيران.
+GLARE | Glare | very bright light that makes it hard to see. | إضاءة قوية بتزغلل العين.
+EVSE | EVSE (installed chargers) | real charging equipment that works on day one. | شواحن متركبة وشغالة فعلاً من أول يوم.
+EVR | EV-ready space | a space with circuit, panel capacity and wiring, but no charger yet. | مكان فيه دايرة كهربا وأسلاك جاهزة لكن لسه من غير شاحن.
+VMT | Vehicle miles traveled (VMT) | a measure of how far people travel by vehicle. | مقياس المسافة اللي الناس بتقطعها بالعربيات.
+CHAR | Design charette | an intensive early workshop with different stakeholders. | ورشة عمل مبكرة ومكثفة بيحضرها أطراف مختلفة.
+OPR | Owner's project requirements (OPR) | the owner's written goals and expectations for the project. | أهداف وتوقعات المالك المكتوبة للمشروع.
+BOD | Basis of design (BOD) | the design team's written explanation of how the design meets the owner's requirements. | شرح فريق التصميم المكتوب: التصميم هيحقق طلبات المالك إزاي.

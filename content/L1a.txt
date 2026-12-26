@@ -1,0 +1,392 @@
+#what|What LEED is|2,3|MV,V5|LEED basics
+E LEED means Leadership in Energy and Environmental Design. It is a green building rating system developed by USGBC. It was first launched in 1998 (version 1.0 pilot) and it covers many building types, both new buildings and renovations. A project earns points and receives a certification level.
+A الـ LEED اختصار Leadership in Energy and Environmental Design. ده rating system للمباني الخضراء عمله USGBC، وأول نسخة كانت 1998 (نسخة تجريبية 1.0). بينفع للمباني الجديدة والتجديدات، والمشروع بيجمع نقط وياخد مستوى certification.
+R Ask: is the question about the system (LEED), the organization that writes it (USGBC), or the one that checks it (GBCI)? || اسأل نفسك: السؤال عن النظام نفسه (LEED) ولا اللي كتبه (USGBC) ولا اللي بيراجع (GBCI)؟
+T LEED rates buildings and spaces. It does not certify products, and it does not certify people; people earn credentials. || الـ LEED بيقيّم مباني ومساحات، مش منتجات ولا أشخاص. الأشخاص بياخدوا credentials.
+M L-E-E-D: Leadership, Energy, Environmental, Design. There is no "Efficiency" in the name. || مفيش كلمة Efficiency في الاسم.
+X A new office tower in Cairo can register for LEED, collect points and be certified Gold. || برج مكاتب جديد في القاهرة ممكن يسجّل في LEED ويجمع نقط وياخد Gold.
+K rating system, certification, green building
+? E/R What does the acronym LEED stand for?
++Leadership in Energy and Environmental Design ~ This is the official full name of the rating system. ~ ده الاسم الرسمي الكامل.
+-Leadership in Environmental and Efficient Development ~ It changes "Energy" and "Design", so it only sounds similar. ~ غيّر كلمتي Energy و Design، شكله قريب بس غلط.
+-Leading Energy Efficiency and Environmental Design ~ The word "Efficiency" is not in the LEED name. ~ كلمة Efficiency مش موجودة في الاسم.
+-Low-Energy and Environmental Development ~ LEED covers much more than low energy use, and this is not its name. ~ LEED أوسع من تقليل الطاقة، وده مش اسمه.
+? E/R Which statement BEST describes LEED?
++A rating system that evaluates the sustainability of buildings ~ LEED scores how sustainable a building is and gives it a level. ~ LEED بيقيّم استدامة المبنى ويديله مستوى.
+-A law that requires new buildings to save energy ~ LEED is voluntary in itself. Some governments ask for it, but it is not a law. ~ LEED اختياري في الأصل ومش قانون.
+-A label that certifies green building products ~ LEED certifies projects, not products. ~ LEED بيعتمد مشاريع مش منتجات.
+-A license that allows architects to practice green design ~ LEED is not a professional license. ~ LEED مش رخصة مزاولة مهنة.
+? M/A A supplier tells an architect, "Our carpet is LEED certified, so your project will get points." What is the BEST response?
++Products cannot be LEED certified, but they may help a project meet a credit ~ Only projects are certified. A product can contribute to a credit requirement. ~ المشاريع بس اللي بتتعتمد، والمنتج ممكن يساعد في credit.
+-The claim is correct, as long as the supplier is a registered USGBC member ~ Membership does not make a product LEED certified. ~ عضوية USGBC مابتخليش المنتج معتمد LEED.
+-The claim is correct, because GBCI tests carpets before a project uses them ~ GBCI reviews projects. It does not test carpets. ~ GBCI بيراجع مشاريع، مش بيختبر سجاد.
+-Products are certified only under LEED ID+C ~ ID+C certifies interior projects, not the products inside them. ~ ID+C بيعتمد مشاريع داخلية مش المنتجات.
+? M/A An owner plans a major renovation of an old hotel and says, "LEED is only for new buildings." Which reply is correct?
++LEED covers renovations as well as new construction ~ The lecture says LEED covers all building types, new build and refurbishment. BD+C includes major renovation. ~ LEED بيغطي الجديد والتجديدات، و BD+C فيه major renovation.
+-LEED covers renovations only if the hotel was certified before ~ No earlier certification is needed. ~ مش شرط يكون المبنى واخد شهادة قبل كده.
+-LEED covers renovations only for historic buildings ~ Historic status is not an eligibility rule. ~ مش شرط يكون مبنى تاريخي.
+-LEED covers existing buildings only through a LEED Interpretation ~ An interpretation answers technical questions; it is not a path for renovations. ~ الـ Interpretation بترد على أسئلة فنية، مش طريق للتجديدات.
+? M/R USGBC launched LEED version 1.0 as a pilot program in which year?
++1998 ~ LEED 1.0 began pilot testing in 1998. The wider public launch of LEED for New Construction followed in 2000. ~ LEED 1.0 بدأ تجريبي سنة 1998، وبعدها الإطلاق العام سنة 2000.
+-1993 ~ 1993 is the year USGBC was formed. ~ 1993 سنة تأسيس USGBC.
+-2008 ~ 2008 is linked with the launch of GBCI. ~ 2008 سنة إنشاء GBCI.
+-2015 ~ This is long after LEED started. ~ بعد بداية LEED بسنين كتير.
+
+#accvcert|Accreditation versus certification|4|GD,GA|Credentials
+E Accreditation is for people: LEED Green Associate, LEED AP with specialty, LEED Fellow. Certification is for projects: Certified, Silver, Gold, Platinum. The exam often mixes the two words on purpose.
+A الـ accreditation للأشخاص (Green Associate / AP / Fellow). الـ certification للمشاريع (Certified / Silver / Gold / Platinum). الامتحان بيلخبط الكلمتين قصد.
+R Look at the subject of the sentence: a person earns a credential; a building earns a certification level. || شوف الفاعل: لو شخص يبقى credential، ولو مبنى يبقى certification level.
+T "She is LEED certified" is wrong. A person holds a credential. || "هي LEED certified" غلط. الشخص معاه credential.
+M People = Accreditation. Projects = Certification. || الناس Accreditation، المباني Certification.
+X Mona is a LEED Green Associate; her office building is LEED Gold. || منى LEED Green Associate، ومبنى مكتبها LEED Gold.
+K accreditation, certification, credential
+? E/R Which pair of terms is used correctly in LEED?
++Accreditation for professionals; certification for projects ~ People earn accreditation and projects earn certification. ~ الناس accreditation والمشاريع certification.
+-Certification for professionals; accreditation for projects ~ The two terms are reversed. ~ معكوسين.
+-Accreditation for products; certification for professionals ~ Products are not accredited, and people are not certified. ~ المنتجات مش بتاخد accreditation.
+-Certification for both professionals and projects ~ LEED uses a separate term for people. ~ LEED بيستخدم كلمة تانية للأشخاص.
+? M/A A résumé says, "I became LEED certified Silver in 2024." What is wrong with this statement?
++Certification levels apply to buildings, not to people ~ Silver is a project level. A person would list a credential such as LEED Green Associate. ~ Silver مستوى للمباني، والشخص بيكتب credential.
+-Silver can only be earned by LEED Fellows ~ Fellows do not receive project levels. ~ الـ Fellow مابياخدش مستوى زي المباني.
+-A person must earn Certified before Silver ~ People do not move through these levels at all. ~ الأشخاص أصلاً مش بيعدّوا على المستويات دي.
+-The year of the credential may not be published ~ There is no such rule; the problem is the wrong term. ~ مفيش قاعدة كده، المشكلة في المصطلح.
+? E/A Which of the following can earn LEED Gold?
++A renovated university library ~ It is a building project, so it can be certified. ~ ده مشروع مبنى فينفع ياخد شهادة.
+-A mechanical engineer with 10 years of experience ~ An engineer can earn a credential, not a level. ~ المهندس بياخد credential مش مستوى.
+-A low-emitting paint ~ Products do not earn levels. ~ المنتجات مابتاخدش مستوى.
+-An architecture company ~ A company can be a USGBC member, but it does not earn Gold itself. ~ الشركة ممكن تبقى عضو، لكن مش بتاخد Gold.
+? M/N A team has two goals: show clients that its staff understand green building, and show that its new office is a green building. Which combination meets both goals?
++Staff earn credentials and the office earns certification ~ Each goal needs a different recognition: people and project. ~ الموظفين credentials والمكتب certification.
+-Staff earn certification and the office earns accreditation ~ The words are reversed. ~ الكلمتين معكوسين.
+-The company joins USGBC and both goals are met ~ Membership proves neither staff knowledge nor building performance. ~ العضوية مش بتثبت أي هدف من الاتنين.
+-The office earns Platinum, which also accredits the staff ~ A building's level gives no credential to people. ~ مستوى المبنى مابيديش credential للناس.
+
+#ga|LEED Green Associate|6|HB,GA|Credentials
+E The LEED Green Associate shows basic knowledge of green building and LEED. No earlier credential or project experience is required. To maintain it, earn 15 continuing education (CE) hours every 2 years.
+A الـ LEED Green Associate بتثبت معرفة أساسية. مفيش شرط خبرة أو credential قبلها. عشان تحافظ عليها: 15 ساعة CE كل سنتين.
+R Match the credential with its hours and its entry rule before reading the options. || قبل ما تقرا الاختيارات افتكر: كل credential ليها كام ساعة وإيه شرطها.
+T 15 hours is for the Green Associate and 30 hours is for the AP. The period is the same: 2 years. || 15 ساعة للـ GA و 30 للـ AP، والمدة واحدة: سنتين.
+M GA = 15, AP = 30 (double). || الـ AP ضعف الـ GA.
+X You pass in January 2027, so you need 15 CE hours by January 2029. || نجحت في يناير 2027، محتاج 15 ساعة قبل يناير 2029.
+K continuing education, maintain, credential
+? E/R How many continuing education hours must a LEED Green Associate earn in each two-year period?
++15 ~ The Green Associate needs 15 CE hours every two years. ~ 15 ساعة كل سنتين.
+-10 ~ This is less than the required number. ~ أقل من المطلوب.
+-30 ~ 30 hours is the requirement for a LEED AP with specialty. ~ 30 دي للـ LEED AP.
+-45 ~ This adds the two requirements together, which is not the rule. ~ ده جمع الاتنين على بعض وده مش مظبوط.
+? E/R Which requirement must a candidate meet before taking the LEED Green Associate exam?
++No LEED project experience or earlier credential is required ~ GBCI recommends exposure to green building, but does not require experience. ~ GBCI بينصح بمعرفة سابقة لكن مش شرط.
+-At least two years of documented work on a LEED-registered project ~ Experience is useful but not required for this exam. ~ الخبرة مفيدة بس مش شرط.
+-A degree in architecture or engineering ~ The credential is open to people from any field. ~ مفتوح لأي تخصص.
+-Membership in USGBC ~ Members pay a lower fee, but membership is not required. ~ الأعضاء بيدفعوا أقل بس العضوية مش شرط.
+? M/A Omar passed the LEED Green Associate exam 18 months ago and has 9 CE hours. What must he do to maintain the credential on time?
++Earn 6 more CE hours in the next 6 months ~ 15 minus 9 is 6 hours, and 24 minus 18 is 6 months. ~ 15-9=6 ساعات، و 24-18=6 شهور.
+-Earn 21 more CE hours in the next 6 months ~ This uses the LEED AP total of 30 hours. ~ ده محسوب على 30 ساعة بتاعة الـ AP.
+-Earn 6 more CE hours in the next 18 months ~ The hours are right, but only 6 months remain. ~ الساعات صح بس الباقي 6 شهور بس.
+-Nothing, because 9 hours is enough for the first period ~ The first period also needs 15 hours. ~ أول فترة برضه محتاجة 15.
+? M/A A marketing manager with no technical background wants a credential that shows basic knowledge of LEED. Which is the MOST appropriate first step?
++@GA ~ It is the entry credential and needs no technical experience. ~ دي أول خطوة ومش محتاجة خبرة فنية.
+-@AP
+-@FELLOW
+-LEED Certified ~ This is a level for projects, not a credential for people. ~ ده مستوى للمشاريع مش للأشخاص.
+? D/A A LEED Green Associate passes a LEED AP with specialty exam before the first credential expires. What happens to the maintenance requirement?
++The person now follows the LEED AP requirement of 30 hours every two years ~ Passing the AP exam replaces the GA maintenance route with the AP requirement. ~ لما ينجح في الـ AP بيمشي على شرط الـ AP: 30 ساعة كل سنتين.
+-The person must complete 45 hours, 15 plus 30, in every two-year period ~ The two requirements are not added together. ~ الشرطين مابيتجمعوش.
+-The person needs no further continuing education ~ Every LEED professional must maintain the credential. ~ أي LEED professional لازم يحافظ على الـ credential.
+-The person keeps the 15-hour requirement for life ~ 15 hours belongs only to the Green Associate. ~ 15 ساعة للـ GA بس.
+
+#ap|LEED AP with specialty|7|AP|Credentials
+E A LEED AP has advanced knowledge and a specialty: BD+C, O+M, ND, ID+C or Homes. The person must hold the LEED Green Associate, or pass both exams together. Maintenance is 30 CE hours every 2 years.
+A الـ LEED AP معرفة متقدمة وتخصص: BD+C أو O+M أو ND أو ID+C أو Homes. لازم LEED Green Associate الأول (أو تمتحن الاتنين مع بعض). المحافظة عليها 30 ساعة كل سنتين.
+R Match the person's daily work with the specialty: building new, operating, interiors, neighborhoods, homes. || طابق شغل الشخص اليومي مع التخصص.
+T The specialty follows the type of work, not the size of the project. || التخصص حسب نوع الشغل مش حجم المشروع.
+M BD+C = build, ID+C = inside, O+M = operate, ND = neighborhood. || BD+C بناء، ID+C داخلي، O+M تشغيل، ND حي.
+X A facility manager improving an existing mall fits LEED AP O+M. || مدير تشغيل مول قائم يناسبه LEED AP O+M.
+K specialty, advanced, O+M, ID+C
+? E/R What must a person hold, or earn at the same time, to become a LEED AP with specialty?
++@GA ~ The Green Associate credential is required, and a combined exam is available. ~ لازم GA، وممكن الامتحانين مع بعض.
+-@FELLOW
+-A certified LEED project ~ Project experience is recommended, not required. ~ الخبرة منصوح بيها مش شرط.
+-A government building license ~ LEED does not require a professional license. ~ LEED مش بيطلب رخصة.
+? M/A A facility manager improves energy performance and cleaning practices in buildings that are already occupied. Which specialty BEST fits this work?
++LEED AP O+M ~ Operations and Maintenance is for existing, operating buildings. ~ O+M للمباني القائمة اللي شغالة.
+-LEED AP BD+C ~ This is for design and construction of new buildings and major renovations. ~ ده للتصميم والبناء والتجديد الكبير.
+-LEED AP ID+C ~ This is for interior fit-out projects. ~ ده لتشطيب المساحات الداخلية.
+-LEED AP ND ~ This is for neighborhood planning. ~ ده لتخطيط الأحياء.
+? M/A An interior designer fits out tenant offices but never works on the building structure or facade. Which specialty is MOST suitable?
++LEED AP ID+C ~ Interior Design and Construction covers tenant spaces. ~ ID+C لتشطيب مساحات المستأجرين.
+-LEED AP BD+C ~ It focuses on whole buildings. ~ بيركز على المبنى كله.
+-LEED AP O+M ~ It focuses on running existing buildings. ~ بيركز على تشغيل المباني القائمة.
+-LEED AP Homes ~ It focuses on residential projects. ~ بيركز على المشاريع السكنية.
+? M/R How many continuing education hours must a LEED AP with specialty earn every two years?
++30 ~ A LEED AP needs double the Green Associate hours. ~ ضعف الـ Green Associate.
+-15 ~ 15 hours is for the Green Associate. ~ 15 للـ GA.
+-20 ~ This is not a LEED requirement. ~ الرقم ده مش موجود.
+-60 ~ This would be four years of LEED AP hours. ~ ده عدد ساعات أربع سنين.
+? D/N Two professionals compare credentials. Sara has 12 CE hours after two years. Ali has 28 CE hours after two years. Sara is a Green Associate and Ali is a LEED AP. Who met the requirement?
++Neither of them ~ Sara needs 15 and Ali needs 30, so both are short. ~ سارة محتاجة 15 وعلي محتاج 30، والاتنين ناقصين.
+-Ali only ~ 28 is more than 15, but Ali's requirement is 30. ~ 28 أكبر من 15 بس المطلوب من علي 30.
+-Sara only ~ 12 is less than 15. ~ 12 أقل من 15.
+-Both of them ~ Neither total reaches its own requirement. ~ ولا واحد وصل للرقم بتاعه.
+
+#fellow|LEED Fellow|8|FH|Credentials
+E LEED Fellow is the highest recognition. A Fellow is a mentor and leader. The lecture lists at least 10 years of green building experience and holding a LEED AP for 8 years. The current official handbook describes ten years of exceptional LEED-related impact.
+A الـ LEED Fellow أعلى تكريم. المحاضرة بتقول: 10 سنين خبرة على الأقل في المباني الخضراء و LEED AP لمدة 8 سنين. الـ handbook الحالي بيقول 10 سنين تأثير مميز متعلق بـ LEED.
+R Remember two numbers: 10 for experience and 8 for holding the AP. || رقمين: 10 خبرة و 8 سنين AP.
+T Do not swap the numbers: 10 = experience, 8 = LEED AP. || ماتعكسش: 10 خبرة و 8 AP.
+M Fellow: 10 working, 8 as AP. || 10 شغل، 8 AP.
+X An engineer who has been a LEED AP since 2016 and has led LEED projects for 12 years could be nominated. || مهندس AP من 2016 وشغال على LEED من 12 سنة ممكن يترشح.
+K Fellow, mentor, experience
+? M/R For how many years must a person have held a LEED AP credential to be eligible for LEED Fellow?
++At least 8 years ~ The AP must be held for 8 years, together with 10 years of experience. ~ 8 سنين AP مع 10 سنين خبرة.
+-At least 2 years ~ Two years is the maintenance cycle for credentials. ~ سنتين دي مدة تجديد الـ credential.
+-At least 5 years ~ This is less than the requirement. ~ أقل من المطلوب.
+-At least 10 years ~ 10 years refers to experience, not to holding the AP. ~ 10 سنين دي للخبرة.
+? M/A A candidate has 12 years of green building experience and has been a LEED AP for 5 years. Why is this person not yet eligible for LEED Fellow?
++The LEED AP credential has not been held long enough ~ Experience is enough, but 5 years is less than the 8 years required. ~ الخبرة كفاية لكن 5 سنين AP أقل من 8.
+-The person needs 15 years of experience ~ The lecture requires at least 10 years. ~ المطلوب 10 سنين بس.
+-The person must first certify a Platinum project ~ This is not a listed requirement. ~ مش شرط مكتوب.
+-The person must return to LEED Green Associate status ~ Fellow comes after the AP, not after going back. ~ مفيش رجوع للـ GA.
+? E/R Which role is MOST closely linked with a LEED Fellow?
++Mentor and ambassador for sustainable practice ~ The lecture describes Fellows as mentors, thought leaders and ambassadors. ~ المحاضرة وصفتهم بـ mentors و ambassadors.
+-Reviewer of LEED certification applications ~ GBCI performs project reviews. ~ المراجعة شغل GBCI.
+-Beginner who is learning basic LEED concepts ~ That describes a Green Associate. ~ ده أقرب للـ Green Associate.
+-Administrator of the Arc platform ~ This is not a Fellow's role. ~ ده مش دور الـ Fellow.
+
+#exam|Exam format and registration|10,11|HB|Exam format
+E The exam has 100 multiple-choice questions in 2 hours. The score runs from 125 to 200 and 170 is needed to pass. Register with USGBC/GBCI, receive an eligibility ID, then schedule with Prometric. The September 2026 handbook says each question has only one correct option.
+A الامتحان 100 سؤال اختيار من متعدد في ساعتين. الدرجة من 125 لـ 200 والنجاح من 170. تسجّل عند USGBC/GBCI، تاخد eligibility ID، وبعدها تحجز الميعاد عند Prometric. وحسب handbook سبتمبر 2026 كل سؤال ليه إجابة صح واحدة بس.
+R Separate three steps: prepare, register (USGBC), schedule (Prometric). || افصل بين: مذاكرة، تسجيل (USGBC)، حجز الميعاد (Prometric).
+T 170 out of 200 is a scaled score. It does not mean 85% of the questions. || 170 من 200 درجة scaled، مش معناها 85% من الأسئلة.
+M 100 questions, 120 minutes, 170 points. || 100 سؤال، 120 دقيقة، 170 درجة.
+X 120 minutes for 100 questions gives about 72 seconds per question. || حوالي 72 ثانية لكل سؤال.
+K passing score, schedule, register
+? E/R What score is required to pass the LEED Green Associate exam?
++170 ~ The scale ends at 200 and 170 is the passing score. ~ النجاح من 170.
+-125 ~ 125 is the lowest possible score. ~ 125 أقل درجة ممكنة.
+-150 ~ This is below the passing score. ~ أقل من درجة النجاح.
+-200 ~ 200 is the highest possible score. ~ 200 أعلى درجة.
+? E/A After registering for the exam and receiving an exam ID, what should the candidate do next?
++Schedule a date and time with Prometric ~ Prometric delivers the exam, so the appointment is made there. ~ Prometric هي اللي بتقدّم الامتحان فالحجز عندها.
+-Register the exam on the Arc platform ~ Arc is for projects, not exams. ~ Arc للمشاريع مش الامتحانات.
+-Wait for USGBC to choose the date ~ The candidate chooses the date. ~ انت اللي بتختار الميعاد.
+-Submit a CIR to confirm the topics ~ A CIR is a technical question about a project. ~ الـ CIR سؤال فني عن مشروع.
+? M/N A candidate answers 60 questions in 80 minutes of the LEED Green Associate exam. What is the average time left for each remaining question?
++1 minute ~ 120 minus 80 leaves 40 minutes for 40 questions. ~ فاضل 40 دقيقة لـ 40 سؤال.
+-40 seconds ~ This is too low; 40 minutes divided by 40 questions is 60 seconds. ~ الحسبة 40 دقيقة على 40 سؤال = دقيقة.
+-1 minute 20 seconds ~ This was the speed for the first 60 questions. ~ دي سرعة أول 60 سؤال.
+-2 minutes ~ There are not 80 minutes left. ~ مفيش 80 دقيقة فاضلة.
+? D/A During the exam a candidate is unsure about a question. According to the candidate handbook, which action is BEST?
++Choose an answer, flag the question and return to it later ~ Candidates can change answers, skip and flag. Every question should be answered. ~ تقدر تغيّر وتسيب وتعمل flag، والمهم ماتسيبش سؤال فاضي.
+-Leave it blank, because unscored questions are marked ~ Candidates are not told which questions are unscored. ~ محدش بيقولك أنهي سؤال مش محسوب.
+-Ask the proctor to explain the wording ~ The proctor cannot help with exam content. ~ المراقب مايقدرش يشرح السؤال.
+-Pause the timer to think ~ Testing time is not suspended. ~ الوقت مابيقفش.
+
+#levels|Certification levels|13|GD|Certification levels
+E The scorecard has 100 base points plus 10 bonus points, 110 in total. Certified 40-49, Silver 50-59, Gold 60-79, Platinum 80 and above.
+A الإجمالي 100 نقطة أساسية + 10 bonus = 110. Certified من 40 لـ 49، Silver من 50 لـ 59، Gold من 60 لـ 79، Platinum من 80 وطالع.
+R First check that all prerequisites are met, then place the points in the right range. || الأول تأكد إن كل الـ prerequisites متحققة، وبعدها حط النقط في المدى الصح.
+T Gold has the widest range, 20 points. 79 is still Gold. || الـ Gold أوسع مدى (20 نقطة)، و 79 لسه Gold.
+M 40 - 50 - 60 - 80. The jump is at the end. || 40، 50، 60، وبعدين نطّة لـ 80.
+X A project with 58 points needs 2 more points for Gold. || مشروع معاه 58 نقطة محتاج نقطتين عشان Gold.
+K points, level, threshold
+? E/R What is the minimum number of points required for LEED Gold?
++60 ~ Gold covers 60 to 79 points. ~ Gold من 60 لـ 79.
+-50 ~ 50 points is the start of Silver. ~ 50 بداية Silver.
+-70 ~ 70 is inside the Gold range but it is not the minimum. ~ 70 جوه Gold بس مش الحد الأدنى.
+-80 ~ 80 points is the start of Platinum. ~ 80 بداية Platinum.
+? E/A A project met all prerequisites and earned 49 points. Which level will it receive?
++@CERT ~ 49 is the last point value in the Certified range. ~ 49 آخر رقم في Certified.
+-@SILVER
+-@GOLD
+-No certification ~ The minimum is 40 points, so 49 is enough. ~ الحد الأدنى 40، يعني 49 كفاية.
+? M/A A team has 52 confirmed points and wants LEED Gold. What is the MINIMUM number of extra points needed?
++8 ~ 60 minus 52 is 8. ~ 60-52=8.
+-7 ~ 59 points is still Silver. ~ 59 لسه Silver.
+-18 ~ This reaches 70, which is more than needed. ~ ده يوصل 70 وده أكتر من المطلوب.
+-28 ~ This reaches 80, the Platinum minimum. ~ ده يوصل 80 وده Platinum.
+? D/N A project earned 72 points, but the review shows that one prerequisite was not met. What level can it receive now?
++No level, until this is met ~ All prerequisites are mandatory. Points cannot replace them. ~ كل الـ prerequisites إجبارية والنقط مابتعوضهاش.
+-@GOLD ~ 72 points is in the Gold range, but only if every prerequisite is met. ~ 72 نقطة Gold بس لو كل الـ prerequisites متحققة.
+-@SILVER ~ Levels are not reduced for a missing prerequisite; certification is refused. ~ مفيش تنزيل مستوى، الشهادة بتترفض.
+-@CERT ~ A missing prerequisite blocks every level. ~ الـ prerequisite الناقصة بتمنع كل المستويات.
+? M/R How many total points are possible on a LEED v5 BD+C scorecard, including bonus points?
++110 ~ 100 base points plus 10 bonus points. ~ 100 + 10.
+-100 ~ This leaves out the 10 bonus points. ~ ناقص الـ 10 bonus.
+-120 ~ There are 10 bonus points, not 20. ~ الـ bonus عشرة مش عشرين.
+-80 ~ 80 is the Platinum minimum, not the total. ~ 80 بداية Platinum.
+? M/N Two buildings met all prerequisites. Building A has 61 points and Building B has 78 points. Which statement is correct?
++Both buildings are Gold ~ Gold covers 60 to 79, so both are inside it. ~ الاتنين جوه 60-79.
+-Building A is Silver and Building B is Gold ~ Silver ends at 59. ~ Silver آخره 59.
+-Building A is Gold and Building B is Platinum ~ Platinum starts at 80. ~ Platinum من 80.
+-Building B gets a higher Gold grade ~ LEED has no grades inside one level. ~ مفيش درجات جوه المستوى الواحد.
+
+#plat|Platinum requirements in LEED v5|14|RS|Certification levels
+E In LEED v5, Platinum needs three things: all prerequisites, at least 80 points, and extra decarbonization results. For New Construction: 5 points in Electrification, 8 points in Enhanced Energy Efficiency, 100% renewable energy for site energy, and a 20% reduction in embodied carbon. For Core and Shell: 4 and 5 points for the first two.
+A الـ Platinum في v5 محتاج 3 حاجات: كل الـ prerequisites، 80 نقطة على الأقل، وشروط decarbonization: Electrification 5 نقط، Enhanced Energy Efficiency 8 نقط، طاقة متجددة 100%، وتقليل embodied carbon بنسبة 20%. وفي Core and Shell أول اتنين 4 و 5 نقط.
+R Do not stop at 80 points. Check the four decarbonization items one by one. || ماتقفش عند 80 نقطة. راجع الأربع شروط واحد واحد.
+T A project with 85 points can still be Gold if a decarbonization item is missing. || مشروع 85 نقطة ممكن يفضل Gold لو ناقصه شرط decarbonization.
+M 5 - 8 - 100 - 20 (electric, efficient, renewable, embodied). || 5 كهربا، 8 كفاءة، 100 متجددة، 20 embodied.
+X An all-electric tower with full renewable energy still needs a 20% embodied carbon cut to be Platinum. || برج كله كهربا وطاقته متجددة لازم كمان يقلل embodied carbon بـ 20%.
+K Platinum, decarbonization, renewable energy, embodied carbon
+? M/R In LEED v5, what is required for Platinum in addition to all prerequisites and at least 80 points?
++Specific decarbonization achievements ~ Platinum now requires results in electrification, efficiency, renewable energy and embodied carbon. ~ لازم نتايج محددة في الـ decarbonization.
+-A letter of support from the local government ~ This is not part of LEED certification. ~ ده مش جزء من LEED.
+-A LEED Fellow on the project team ~ No Fellow is required. A LEED AP can earn one point. ~ مش مطلوب Fellow.
+-Previous certification at Gold level ~ A project may go directly to Platinum. ~ المشروع ممكن ياخد Platinum على طول.
+? V/N A New Construction project met every prerequisite and has 83 points. It has 5 points in Electrification, 8 points in Enhanced Energy Efficiency and 100% renewable energy, but only a 12% embodied carbon reduction. What is the MOST likely result?
++Gold, because the embodied carbon requirement for Platinum is not met ~ Platinum needs a 20% reduction; 12% is not enough. ~ محتاج 20% و 12% مش كفاية.
+-Platinum, because the project has more than 80 points ~ Points alone are no longer enough in v5. ~ النقط لوحدها مش كفاية في v5.
+-Platinum, because three of four decarbonization items are met ~ All four are required. ~ لازم الأربعة كلهم.
+-No certification, because a decarbonization item is missing ~ These items block only Platinum, not lower levels. ~ الشروط دي بتمنع Platinum بس.
+? D/R What renewable energy level is required for a New Construction project to reach LEED v5 Platinum?
++100% of site energy use ~ The requirement is 100% of site energy from any mix of renewable tiers. ~ 100% من طاقة الموقع.
+-20% of site energy use ~ 20% is the embodied carbon reduction. ~ 20% دي للـ embodied carbon.
+-50% of site energy use ~ This is only half the requirement. ~ ده نص المطلوب.
+-80% of site energy use ~ 80 is the minimum number of points, not a percentage. ~ 80 ده عدد النقط مش نسبة.
+? V/A A Core and Shell team wants Platinum. How many points does it need in Enhanced Energy Efficiency?
++5 ~ Core and Shell needs 5 points; New Construction needs 8. ~ الـ Core and Shell محتاج 5، والـ New Construction محتاج 8.
+-4 ~ 4 points is the Core and Shell requirement for Electrification. ~ 4 دي للـ Electrification.
+-8 ~ 8 points is the New Construction requirement. ~ 8 للـ New Construction.
+-10 ~ 10 is the maximum available for New Construction. ~ 10 دي أقصى نقط متاحة.
+? D/N An owner asks why LEED v5 Platinum is harder to reach than a simple 80-point total. Which explanation is BEST?
++It makes sure the highest level also shows real carbon reduction ~ Without this rule a project could reach 80 points with weak decarbonization. ~ من غير الشرط ده ممكن مشروع يوصل 80 نقطة وهو ضعيف في الكربون.
+-It limits the number of projects that can be certified each year ~ LEED has no yearly limit. ~ مفيش حد سنوي.
+-It allows strong projects to skip some of the prerequisites ~ Prerequisites are always required. ~ الـ prerequisites دايماً مطلوبة.
+-It replaces points with a pass-or-fail exam ~ The point system still exists. ~ نظام النقط لسه موجود.
+
+#cats|LEED credit categories|16,23|HB,RS|LEED categories
+E LEED v5 lists eight categories in the lecture: Integrative Process (IP), Location and Transportation (LT), Sustainable Sites (SS), Water Efficiency (WE), Energy and Atmosphere (EA), Materials and Resources (MR), Indoor Environmental Quality (EQ) and Project Priorities (PR). Each one groups prerequisites and credits with similar goals.
+A فيه 8 فئات: IP و LT و SS و WE و EA و MR و EQ و PR. كل فئة بتجمع prerequisites و credits ليهم هدف قريب.
+R Ask what the strategy touches: location, land, water, energy, materials, or indoor comfort. || اسأل: الاستراتيجية بتلمس إيه؟ المكان، الأرض، المية، الطاقة، المواد، ولا الراحة جوه؟
+T LT is about where the site is. SS is about what you do on the site. || الـ LT فين الموقع، والـ SS هتعمل إيه في الموقع.
+M LT = where, SS = what you do with the land. || LT المكان، SS الأرض نفسها.
+X Being near a metro station is LT. A rain garden is SS. || القرب من المترو LT، والـ rain garden SS.
+K category, goals
+? E/A A team installs a rain garden and plants native trees around the building. Which LEED category does this mainly support?
++@SS ~ Both strategies manage the land around the building. ~ الاتنين بيتعاملوا مع الأرض حوالين المبنى.
+-@LT
+-@MR
+-@EQ
+? E/A Choosing a site next to an existing metro station mainly supports which category?
++@LT ~ Access to public transit depends on the project location. ~ القرب من المواصلات حاجة تخص المكان.
+-@SS
+-@EA
+-@PR
+? M/R In LEED v5 BD+C: New Construction, which category offers the MOST points?
++@EA ~ Energy and Atmosphere offers 33 points, the highest on the scorecard. ~ EA فيها 33 نقطة، الأعلى.
+-@LT ~ Location and Transportation offers 15 points. ~ LT فيها 15 نقطة.
+-@MR ~ Materials and Resources offers 18 points. ~ MR فيها 18 نقطة.
+-@EQ ~ Indoor Environmental Quality offers 13 points. ~ EQ فيها 13 نقطة.
+? M/A A tenant complains about poor air, strong glare and noise inside an office. Which category addresses these problems MOST directly?
++@EQ ~ Air, light and sound inside the building belong to indoor quality. ~ الهوا والإضاءة والصوت جوه المبنى يخصوا EQ.
+-@SS
+-@EA
+-@WE
+? M/R Which LEED v5 category rewards having a LEED AP on the project team?
++@PR ~ The LEED AP credit (1 point) is in Project Priorities. ~ credit الـ LEED AP بنقطة موجود في PR.
+-@IP ~ This category rewards the integrative process, not the credential. ~ دي بتكافئ العملية التكاملية مش الـ credential.
+-@LT
+-@EQ
+? M/R Which category has no prerequisites in the LEED v5 BD+C scorecard shown in the lecture?
++@LT ~ The lecture states "No prerequisites" for Location and Transportation. ~ المحاضرة كاتبة إن LT مالهاش prerequisites.
+-@SS ~ Sustainable Sites has one prerequisite, Minimize Site Disturbance. ~ SS فيها SSp1.
+-@WE ~ Water Efficiency has two prerequisites. ~ WE فيها اتنين.
+-@IP ~ Integrative Process has three for New Construction. ~ IP فيها تلاتة.
+
+#impact|LEED v5 impact areas|L2:16,L2:17|V5,RS|LEED categories
+E LEED v5 is built around three impact areas: decarbonization, quality of life, and ecological conservation and restoration. Every prerequisite and credit connects to one or more of them.
+A الـ LEED v5 مبني على 3 impact areas: decarbonization، quality of life، و ecological conservation and restoration. كل prerequisite أو credit مرتبط بواحدة أو أكتر.
+R Translate the strategy: less carbon, better life for people, or better nature? || ترجم الاستراتيجية: كربون أقل؟ حياة أحسن للناس؟ طبيعة أحسن؟
+T An impact area is not a category. Categories group credits; impact areas describe the result. || الـ impact area مش category. الفئة بتجمع credits والـ impact area بتوصف النتيجة.
+M Carbon, People, Nature. || كربون، ناس، طبيعة.
+X Solar panels = decarbonization. Better air = quality of life. Native plants = ecology. || ألواح شمسية = كربون، هوا نضيف = ناس، نباتات محلية = طبيعة.
+K impact area, decarbonization, quality of life, restoration
+? E/R Which of the following is one of the three LEED v5 impact areas?
++@QOL ~ It stands beside decarbonization and ecological conservation and restoration. ~ واحدة من التلاتة.
+-Cost reduction ~ Lower cost is a benefit of green building, not an impact area. ~ توفير الفلوس ميزة مش impact area.
+-@WE ~ This is a credit category, not an impact area. ~ دي category مش impact area.
+-Building safety code compliance ~ LEED does not use building codes as an impact area. ~ الأكواد مش impact area.
+? E/A A project replaces gas boilers with electric heat pumps powered by renewable energy. Which impact area does this support MOST directly?
++@DECARB ~ Removing on-site combustion cuts carbon emissions. ~ شيلنا حرق الوقود فقلّت الانبعاثات.
+-@ECO
+-@QOL
+-Regional priority ~ This is not one of the three LEED v5 impact areas. ~ مش من التلاتة.
+? M/A A team adds operable windows, better air filtration and quiet rest areas for staff. Which impact area is the main focus?
++@QOL ~ These choices improve health and comfort for people. ~ الحاجات دي لصحة وراحة الناس.
+-@DECARB
+-@ECO
+-Economic growth ~ This is not a LEED v5 impact area. ~ مش impact area.
+? D/N Which design move supports all three LEED v5 impact areas at the same time?
++Shading a parking lot with new native trees ~ It lowers cooling energy, protects people from heat and creates habitat. ~ بيقلل طاقة التبريد، ويحمي الناس من الحر، ويعمل habitat.
+-Replacing diesel generators with batteries in the basement ~ This mainly supports decarbonization. ~ ده decarbonization أساساً.
+-Adding a prayer and quiet room for staff ~ This mainly supports quality of life. ~ ده quality of life أساساً.
+-Removing invasive plants from a fenced, closed area ~ This mainly supports ecology. ~ ده طبيعة أساساً.
+? M/N How do impact areas differ from credit categories in LEED v5?
++Impact areas describe the results LEED aims for; categories organize the credits ~ One credit sits in one category but can support several impact areas. ~ الـ credit في فئة واحدة بس ممكن يخدم أكتر من impact area.
+-Impact areas give points to projects; categories give the final certification levels ~ Credits give points, and total points give the level. ~ الـ credits هي اللي بتدي نقط.
+-Impact areas apply only to existing buildings; categories apply to new ones ~ They apply across LEED v5. ~ بتنطبق على كل v5.
+-There is no difference between them ~ They are two separate ways to describe LEED. ~ دول حاجتين مختلفتين.
+
+#usgbc|USGBC|17,18|MV|Organizations
+E USGBC (U.S. Green Building Council) is a membership-based non-profit formed in 1993. It develops LEED rating systems, reference guides and education programs, and it promotes green building.
+A الـ USGBC منظمة غير ربحية قايمة على العضوية، اتأسست 1993. بتطوّر الـ rating systems والـ reference guides والتعليم وبتروّج للمباني الخضراء.
+R Verb test: develop, educate, promote = USGBC. || الأفعال: develop / educate / promote يبقى USGBC.
+T USGBC is not a government agency, even though the name starts with "U.S.". || مش جهة حكومية رغم إن اسمها بيبدأ بـ U.S.
+M USGBC writes the rules. || USGBC بيكتب القواعد.
+X When LEED v5 was released, USGBC published the new rating system. || لما نزل LEED v5، الـ USGBC هو اللي نشره.
+K non-profit, membership, develop
+? E/R Which organization develops the LEED rating systems?
++@USGBC ~ USGBC writes and updates the rating systems. ~ USGBC بيكتب ويحدّث الأنظمة.
+-@GBCI
+-@PROM
+-@EPA
+? E/R What type of organization is USGBC?
++A membership-based non-profit organization ~ Its members come from every part of the building industry. ~ أعضاؤها من كل قطاعات البناء.
+-A federal government agency ~ USGBC is independent of the government. ~ مش تابعة للحكومة.
+-A for-profit building certification company ~ It is a non-profit, and GBCI performs certification. ~ غير ربحية، والاعتماد شغل GBCI.
+-An international trade union ~ It does not represent workers in labor matters. ~ مش نقابة عمال.
+? M/A A university wants official LEED study courses and reference guides for its students. Which organization creates them?
++@USGBC ~ Education programs and reference guides sit under USGBC. ~ التعليم والـ reference guides تبع USGBC.
+-@GBCI
+-@ARC
+-@PROM
+? M/R USGBC was formed in 1993. Which statement about its purpose is MOST accurate?
++To promote buildings that are environmentally responsible, profitable and healthy ~ This is the purpose given in the lecture. ~ ده الهدف المكتوب في المحاضرة.
+-To enforce building codes and energy laws for new projects in the United States ~ Local authorities enforce codes. ~ الأكواد بتطبّقها السلطات المحلية.
+-To sell sustainable construction materials ~ USGBC does not sell materials. ~ USGBC مابيبيعش مواد.
+-To license the architects and engineers who design green buildings ~ Licenses come from professional boards. ~ التراخيص من الهيئات المهنية.
+
+#gbci|GBCI|19,20|GD,HB|Organizations
+E GBCI (Green Business Certification Inc.) was established in 2008. It is the independent third party that reviews LEED projects and administers certification and professional credentials.
+A الـ GBCI اتأسست 2008. هي الطرف التالت المستقل اللي بيراجع مشاريع LEED ويدير الـ certification والـ credentials.
+R Verb test: administer, review, verify, certify, credential = GBCI. || الأفعال: administer / review / verify / certify يبقى GBCI.
+T If the question says "develops", it is USGBC. If it says "administers", it is GBCI. || develops يبقى USGBC، و administers يبقى GBCI.
+M C in GBCI = Certification. || حرف C في GBCI = Certification.
+X A reviewer at GBCI checks your erosion plan and marks the prerequisite as awarded or pending. || مراجع من GBCI بيشوف الخطة ويقول awarded أو pending.
+K third party, administer, verify
+? E/R Which organization administers LEED project certification and professional credentials?
++@GBCI ~ "Administers" is the key word; this is GBCI's role. ~ كلمة administers بتدل على GBCI.
+-@USGBC
+-@ARC
+-@ASHRAE
+? M/A After a project team submits its final documents, who performs the technical review?
++@GBCI ~ GBCI reviews applications and responds with the results. ~ GBCI هي اللي بتراجع وترد.
+-@USGBC
+-A LEED AP chosen by the owner ~ A team member cannot review the team's own project; review is third-party. ~ لازم طرف مستقل.
+-The local building authority ~ It checks building codes, not LEED compliance. ~ دي بتراجع الكود مش LEED.
+? D/N Why is it important that certification is handled by GBCI and not by the organization that writes LEED?
++It keeps verification independent from rule-making ~ Third-party review makes the result more credible. ~ مراجعة طرف مستقل بتخلي النتيجة موثوقة.
+-It allows GBCI to change credit requirements for each project ~ GBCI applies the requirements; it does not rewrite them. ~ GBCI بتطبق المتطلبات مابتغيّرهاش.
+-It removes the need for project documentation ~ Teams must still document compliance. ~ لسه لازم مستندات.
+-It makes certification free for members ~ Certification has fees for members too. ~ فيه رسوم حتى للأعضاء.
+? M/A A project team disagrees with a denied credit and wants another review. Which organization will handle the request?
++@GBCI ~ Reviews and appeals are part of certification, so GBCI handles them. ~ المراجعات والـ appeals جزء من الاعتماد.
+-@USGBC
+-@EPA
+-@PROM
+? D/N Which list contains ONLY responsibilities of GBCI?
++Reviewing projects, awarding certification, managing credentials ~ All three are administration tasks. ~ التلاتة مهام إدارة واعتماد.
+-Writing rating systems, awarding certification, managing credentials ~ Writing rating systems is USGBC's task. ~ كتابة النظام شغل USGBC.
+-Reviewing projects, publishing reference guides, managing credentials ~ Reference guides come from USGBC. ~ الـ reference guides من USGBC.
+-Educating members, promoting LEED, reviewing projects ~ Education and promotion are USGBC tasks. ~ التعليم والترويج شغل USGBC.

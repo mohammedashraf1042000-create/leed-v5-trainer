@@ -1,0 +1,235 @@
+## LEED and process
+rating system | نظام تقييم | a set of rules that gives points and levels to projects | LEED is a green building rating system.
+certification | شهادة / اعتماد للمشروع | official approval of a project | The project received Gold certification.
+accreditation | اعتماد مهني للشخص | official recognition of a person's knowledge | Accreditation is for people, not buildings.
+credential | شهادة مهنية | proof of professional knowledge | LEED Green Associate is a credential.
+prerequisite | متطلب إجباري | something you must do; it gives no points | SSp1 is a prerequisite for every BD+C project.
+credit | بند اختياري بنقط | an optional item that gives points | The team chose the Rainwater Management credit.
+requirement | متطلب | something that must be done | The requirement is a 30% parking reduction.
+intent | الهدف / الغرض | the purpose of a credit | The intent of SSc6 is to protect the night sky.
+eligible | مؤهل | allowed to take part because the rules are met | A moving building is not eligible for LEED.
+eligibility | الأهلية | the state of being allowed to take part | MPRs decide the eligibility of a project.
+registration | التسجيل | giving project information and paying to start | Registration should happen early.
+submittal | تقديم المستندات | documents sent for review | The submittal includes forms and calculations.
+submit | يقدّم | to send documents officially | The team submits the application to GBCI.
+review | مراجعة | a careful check | GBCI completes the preliminary review.
+preliminary | مبدئي | first, before the final one | The preliminary review shows pending credits.
+pending | معلّق | waiting for more information | Two credits are pending.
+anticipated | متوقع (مش نهائي) | expected but not final | A design credit can be marked as anticipated.
+award | يمنح | to give officially | GBCI awards the credit after review.
+deny | يرفض | to refuse | The credit was denied in the final review.
+appeal | تظلّم / إعادة نظر | a request to review a decision again | The team sent an appeal for one credit.
+supplemental | تكميلي | extra, added later | The supplemental review has a fee.
+third-party | طرف ثالث مستقل | independent, not part of the project | LEED uses third-party verification.
+verification | التحقق | checking that something is true | Verification is based on documents.
+documentation | المستندات | papers and files that show proof | Good documentation makes the review easier.
+compliance | الالتزام بالمتطلبات | following the rules | The calculation shows compliance with the credit.
+comply | يلتزم | to follow a rule | The project must comply with size requirements.
+scorecard | جدول النقط | a checklist of credits and points | The scorecard shows 62 targeted points.
+threshold | الحد المطلوب | the level needed to reach something | The first threshold is a 20% restoration.
+addenda | تصحيحات وتحديثات رسمية | official corrections and updates | Check the addenda before registration.
+precedent | سابقة يُقاس عليها | a decision that guides later cases | A CIR does not set a precedent.
+interpretation | تفسير | an explanation of what a rule means | A LEED Interpretation helps future projects.
+ruling | قرار رسمي | an official decision | The ruling applies to one project.
+consensus | توافق | general agreement between different people | LEED is developed by consensus.
+stakeholder | صاحب مصلحة | a person or group affected by the project | Neighbors are stakeholders.
+boundary | حد / حدود | a line that shows where an area ends | The LEED boundary includes the parking lot.
+permanent | دائم | not moving, for a long time | LEED projects need a permanent location.
+gross floor area | إجمالي مساحة الأدوار | total area of all floors | BD+C needs 1,000 square feet of gross floor area.
+core and shell | الهيكل والواجهة والأنظمة الأساسية | the building without full interiors | Tenants finish a core and shell building.
+major renovation | تجديد كبير | large work on an existing building | A major renovation can use BD+C.
+fit-out | تشطيب داخلي | interior work that makes a space ready | An office fit-out uses ID+C.
+precertification | موافقة مبدئية مبكرة | early review of the planned strategies | Precertification helps to attract tenants.
+expedited | سريع | faster than normal | An expedited review costs more.
+administrator | مدير المشروع على المنصة | the person who manages the application | The administrator assigns the credits.
+performance | الأداء | how well something works | Energy performance is measured every year.
+strategy | استراتيجية / أسلوب | a planned way to reach a goal | Shading is a good heat strategy.
+## Impact areas and planning
+decarbonization | تقليل الكربون | reducing carbon emissions | Electrification supports decarbonization.
+emission | انبعاث | gas released into the air | Cars produce carbon emissions.
+greenhouse gas | غاز احتباس حراري | a gas that traps heat in the atmosphere | CO2 is a greenhouse gas.
+operational carbon | كربون التشغيل | emissions from using the building | Efficient cooling lowers operational carbon.
+embodied carbon | الكربون المتضمَّن في المواد | emissions from making and moving materials | Concrete has high embodied carbon.
+refrigerant | غاز التبريد | a fluid used in cooling equipment | Refrigerant leaks add to emissions.
+renewable energy | طاقة متجددة | energy from sources that do not run out | Solar panels produce renewable energy.
+electrification | التحويل للكهرباء | using electricity instead of fuel | Electrification removes gas boilers.
+resilience | القدرة على الصمود | the ability to resist and recover | Resilience is important in flood areas.
+resilient | قادر على الصمود | able to resist and recover | A resilient site is ready for storms.
+hazard | خطر | something that can cause damage | Extreme heat is a natural hazard.
+drought | جفاف | a long time without rain | Native plants survive drought better.
+wildfire | حريق غابات | a large fire in nature | Dry plants increase wildfire risk.
+hail | برَد (كرات تلج) | small balls of ice from the sky | Hail can damage roofs.
+assessment | تقييم | a careful study | The climate assessment identifies hazards.
+integrative | تكاملي | bringing people and systems together | An integrative process begins early.
+synergy | تكامل بفوايد مشتركة | two things that work better together | Trees create synergy between heat and rain credits.
+iterative | متكرر للتحسين | repeated to improve | Energy modeling is an iterative process.
+charette | ورشة تصميم مكثفة | an intensive design workshop | The charette included the contractor.
+discipline | تخصص | a field of work | Every discipline joins the meeting.
+baseline | الحالة المرجعية | the starting level for comparison | The baseline has 200 parking spaces.
+proposed | مقترح | suggested in the design | The proposed case has 140 spaces.
+projection | توقع مستقبلي | an estimate of the future | USGBC gives a 25-year carbon projection.
+demographics | بيانات السكان | data about people in an area | Demographics include age and income.
+infrastructure | بنية تحتية | basic services such as roads and water | Build near existing infrastructure.
+equity | العدالة | fairness for different people | Tree equity helps hot, poor areas.
+equitable | عادل | fair for everyone | LTc2 is about equitable development.
+occupant | مستخدم المبنى | a person who uses the building | Occupants need fresh air and daylight.
+tenant | مستأجر | a person who rents a space | The tenant receives the guidelines.
+lease | عقد إيجار | a rental agreement | A green lease includes energy goals.
+executed | موقّع ونافذ | signed and active | An executed lease has signatures.
+clause | بند في عقد | one part of a contract | A clause asks for energy data.
+guideline | إرشاد | advice on how to do something | Tenant guidelines explain building features.
+perspective | وجهة نظر | a way of seeing something | The team needs four perspectives.
+life-cycle cost | تكلفة العمر الكامل | all costs from purchase to the end | Life-cycle cost includes maintenance.
+life-cycle assessment | تقييم الأثر على مدى العمر | a study of environmental impact over the whole life | A life-cycle assessment compares materials.
+commissioning | اختبار وتشغيل الأنظمة | checking that systems work as designed | Commissioning finds control problems.
+predesign | ما قبل التصميم | the time before design begins | Start goals in predesign.
+facility manager | مدير تشغيل المبنى | the person who runs the building | The facility manager knows maintenance needs.
+contractor | مقاول | the company that builds | The contractor repairs the silt fence.
+## Location and transportation
+greenfield | أرض بكر | land that was never developed | Avoid building on a greenfield.
+brownfield | أرض ملوثة مستخدمة | land with real or possible contamination | The brownfield was cleaned.
+previously developed | سبق تطويرها | already changed by building or paving | A parking lot is previously developed.
+infill | أرض فاضية وسط العمران | empty land between existing buildings | An infill site uses existing roads.
+contaminated | ملوث | dirty with harmful material | Contaminated soil needs treatment.
+contamination | تلوث | harmful material in soil or water | Tests found contamination.
+remediation | معالجة التلوث | cleaning a polluted site | Remediation can earn 2 points.
+graded | تمت تسويتها | made level by machines | Graded land is previously developed.
+slope | ميل | land that goes up or down | Steep slopes lose soil easily.
+steep | شديد الانحدار | going up or down quickly | Steep land needs protection.
+floodplain | سهل فيضي | low land that can flood | Do not build in the floodplain.
+wetland | أرض رطبة | land that is full of water | Stay 50 feet from a wetland.
+prime farmland | أرض زراعية ممتازة | the best land for growing food | Prime farmland is sensitive land.
+habitat | موطن الكائنات | the natural home of plants or animals | The forest is a habitat for birds.
+threatened | مهدد | in danger of disappearing | Threatened species need protection.
+endangered | معرض للانقراض | in serious danger of disappearing | The site has an endangered plant.
+species | نوع من الكائنات | one kind of plant or animal | Plant ten native species.
+sensitive | حساس | easily damaged | Wetlands are sensitive land.
+buffer | مسافة حماية | a protective space between two things | Keep a 100-foot buffer from the lake.
+footprint | المساحة المشغولة من الأرض | the ground area that is covered | A tall building has a small footprint.
+hardscape | أسطح مرصوفة | hard outdoor surfaces | Hardscape includes sidewalks.
+property | ملكية / أرض | land that someone owns | The property has two buildings.
+density | كثافة | how many buildings are in an area | Downtown has high density.
+compact | متقارب / مدمج | close together, using little space | Compact areas are walkable.
+proximity | القرب | being near | Proximity to shops reduces car use.
+diverse uses | خدمات متنوعة | different kinds of nearby services | A bank and a school are diverse uses.
+walkable | سهل المشي فيه | easy and safe for walking | The area is walkable.
+pedestrian | مشاة | a person who walks | Trees protect pedestrians from heat.
+transit | مواصلات عامة | public transport | The site has good transit access.
+commute | رحلة الشغل اليومية | to travel to and from work | Employees commute by train.
+streetcar | ترام | a train that runs on streets | The streetcar stop is 300 m away.
+bus rapid transit | أتوبيس سريع بمسار خاص | fast buses with their own lane | Bus rapid transit uses the 800 m limit.
+ferry | عبّارة | a boat that carries people | The ferry terminal is close.
+shuttle | أتوبيس خدمة خاص | a small bus between two places | The company runs a shuttle for 3 years.
+year-round | طول السنة | during the whole year | The service must be year-round.
+vehicle miles traveled | الأميال المقطوعة بالعربيات | how far people drive in total | Bicycles lower vehicle miles traveled.
+capacity | سعة | the maximum number or amount | Reduce the parking capacity by 30%.
+fee | رسوم | money paid for a service | The parking fee equals the market rate.
+market rate | سعر السوق | the normal local price | Rent is below the market rate.
+incentive | حافز | something that encourages people | Free chargers are an incentive.
+storage | تخزين | a place to keep things | Bicycle storage must be secure.
+network | شبكة | connected paths | The bicycle network is within 600 feet.
+affordable | في المتناول | not too expensive for people | Affordable units stay so for 15 years.
+household | الأسرة المقيمة | people who live together | Household income is below the median.
+median income | متوسط الدخل | the middle income in an area | The rent depends on the median income.
+apprentice | متدرب مهني | a worker who is learning a trade | Apprentices work with experts.
+workforce | القوى العاملة | all the workers | The local workforce gets jobs.
+historic district | منطقة تاريخية | an old area with official protection | The hotel is in a historic district.
+charging station | محطة شحن | equipment that charges electric cars | Two charging stations serve the office.
+## Sustainable sites
+disturbance | إزعاج / تغيير الموقع | change or damage to the land | Limit site disturbance.
+disturbed | متضرر / اتغيّر | changed or damaged | Restore the disturbed area.
+erosion | تآكل التربة | soil being worn away | Rain causes erosion on bare soil.
+sedimentation | ترسيب التربة في المية | soil settling in water | Sedimentation harms fish.
+sediment | رواسب | small pieces of soil in water | Sediment made the river brown.
+topsoil | الطبقة العليا للتربة | the rich top layer of soil | Protect topsoil during construction.
+silt fence | سياج لحجز التربة | a barrier that holds soil | The silt fence stops mud.
+mulch | غطاء للتربة | material that covers soil | Mulch protects bare soil.
+discharge | تصريف / تسريب | water or waste that flows out | The plan prevents harmful discharge.
+inspection | تفتيش | an official check | Inspections happen every seven days.
+corrective action | إجراء تصحيحي | work that fixes a problem | Corrective action must be immediate.
+invasive | غازي / ينتشر ويضر | spreading and causing harm | Remove invasive plants.
+native | محلي أصلي | naturally from the region | Native plants need less water.
+adapted | متأقلم | not local but grows well without harm | Adapted plants suit the climate.
+vegetation | غطاء نباتي | plants in an area | 25% of the space has vegetation.
+vegetated | مزروع | covered with plants | A vegetated roof is cooler.
+preserve | يحافظ على | to keep safe and unchanged | Preserve 40% of the greenfield.
+restore | يعيد لحالته | to bring back to a good state | Restore 20% of the disturbed area.
+conserve | يحفظ | to protect and not waste | Conserve special plants.
+biodiversity | تنوع حيوي | many kinds of living things | Mixed planting supports biodiversity.
+ecosystem | نظام بيئي | living things and their environment | A wetland is an ecosystem.
+biophilic | مرتبط بالطبيعة | connecting people with nature | The garden is a biophilic space.
+threat factor | معامل الخطر على الطيور | how dangerous glass is for birds | The threat factor is 25.
+accessible | يسهل الوصول إليه للجميع | easy for everyone to reach and use | The garden is accessible by ramp.
+runoff | مية مطر جارية على السطح | rain that flows over surfaces | Asphalt creates runoff.
+stormwater | مية الأمطار | water from rain or snow | The garden holds stormwater.
+infiltration | تسرب المية للتربة | water entering the soil | Grass allows infiltration.
+impervious | غير منفذ | not letting water pass | Concrete is impervious.
+pervious | منفذ للمية | letting water pass | Pervious paving reduces runoff.
+permeable | منفذ | letting liquid pass | Permeable paving is a LID strategy.
+rain garden | حديقة مطر | a low planted area for rain | The rain garden filters water.
+bioswale | قناة مزروعة | a planted channel for runoff | A bioswale borders the parking lot.
+low impact development | تطوير منخفض الأثر | managing rain near where it falls | Green roofs are low impact development.
+percentile | مئين (ترتيب نسبي) | a position in an ordered list of 100 | The 80th percentile storm is 25 mm.
+retain | يحتفظ بـ | to keep and not lose | Retain the rain on site.
+setback | ارتداد | distance from the property line | Zero lot line has no setback.
+zero lot line | البناء على حد الأرض | built on the property line | A zero lot line project has little ground space.
+hydrology | حركة المية | how water moves in nature | LID copies natural hydrology.
+heat island | جزيرة حرارية | a hot developed area | Dark roofs increase the heat island.
+albedo | الانعكاسية | how much sunlight is reflected | Snow has a high albedo.
+reflectance | انعكاس | the share of light reflected | Paving needs a solar reflectance of 0.33.
+emittance | قدرة إطلاق الحرارة | ability to release heat | SRI includes emittance.
+absorb | يمتص | to take in | Dark asphalt absorbs heat.
+canopy | مظلة الشجر | the top cover of trees | Increase the tree canopy.
+shade | ضل | an area without direct sun | Trees give shade.
+asphalt | أسفلت | black road material | New asphalt is very hot.
+paving | رصف | hard ground cover | Light paving is cooler.
+uplight | ضوء متجه لفوق | light that goes to the sky | Shields reduce uplight.
+light trespass | تعدّي الضوء | light crossing into other areas | Light trespass disturbs neighbors.
+glare | وهج مزعج | light that is too bright for the eyes | Glare makes it hard to see.
+luminance | نصوع / سطوع السطح | brightness of a lit surface | Sign luminance has a limit.
+luminaire | وحدة إضاءة | a complete light fixture | The luminaire has a shield.
+wildlife | الحياة البرية | animals in nature | Darkness protects wildlife.
+## Exam English
+whichever is greater | الأكبر فيهم | choose the larger of two values | Provide 5% or 2 spaces, whichever is greater.
+at least | على الأقل | this number or more | Provide at least 2 spaces.
+at most | على الأكثر | this number or less | The value is at most 30.
+minimum | الحد الأدنى | the smallest amount allowed | The minimum is 40 points.
+maximum | الحد الأقصى | the largest amount allowed | The maximum threat factor is 30.
+primary | أساسي | most important | What is the primary benefit?
+appropriate | مناسب | suitable, right for the situation | Choose the most appropriate system.
+suitable | مناسب | right for a purpose | Which site is most suitable?
+likely | غالباً | probable | What is the most likely result?
+directly | مباشرة | with nothing in between | Which action helps most directly?
+except | ما عدا | not including | All are true except one.
+exceed | يتجاوز | to be more than | The reduction exceeds 30%.
+exempt | معفى | free from a rule | Small sites are not exempt.
+mandatory | إجباري | must be done | Prerequisites are mandatory.
+voluntary | تطوعي / اختياري | by choice | LEED is voluntary.
+optional | اختياري | not required | Credits are optional.
+approach | أسلوب | a way of doing something | Use an integrated approach.
+identify | يحدد | to find and name | Identify two priority hazards.
+evaluate | يقيّم | to judge carefully | Evaluate the site before design.
+determine | يحدد / يقرر | to find out or decide | Determine the floor area first.
+provide | يوفّر | to give or supply | Provide showers for cyclists.
+include | يشمل | to have as a part | The boundary includes parking.
+exclude | يستبعد | to leave out | Do not exclude the parking lot.
+reduce | يقلل | to make less | Reduce the use of cars.
+increase | يزوّد | to make more | More floors increase open space.
+prevent | يمنع | to stop from happening | The plan prevents erosion.
+avoid | يتجنب | to stay away from | Avoid sensitive land.
+adjacent | مجاور | next to | The site is adjacent to a park.
+existing | موجود حالياً | already there | Use existing roads.
+surrounding | محيط | around something | Study the surrounding density.
+available | متاح | ready to use | Two points are available.
+achieve | يحقق | to reach a goal | The team achieved Gold.
+contribute | يساهم | to help to cause or reach | The product contributes to a credit.
+address | يعالج / يتعامل مع | to deal with a problem | The design addresses extreme heat.
+ensure | يضمن | to make certain | Inspections ensure good control.
+conduct | يجري (دراسة) | to do a study or meeting | The team conducts a survey.
+implement | ينفّذ | to put a plan into action | Implement the erosion plan.
+establish | يضع / يؤسس | to set up | Establish goals early.
+regardless of | بغض النظر عن | without being affected by | The rule applies regardless of size.
+rather than | بدلاً من | instead of | Use trains rather than cars.
+trade-off | مفاضلة | getting one thing but losing another | There is a trade-off between daylight and heat.
+long-term | طويل المدى | for a long time | Employees need long-term storage.
+short-term | قصير المدى | for a short time | Visitors use short-term storage.
