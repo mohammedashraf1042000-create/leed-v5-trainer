@@ -152,7 +152,7 @@ function sameConcept(cids,n){const h=hist().by;let p=[];cids.forEach(c=>p.push(.
   return p.slice(0,n)}
 function weakSet(n){const w=weakConcepts().map(x=>x.id);if(!w.length)return mixed(n);const miss=openMistakes().slice(0,Math.floor(n*.4)),s=new Set(miss);const fresh=sameConcept(w.slice(0,10),n).filter(i=>!s.has(i));return shuffle(miss.concat(fresh).slice(0,n))}
 function create(o){const now=Date.now(),id=now.toString(36)+Math.random().toString(36).slice(2,6);
-  const s={id,mode:o.mode||'practice',kind:o.kind,title:o.title,exam:!!o.exam,started:now,finished:0,limit:o.limit||0,left:o.limit||0,qids:o.ids,perm:o.ids.map(()=>shuffle([0,1,2,3])),ans:{},at:{},time:{},flag:{},note:{},cur:0};saveSession(s);return s}
+  const s={id,mode:o.mode||'practice',kind:o.kind,title:o.title,exam:!!o.exam,now:o.now?1:0,started:now,finished:0,limit:o.limit||0,left:o.limit||0,qids:o.ids,perm:o.ids.map(()=>shuffle([0,1,2,3])),ans:{},at:{},time:{},flag:{},note:{},cur:0};saveSession(s);return s}
 function finish(s,auto){s.finished=Date.now();if(auto)s.auto=1;saveSession(s)}
 
 /* ---------- flashcards (Leitner style with ease steps) ---------- */

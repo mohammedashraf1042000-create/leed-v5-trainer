@@ -13,7 +13,7 @@ const go=async h=>{await p.evaluate(h=>location.hash=h,h);await p.waitForTimeout
 const text=()=>p.locator('main').innerText();const E=f=>p.evaluate(f);
 const shot=async nme=>shots&&p.screenshot({path:`${shots}/${nme}.png`});
 await p.goto(U);await p.waitForSelector('h1');ok(/Welcome/.test(await text()),'welcome');await shot('welcome');
-const pages=['dashboard','dashboard-progress','dashboard-readiness','practice-custom','lectures','lectures-1','lectures-2','lectures-3','lectures-4','differences','practice','mocks','simulation','comparison','mistakes','weak','vocabulary','vocabulary-phrases','vocabulary-similar','vocabulary-quiz','flashcards','plan','history','preferences'];
+const pages=['dashboard','dashboard-progress','dashboard-readiness','practice-custom','lectures','lectures-1','lectures-2','lectures-3','lectures-4','differences','practice','mocks','mocks-instant','simulation','comparison','mistakes','weak','vocabulary','vocabulary-phrases','vocabulary-similar','vocabulary-quiz','flashcards','plan','history','preferences'];
 const sweep=async(tag)=>{for(const x of pages){await go(x);const t=await text();ok(t.length>60&&!/undefined|NaN|\[object/.test(t),`${tag} ${x} text: ${(t.match(/.{30}(undefined|NaN|\[object).{20}/)||[''])[0]}`);
   const o=await p.evaluate(()=>document.documentElement.scrollWidth-innerWidth);ok(o<=0,`${tag} ${x} overflow ${o}`);
   const un=await p.evaluate(()=>[...document.querySelectorAll('main button,main a.b')].filter(e=>e.offsetParent&&e.getBoundingClientRect().height<43&&!e.classList.contains('cell')).map(e=>e.outerHTML.slice(0,80)));ok(!un.length,`${tag} ${x} small target ${un[0]}`)}};
@@ -61,6 +61,17 @@ ok(!/42 answered/.test(await text()),'x');
 await E(()=>{E.S.sessions[location.hash.slice(5)].left=1.5});await p.waitForTimeout(3300);t=await text();ok(/time ended/.test(t)&&/of 100 correct/.test(t),'auto submit');await shot('simresult');
 await act('rev','all');ok(await p.locator('.ex').count()===1,'review has explanations');await act('toresult');await act('rev','wrong');ok(await p.locator('.stem').count()===1,'review wrong');await act('leave');
 for(const m of['full','share','half','open']){await go('mocks');await act('mock',m);await p.waitForSelector('.stem');await go('mocks')}
+// instant-answer exams
+for(const[m,n]of[['half',50],['share',38],['short',20],['full',100]]){await go('mocks-instant');await act('learn',m);await p.waitForSelector('.stem');ok(await E(()=>{const s=E.S.sessions[location.hash.slice(5)];return[s.qids.length,new Set(s.qids).size,s.limit,s.exam,s.now].join()})===[n,n,0,false,1].join(),'instant '+m)}
+ok(await p.locator('.ex,[data-act=check],#clock').count()===0,'instant: nothing shown before the choice');
+await act('pick',await E(()=>E.S.sessions[location.hash.slice(5)].perm[0].indexOf(1)));ok(await p.locator('.ex').count()===1&&await p.locator('.o.ok').count()===1&&await p.locator('.o.no').count()===1,'instant: one tap opens the explanation');await shot('instant');
+await p.keyboard.press('ArrowRight');await p.keyboard.press('a');ok(await p.locator('.ex').count()===1&&/2 of 100/.test(await p.locator('.tt').innerText()),'instant: keyboard');
+await act('next');await act('next');ok(await p.locator('.ex').count()===0&&/4 of 100/.test(await p.locator('.tt').innerText()),'instant: skip');
+await p.reload();await p.waitForSelector('.stem');await E(()=>{const s=E.S.sessions[location.hash.slice(5)];s.cur=2;E.saveSession(s)});await act('pick',1);ok(await p.locator('.ex').count()===1,'instant: still instant after reload');
+await act('leave');await p.waitForSelector('.seg');ok(/#mocks-instant/.test(p.url())&&/3 of 100 answered/.test(await text()),'instant: saved under its own tab');await go('mocks');ok(!/instant answers/.test(await text()),'instant not in the other tab');
+await go('mocks-instant');await p.locator('.li',{hasText:'3 of 100 answered'}).locator('[data-act=open]').click();await p.waitForSelector('.stem');await act('gridd');await p.locator('#dlg [data-act=askfinish]').click();await act('finish');ok(/of 100 correct/.test(await text()),'instant: result at the end');ok(await E(()=>!E.finished().filter(s=>s.now).some(s=>s.exam)),'instant is not a mock');
+await act('retake');await p.waitForSelector('.stem');ok(await E(()=>E.S.sessions[location.hash.slice(5)].now)===1,'instant: retake');
+await go('mocks');
 // delete unfinished
 const u0=await E(()=>E.unfinished().length);await act('askdel');await act('del');ok(await E(()=>E.unfinished().length)===u0-1,'delete unfinished');
 await E(()=>E.unfinished().forEach(s=>E.dropSession(s.id)));
